@@ -11,6 +11,7 @@ def replay():
     import pandas as pd
     # Keep the checked-in numerical records immutable. All derived files go here.
     shutil.copytree(ROOT/'cached',ROOT/'results',dirs_exist_ok=True)
+    (ROOT/'results/.cached-replay').write_text('Analysis replay uses frozen numerical records.\n')
     run('analyze_cohort.py');run('analyze_grid.py')
     def compare(actual,expected):
         if isinstance(expected,dict):
@@ -76,7 +77,7 @@ def download(nab=False):
 
 def experiments():
     # Refuse cached-analysis state: an inference rerun must not silently skip the cohort.
-    if (ROOT/'results/cohort').exists():
+    if (ROOT/'results/.cached-replay').exists():
         raise RuntimeError('Use a fresh checkout for a full rerun, or move results/ aside first.')
     for name in ['run_cohort.py','analyze_cohort.py','check_grid.py','analyze_grid.py','buffer_robustness.py','verify_real_sparse.py','verify_cache_manifest.py','benchmark_stronger.py','benchmark_ablation.py','benchmark_density.py','verify_case.py','make_figures.py','make_mechanism.py']:
         run(name)

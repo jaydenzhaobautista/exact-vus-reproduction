@@ -15,8 +15,5 @@
   },
   "dtaianomaly_vus.py": {
     "sha256": "5b21cca991e05379e482ab901bd119ea47d6382e74a8cc090706d09452cf225b"
-  },
-  "aeon_vus.py": {
-    "sha256": "096f7140cfd3a182678d251d091efb0b7ceab08526403ff2578a66e3b54a41ca"
   }
 }
