@@ -1,0 +1,19 @@
+{
+  "file": "283_NEK_id_7_WebService_tr_500_1st_777.csv",
+  "model": "Sub_PCA",
+  "n": 1073,
+  "positives": 120,
+  "buffer": 24,
+  "data_sha256": "05a30703c508ef891cdaab08e383fad52902e5f9b5b1de1b99bc3bf056865da8",
+  "score_cached": false,
+  "detector_seconds": 0.0019439589232206345,
+  "score_sha256": "9f09e264316e7be87df26771636db11c5dc4fa4e174e4ab3ef7b35374eac54b7",
+  "metric_seconds": 0.003145958064123988,
+  "exact_pr": 0.9750634670731044,
+  "exact_roc": 0.9972868066624104,
+  "k250_pr": 0.9751586218934298,
+  "k250_roc": 0.9972648998778013,
+  "k1000_pr": 0.9750633539066151,
+  "k1000_roc": 0.9972865005707321,
+  "status": "ok"
+}

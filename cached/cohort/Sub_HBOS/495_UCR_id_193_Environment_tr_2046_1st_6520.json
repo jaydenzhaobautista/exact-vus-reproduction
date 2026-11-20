@@ -1,0 +1,19 @@
+{
+  "file": "495_UCR_id_193_Environment_tr_2046_1st_6520.csv",
+  "model": "Sub_HBOS",
+  "n": 8184,
+  "positives": 24,
+  "buffer": 24,
+  "data_sha256": "fba074aac365ad18c83b863a0235dd97e70a40929b8c04fb2708b3b55a163f4a",
+  "score_cached": false,
+  "detector_seconds": 0.016223917016759515,
+  "score_sha256": "c8030d67f32d5254c8b92cbbbda3ecd1cc708c15faa87a3c901e9c846626428d",
+  "metric_seconds": 0.014604457886889577,
+  "exact_pr": 0.004478181770794221,
+  "exact_roc": 0.6798015771448134,
+  "k250_pr": 0.004648232420521611,
+  "k250_roc": 0.68021721587407,
+  "k1000_pr": 0.004517884345905122,
+  "k1000_roc": 0.6798205750539174,
+  "status": "ok"
+}

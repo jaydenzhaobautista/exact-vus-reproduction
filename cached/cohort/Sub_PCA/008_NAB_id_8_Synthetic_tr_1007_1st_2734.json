@@ -1,0 +1,19 @@
+{
+  "file": "008_NAB_id_8_Synthetic_tr_1007_1st_2734.csv",
+  "model": "Sub_PCA",
+  "n": 4031,
+  "positives": 402,
+  "buffer": 71,
+  "data_sha256": "15c3ba9c13c812ac89aed5af5498725db2c7e1343404d18a18744b1d37bd53bf",
+  "score_cached": false,
+  "detector_seconds": 1.0921051250770688,
+  "score_sha256": "5a3d17dd06c9c4cdc937379ad2315f3b8c3be879a53478ea3a375374162fb4fc",
+  "metric_seconds": 0.01177233294583857,
+  "exact_pr": 0.8043948505107964,
+  "exact_roc": 0.8416523237698095,
+  "k250_pr": 0.8034470086391371,
+  "k250_roc": 0.8416104451866591,
+  "k1000_pr": 0.8043672260559602,
+  "k1000_roc": 0.8416622300087617,
+  "status": "ok"
+}

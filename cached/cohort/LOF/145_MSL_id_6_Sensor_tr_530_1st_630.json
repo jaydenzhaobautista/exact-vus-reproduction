@@ -1,0 +1,19 @@
+{
+  "file": "145_MSL_id_6_Sensor_tr_530_1st_630.csv",
+  "model": "LOF",
+  "n": 2430,
+  "positives": 121,
+  "buffer": 125,
+  "data_sha256": "40401a101be6705fbba564065cf815c8800964eb76a66c0137a3b04a5e659ab5",
+  "score_cached": false,
+  "detector_seconds": 0.006131832953542471,
+  "score_sha256": "e6644fd5a6c5a5c9252d1ed1e4c2165a3a5b605fc6440566870455937d55f521",
+  "metric_seconds": 0.01570412516593933,
+  "exact_pr": 0.09998505388503631,
+  "exact_roc": 0.6052053782601311,
+  "k250_pr": 0.10383237191471781,
+  "k250_roc": 0.6052777154089028,
+  "k1000_pr": 0.10118620431417852,
+  "k1000_roc": 0.6051815329411282,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "432_UCR_id_130_Facility_tr_23000_1st_26970.csv",
+  "model": "Sub_HBOS",
+  "n": 92000,
+  "positives": 300,
+  "buffer": 262,
+  "data_sha256": "085728a7bb8730bbc9bae632c36d01673a6a4f8c10238a4d009c48f1318c8b6a",
+  "score_cached": false,
+  "detector_seconds": 1.412300999974832,
+  "score_sha256": "2ab88541987fd762343ced96cdea3b5e3883a35cdad76c6001eed41059f02e0b",
+  "metric_seconds": 0.7336565000005066,
+  "exact_pr": 0.0029976223986123733,
+  "exact_roc": 0.4218999670570978,
+  "k250_pr": 0.0030593999522453086,
+  "k250_roc": 0.42206933326194307,
+  "k1000_pr": 0.003040899825905882,
+  "k1000_roc": 0.4219210843789091,
+  "status": "ok"
+}

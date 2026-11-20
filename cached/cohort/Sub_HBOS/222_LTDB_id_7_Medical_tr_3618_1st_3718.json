@@ -1,0 +1,19 @@
+{
+  "file": "222_LTDB_id_7_Medical_tr_3618_1st_3718.csv",
+  "model": "Sub_HBOS",
+  "n": 100000,
+  "positives": 14781,
+  "buffer": 100,
+  "data_sha256": "6c1cd6ff9a2025d4e195784f09c9d06e92a8a414411266dc8c4bf5c57486b3e2",
+  "score_cached": false,
+  "detector_seconds": 0.5317594171501696,
+  "score_sha256": "39937281f1f7e029db4bea21b16f9a987eaba64714fa5d79c118c55ca6444701",
+  "metric_seconds": 0.2762347920797765,
+  "exact_pr": 0.9815892285614332,
+  "exact_roc": 0.9972670666188889,
+  "k250_pr": 0.9806715550419522,
+  "k250_roc": 0.9972552972032442,
+  "k1000_pr": 0.9813854991502637,
+  "k1000_roc": 0.997264308093927,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "355_UCR_id_53_HumanActivity_tr_48750_1st_143411.csv",
+  "model": "LOF",
+  "n": 195000,
+  "positives": 100,
+  "buffer": 125,
+  "data_sha256": "1d80db38e0c47716dc7a08e7d998922ec7a6a865af6300fcac65218e3d19b31c",
+  "score_cached": false,
+  "detector_seconds": 0.7843118330929428,
+  "score_sha256": "40456dae622cfc5f86f9284286f60a93c5d012c51ee8e41e8600d67895ea2574",
+  "metric_seconds": 1.1706063749734312,
+  "exact_pr": 0.0007776434807771434,
+  "exact_roc": 0.6240172271047986,
+  "k250_pr": 0.000772754240362228,
+  "k250_roc": 0.6239257490302359,
+  "k1000_pr": 0.0007763187745781671,
+  "k1000_roc": 0.6240064422538338,
+  "status": "ok"
+}

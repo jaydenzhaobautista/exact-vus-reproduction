@@ -1,0 +1,19 @@
+{
+  "file": "821_Exathlon_id_12_Facility_tr_6985_1st_7085.csv",
+  "model": "Sub_HBOS",
+  "n": 46649,
+  "positives": 4856,
+  "buffer": 15,
+  "data_sha256": "f627679ce455c4c0da6a25f0cd5673b9dac63c301f9076462257ef4b13f3177a",
+  "score_cached": false,
+  "detector_seconds": 0.03272987506352365,
+  "score_sha256": "8d62b91751f59c02a6de58dc4d8b11a11dc3b4b1c5f429d3fb197d9ee1a98bd7",
+  "metric_seconds": 0.01967091695405543,
+  "exact_pr": 0.9494448604321548,
+  "exact_roc": 0.9726742835879039,
+  "k250_pr": 0.948629488942357,
+  "k250_roc": 0.972647790254436,
+  "k1000_pr": 0.9493014056516424,
+  "k1000_roc": 0.972658574091807,
+  "status": "ok"
+}

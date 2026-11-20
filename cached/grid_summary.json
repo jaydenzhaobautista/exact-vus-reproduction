@@ -1,0 +1,38 @@
+{
+  "1000": {
+    "n": 1400,
+    "mae": 0.0032409414512799095,
+    "max_error": 0.21760036009758021,
+    "winner_changes": 4,
+    "max_regret": 0.02329278940484447,
+    "mean_bound": 0.13887096367584315,
+    "max_bound_violation": 0.0
+  },
+  "250": {
+    "n": 1400,
+    "mae": 0.01276505096817459,
+    "max_error": 0.708870267919697,
+    "winner_changes": 19,
+    "max_regret": 0.20048106743455096,
+    "mean_bound": 0.20989493414611787,
+    "max_bound_violation": 0.0
+  },
+  "4000": {
+    "n": 1400,
+    "mae": 0.0006138304966670487,
+    "max_error": 0.0832124185995623,
+    "winner_changes": 1,
+    "max_regret": 1.86287338448006e-05,
+    "mean_bound": 0.10890444509293722,
+    "max_bound_violation": 2.220446049250313e-16
+  },
+  "geometric250": {
+    "n": 1400,
+    "mae": 0.0012375709924345964,
+    "max_error": 0.015220901470224327,
+    "winner_changes": 8,
+    "max_regret": 0.00722025580361943,
+    "mean_bound": 0.12845068488789324,
+    "max_bound_violation": 0.0
+  }
+}

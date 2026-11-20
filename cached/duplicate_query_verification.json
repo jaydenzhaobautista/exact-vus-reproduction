@@ -1,0 +1,170 @@
+[
+  {
+    "n": 30,
+    "distinct": 2,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 30,
+    "distinct": 2,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 30,
+    "distinct": 5,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 30,
+    "distinct": 5,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 30,
+    "distinct": 20,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 30,
+    "distinct": 20,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 100,
+    "distinct": 2,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 100,
+    "distinct": 2,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 100,
+    "distinct": 5,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 100,
+    "distinct": 5,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 100,
+    "distinct": 20,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 100,
+    "distinct": 20,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 1000,
+    "distinct": 2,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 1000,
+    "distinct": 2,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 1000,
+    "distinct": 5,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 1000,
+    "distinct": 5,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 1000,
+    "distinct": 20,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 1000,
+    "distinct": 20,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 5000,
+    "distinct": 2,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 5000,
+    "distinct": 2,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 5000,
+    "distinct": 5,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 5000,
+    "distinct": 5,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 5000,
+    "distinct": 20,
+    "k": 5,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  },
+  {
+    "n": 5000,
+    "distinct": 20,
+    "k": 20,
+    "max_absolute_error": 0.0,
+    "bitwise_equal": true
+  }
+]

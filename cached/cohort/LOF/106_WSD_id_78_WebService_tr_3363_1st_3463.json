@@ -1,0 +1,19 @@
+{
+  "file": "106_WSD_id_78_WebService_tr_3363_1st_3463.csv",
+  "model": "LOF",
+  "n": 18236,
+  "positives": 221,
+  "buffer": 5,
+  "data_sha256": "c9ac5dbd78f30f168d33c78d24f1f7a2eb584ccbdd06d1cca4eec01fd7833c68",
+  "score_cached": false,
+  "detector_seconds": 0.05456129205413163,
+  "score_sha256": "fbde28f88f82dccd7a074c3df291aae4621997b26b78db555a8ca20c39d3c6bd",
+  "metric_seconds": 0.004582457942888141,
+  "exact_pr": 0.19072768326144532,
+  "exact_roc": 0.6805749442118304,
+  "k250_pr": 0.16694317402428893,
+  "k250_roc": 0.6805349171736056,
+  "k1000_pr": 0.18055131290146584,
+  "k1000_roc": 0.680494015540317,
+  "status": "ok"
+}

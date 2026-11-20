@@ -1,0 +1,19 @@
+{
+  "file": "156_Stock_id_8_Finance_tr_500_1st_24.csv",
+  "model": "Sub_IForest",
+  "n": 10000,
+  "positives": 485,
+  "buffer": 6,
+  "data_sha256": "fcad6fac63e7f4ee0b80549f37b7ef77e8aec52f9f5249b934a1306b5b977762",
+  "score_cached": false,
+  "detector_seconds": 0.16743504186160862,
+  "score_sha256": "573dd70489629ec7906349452864921d5617130efa9ff803de06ab010b2ed357",
+  "metric_seconds": 0.006045708199962974,
+  "exact_pr": 0.2731482717739428,
+  "exact_roc": 0.8009812452235545,
+  "k250_pr": 0.2729316924262865,
+  "k250_roc": 0.8009635957520181,
+  "k1000_pr": 0.27307057189604816,
+  "k1000_roc": 0.8009718559549049,
+  "status": "ok"
+}

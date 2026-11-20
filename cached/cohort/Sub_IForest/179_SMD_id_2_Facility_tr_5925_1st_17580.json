@@ -1,0 +1,19 @@
+{
+  "file": "179_SMD_id_2_Facility_tr_5925_1st_17580.csv",
+  "model": "Sub_IForest",
+  "n": 23703,
+  "positives": 161,
+  "buffer": 125,
+  "data_sha256": "1226486d247888bc5ab0d08d0408d13bd9f78e848884c6d541c76c98c132f2e8",
+  "score_cached": false,
+  "detector_seconds": 0.9093279580119997,
+  "score_sha256": "5a8437d3d035bcfde64ad600ffd3e637c9aa2409778cf8b34bdcfb9fe10fbc46",
+  "metric_seconds": 0.23928595893085003,
+  "exact_pr": 0.017444784367499654,
+  "exact_roc": 0.8069581390758728,
+  "k250_pr": 0.017750693864936058,
+  "k250_roc": 0.8070568702036609,
+  "k1000_pr": 0.01749776886477156,
+  "k1000_roc": 0.8069612716240354,
+  "status": "ok"
+}

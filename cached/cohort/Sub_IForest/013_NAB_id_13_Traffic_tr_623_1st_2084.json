@@ -1,0 +1,19 @@
+{
+  "file": "013_NAB_id_13_Traffic_tr_623_1st_2084.csv",
+  "model": "Sub_IForest",
+  "n": 2494,
+  "positives": 248,
+  "buffer": 247,
+  "data_sha256": "92d55d1a37735b363e7d4dd37c00c5d36723db77d0f665ae99931078b4c45948",
+  "score_cached": false,
+  "detector_seconds": 0.09168908302672207,
+  "score_sha256": "80e5cd736844062f11310d89b102b61044250d7e615eb3644e77e92e871ef32b",
+  "metric_seconds": 0.031392165925353765,
+  "exact_pr": 0.30410034810062603,
+  "exact_roc": 0.8300819681145296,
+  "k250_pr": 0.3046255783680322,
+  "k250_roc": 0.8301387019512007,
+  "k1000_pr": 0.30401614043292063,
+  "k1000_roc": 0.8301698491422825,
+  "status": "ok"
+}

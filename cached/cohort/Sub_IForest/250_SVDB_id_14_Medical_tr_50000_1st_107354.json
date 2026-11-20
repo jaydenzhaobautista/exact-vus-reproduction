@@ -1,0 +1,19 @@
+{
+  "file": "250_SVDB_id_14_Medical_tr_50000_1st_107354.csv",
+  "model": "Sub_IForest",
+  "n": 230400,
+  "positives": 6469,
+  "buffer": 95,
+  "data_sha256": "2e39e0840f2984b96927d0bf072bf1cad09731aba4b222f23333a60892b82c9c",
+  "score_cached": false,
+  "detector_seconds": 2.8360795418266207,
+  "score_sha256": "0e61908082799d53526f22223efb54da9bfe9b30d1af6d80f0c3317440eb3436",
+  "metric_seconds": 1.1657217082101852,
+  "exact_pr": 0.2239205179543036,
+  "exact_roc": 0.89789329871825,
+  "k250_pr": 0.22553178742208405,
+  "k250_roc": 0.8979146821602854,
+  "k1000_pr": 0.22463345489609896,
+  "k1000_roc": 0.8979268578296545,
+  "status": "ok"
+}

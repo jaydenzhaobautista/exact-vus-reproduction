@@ -1,0 +1,19 @@
+{
+  "file": "271_IOPS_id_12_WebService_tr_500_1st_341.csv",
+  "model": "Sub_PCA",
+  "n": 8784,
+  "positives": 116,
+  "buffer": 288,
+  "data_sha256": "2bebd902b822b8c3f1960c7b2e4fe16ebc66dab9a3f3f611f2987c51e556ab2c",
+  "score_cached": false,
+  "detector_seconds": 0.4085847910027951,
+  "score_sha256": "f7411bfb20ae33ba1f9966ca4ed9f5d169a46e5b0a2553d9c36c0ca31ca950e7",
+  "metric_seconds": 0.15480591589584947,
+  "exact_pr": 0.14369872288646052,
+  "exact_roc": 0.6502874608658289,
+  "k250_pr": 0.14590941974015573,
+  "k250_roc": 0.65018705139729,
+  "k1000_pr": 0.1441109682316451,
+  "k1000_roc": 0.6503204172632061,
+  "status": "ok"
+}

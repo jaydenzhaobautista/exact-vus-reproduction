@@ -1,0 +1,19 @@
+{
+  "file": "405_UCR_id_103_Sensor_tr_2827_1st_5988.csv",
+  "model": "LOF",
+  "n": 11308,
+  "positives": 97,
+  "buffer": 98,
+  "data_sha256": "374ad5dd3cc100925e701e265a4cc8768898b32e23464c97604f49d098d45939",
+  "score_cached": false,
+  "detector_seconds": 0.025818583089858294,
+  "score_sha256": "9814560d8ef72db0c36ba6c561df719662ba399d76acdb6535cfb32cfe104e91",
+  "metric_seconds": 0.036220791982486844,
+  "exact_pr": 0.020160628644904595,
+  "exact_roc": 0.6183880313388093,
+  "k250_pr": 0.01995424541595229,
+  "k250_roc": 0.617487016804505,
+  "k1000_pr": 0.02015758743835158,
+  "k1000_roc": 0.6184339374862102,
+  "status": "ok"
+}

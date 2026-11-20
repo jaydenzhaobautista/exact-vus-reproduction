@@ -1,0 +1,19 @@
+{
+  "file": "139_WSD_id_111_WebService_tr_1701_1st_1801.csv",
+  "model": "Sub_PCA",
+  "n": 18381,
+  "positives": 87,
+  "buffer": 4,
+  "data_sha256": "85e6960015f1bb0ea0822fed6b37f3b8c6e365af5879cd708165a126177c2d3e",
+  "score_cached": false,
+  "detector_seconds": 0.005125416209921241,
+  "score_sha256": "14a35607431fc0dfc245ea594730cc084f1c44b664d2aa1b3cddbee25fb0975b",
+  "metric_seconds": 0.004281790927052498,
+  "exact_pr": 0.71543137652195,
+  "exact_roc": 0.9560699573885248,
+  "k250_pr": 0.6111282572409504,
+  "k250_roc": 0.9555470263082867,
+  "k1000_pr": 0.68592509462504,
+  "k1000_roc": 0.9560343685975905,
+  "status": "ok"
+}

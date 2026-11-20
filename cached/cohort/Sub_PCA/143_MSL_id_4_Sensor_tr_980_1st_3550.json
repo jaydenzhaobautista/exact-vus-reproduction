@@ -1,0 +1,19 @@
+{
+  "file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+  "model": "Sub_PCA",
+  "n": 3922,
+  "positives": 151,
+  "buffer": 260,
+  "data_sha256": "29aed92fe8ce88d04b1e3d55a17003454c7a2a00d0641a076e1813d778c067cf",
+  "score_cached": false,
+  "detector_seconds": 0.09862745809368789,
+  "score_sha256": "2492161fc7229a1ae125f23f7bcc242098a3f639186ac899eddaa4eaa00e9442",
+  "metric_seconds": 0.039711833000183105,
+  "exact_pr": 0.9996513657673762,
+  "exact_roc": 0.9999865298757404,
+  "k250_pr": 0.9995165377284071,
+  "k250_roc": 0.9999862732286269,
+  "k1000_pr": 0.9996239414593938,
+  "k1000_roc": 0.9999867442676261,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv",
+  "model": "Sub_PCA",
+  "n": 100000,
+  "positives": 200,
+  "buffer": 49,
+  "data_sha256": "4c685ccce1e6ea455e6a131b1566bb200681ad2d9d7943f026a8919ff9658fc0",
+  "score_cached": false,
+  "detector_seconds": 0.1440112921409309,
+  "score_sha256": "473b679c6fb6f1cc0441dcea5b95ff0d0d3de1a5735f6b7f8f5c8a7f19a5c7a9",
+  "metric_seconds": 0.14776108413934708,
+  "exact_pr": 0.004467846761792844,
+  "exact_roc": 0.6642509426224401,
+  "k250_pr": 0.004526122467701422,
+  "k250_roc": 0.6642014269803296,
+  "k1000_pr": 0.004481577645814247,
+  "k1000_roc": 0.6642621434156877,
+  "status": "ok"
+}

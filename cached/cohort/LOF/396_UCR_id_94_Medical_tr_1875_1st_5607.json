@@ -1,0 +1,19 @@
+{
+  "file": "396_UCR_id_94_Medical_tr_1875_1st_5607.csv",
+  "model": "LOF",
+  "n": 7501,
+  "positives": 27,
+  "buffer": 154,
+  "data_sha256": "eed71d47672bee18e4d597b6095badb1deb8e1c4b6d9ea2c1d78f23e5a3e0054",
+  "score_cached": false,
+  "detector_seconds": 0.024038749979808927,
+  "score_sha256": "94b0bbe5b18eda1ccb56fac28811926bea2887e276b50c3bf2db80675e67f91a",
+  "metric_seconds": 0.05791533295996487,
+  "exact_pr": 0.009069188942429052,
+  "exact_roc": 0.7338200916383981,
+  "k250_pr": 0.009041381223536817,
+  "k250_roc": 0.7337897583908317,
+  "k1000_pr": 0.009066605072155249,
+  "k1000_roc": 0.7338417649890776,
+  "status": "ok"
+}

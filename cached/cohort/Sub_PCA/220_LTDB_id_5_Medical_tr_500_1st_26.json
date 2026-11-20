@@ -1,0 +1,19 @@
+{
+  "file": "220_LTDB_id_5_Medical_tr_500_1st_26.csv",
+  "model": "Sub_PCA",
+  "n": 100000,
+  "positives": 31565,
+  "buffer": 73,
+  "data_sha256": "3a6fb599b5edabae26a3519bfb093b9d2d60e6637acbc2d87ca7a5324c9ce09f",
+  "score_cached": false,
+  "detector_seconds": 0.3225783749949187,
+  "score_sha256": "b11d4a13334390ff0d3136982a8a2f7e9d9a91eabb238c44eaaa99ea56b1612f",
+  "metric_seconds": 0.26241445797495544,
+  "exact_pr": 0.7455947500354816,
+  "exact_roc": 0.8037049952157688,
+  "k250_pr": 0.7442241365489568,
+  "k250_roc": 0.8036977030449254,
+  "k1000_pr": 0.7452542363420177,
+  "k1000_roc": 0.803707707838688,
+  "status": "ok"
+}

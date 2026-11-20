@@ -1,0 +1,19 @@
+{
+  "file": "228_MGAB_id_4_Synthetic_tr_25000_1st_38948.csv",
+  "model": "Sub_HBOS",
+  "n": 100000,
+  "positives": 200,
+  "buffer": 48,
+  "data_sha256": "bcfea34fd1c2aaa55f73d5cff0e2e346adbc4d895860377190232c26d65ff705",
+  "score_cached": false,
+  "detector_seconds": 0.28019070788286626,
+  "score_sha256": "1ffb29129ecc5bb9b0837a076e921d38216904a7560c408b0480a0aa5504e15f",
+  "metric_seconds": 0.1560586669947952,
+  "exact_pr": 0.006485337715493652,
+  "exact_roc": 0.6866758894269579,
+  "k250_pr": 0.006528786770216159,
+  "k250_roc": 0.6867370689001643,
+  "k1000_pr": 0.0065142856660813315,
+  "k1000_roc": 0.6866562871670426,
+  "status": "ok"
+}

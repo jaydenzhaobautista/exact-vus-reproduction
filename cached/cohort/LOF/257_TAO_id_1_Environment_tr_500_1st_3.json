@@ -1,0 +1,19 @@
+{
+  "file": "257_TAO_id_1_Environment_tr_500_1st_3.csv",
+  "model": "LOF",
+  "n": 10000,
+  "positives": 954,
+  "buffer": 91,
+  "data_sha256": "53f920b97eb30d8760f3bcf9165e6753669f907e85ab0562f8be1f4db457ffcd",
+  "score_cached": false,
+  "detector_seconds": 0.024256415897980332,
+  "score_sha256": "f3bbb8574f6a58c339c682d088f4cbf7a959d728a2521ed1223d7b40d5b710de",
+  "metric_seconds": 0.04716220893897116,
+  "exact_pr": 0.8851504869733836,
+  "exact_roc": 0.9617424701651845,
+  "k250_pr": 0.8845970417385749,
+  "k250_roc": 0.9617423626907903,
+  "k1000_pr": 0.8850357427246844,
+  "k1000_roc": 0.9617425977602515,
+  "status": "ok"
+}

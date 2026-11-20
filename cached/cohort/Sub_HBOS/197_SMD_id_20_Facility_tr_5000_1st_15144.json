@@ -1,0 +1,19 @@
+{
+  "file": "197_SMD_id_20_Facility_tr_5000_1st_15144.csv",
+  "model": "Sub_HBOS",
+  "n": 20000,
+  "positives": 908,
+  "buffer": 125,
+  "data_sha256": "e0257691f8b675fc5d5b722ed027c289932bad8aaa17f83d7d31168a14b23dba",
+  "score_cached": false,
+  "detector_seconds": 0.10651662503369153,
+  "score_sha256": "e9103de09816a19da4b09ea00b6b24c6c0c2c9cdd9a9182e901a56a10bc3063d",
+  "metric_seconds": 0.060664416989311576,
+  "exact_pr": 0.5612437144466849,
+  "exact_roc": 0.9754916114650145,
+  "k250_pr": 0.5531506704960378,
+  "k250_roc": 0.9754276361163787,
+  "k1000_pr": 0.5615285518044968,
+  "k1000_roc": 0.9754984212490988,
+  "status": "ok"
+}

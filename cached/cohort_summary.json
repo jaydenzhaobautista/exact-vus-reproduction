@@ -1,0 +1,60 @@
+{
+  "completed": 1400,
+  "models": {
+    "LOF": {
+      "n": 350,
+      "mean_exact": 0.17772642590456167,
+      "mean_k250": 0.1648105346275141,
+      "mean_absolute_error": 0.01454781866149201,
+      "max_absolute_error": 0.31311353296518063,
+      "errors_above_01": 74,
+      "errors_above_05": 29
+    },
+    "Sub_HBOS": {
+      "n": 350,
+      "mean_exact": 0.35878193972974776,
+      "mean_k250": 0.34887636812764794,
+      "mean_absolute_error": 0.01364352500570961,
+      "max_absolute_error": 0.46954552023359214,
+      "errors_above_01": 60,
+      "errors_above_05": 24
+    },
+    "Sub_IForest": {
+      "n": 350,
+      "mean_exact": 0.3531377672747681,
+      "mean_k250": 0.34575597673626834,
+      "mean_absolute_error": 0.008686472921550364,
+      "max_absolute_error": 0.49480346137290837,
+      "errors_above_01": 52,
+      "errors_above_05": 15
+    },
+    "Sub_PCA": {
+      "n": 350,
+      "mean_exact": 0.42871142214659536,
+      "mean_k250": 0.4171418949341611,
+      "mean_absolute_error": 0.014182387283946392,
+      "max_absolute_error": 0.708870267919697,
+      "errors_above_01": 70,
+      "errors_above_05": 27
+    }
+  },
+  "complete_series": 350,
+  "selection": {
+    "250": {
+      "changed": 19,
+      "max_regret": 0.20048106743455096,
+      "mean_regret_all": 0.0018684891575034793,
+      "regret_above_01": 7,
+      "pair_reversals": 69,
+      "pair_count": 2100
+    },
+    "1000": {
+      "changed": 4,
+      "max_regret": 0.02329278940484425,
+      "mean_regret_all": 7.388958247197855e-05,
+      "regret_above_01": 1,
+      "pair_reversals": 24,
+      "pair_count": 2100
+    }
+  }
+}

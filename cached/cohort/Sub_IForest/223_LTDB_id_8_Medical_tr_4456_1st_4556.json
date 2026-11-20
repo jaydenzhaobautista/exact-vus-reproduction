@@ -1,0 +1,19 @@
+{
+  "file": "223_LTDB_id_8_Medical_tr_4456_1st_4556.csv",
+  "model": "Sub_IForest",
+  "n": 100000,
+  "positives": 16159,
+  "buffer": 114,
+  "data_sha256": "31c6a8056d11070d6df21fd76b620e780e0bb17f8bc1d0f9327437a1540d3333",
+  "score_cached": false,
+  "detector_seconds": 1.025225916178897,
+  "score_sha256": "7747b78509cbf497105365a19ce1187a8dc26fb2b14f7b1d1d3df357282f949e",
+  "metric_seconds": 0.5169891659170389,
+  "exact_pr": 0.7474968782996693,
+  "exact_roc": 0.8569946830663976,
+  "k250_pr": 0.7465763595688959,
+  "k250_roc": 0.8570007844581568,
+  "k1000_pr": 0.7472725511476126,
+  "k1000_roc": 0.8569918242226935,
+  "status": "ok"
+}

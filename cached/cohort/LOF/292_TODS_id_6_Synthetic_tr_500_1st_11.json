@@ -1,0 +1,19 @@
+{
+  "file": "292_TODS_id_6_Synthetic_tr_500_1st_11.csv",
+  "model": "LOF",
+  "n": 5000,
+  "positives": 261,
+  "buffer": 100,
+  "data_sha256": "938ee3a17d0f40514e5aebe03effb7b146c9cc0e8ee1494308adf1de189dfb4b",
+  "score_cached": false,
+  "detector_seconds": 0.0154559591319412,
+  "score_sha256": "09cb399fdcae167279ed3a59abe172619623db6ddc2a96adab5e1d90a350f13e",
+  "metric_seconds": 0.04127870802767575,
+  "exact_pr": 0.7852807890216533,
+  "exact_roc": 0.9610437778879087,
+  "k250_pr": 0.7862925330469853,
+  "k250_roc": 0.9610553055453237,
+  "k1000_pr": 0.7850801926272504,
+  "k1000_roc": 0.9610487329012523,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "870_OPPORTUNITY_id_29_HumanActivity_tr_1477_1st_1577.csv",
+  "model": "Sub_IForest",
+  "n": 18011,
+  "positives": 396,
+  "buffer": 78,
+  "data_sha256": "59c62fab6a3d48ce4a852de3f7b0fd242201da671c1cd4c17851341e243a2357",
+  "score_cached": false,
+  "detector_seconds": 0.3052982499357313,
+  "score_sha256": "58a55b037e6846e6a9d278488d77fca41059772ec9bf1891090e86f21e4b9078",
+  "metric_seconds": 0.04267429211176932,
+  "exact_pr": 0.9855542324698862,
+  "exact_roc": 0.9996141438081281,
+  "k250_pr": 0.9783754552066579,
+  "k250_roc": 0.9995620918875365,
+  "k1000_pr": 0.9845883550537825,
+  "k1000_roc": 0.9996176933502323,
+  "status": "ok"
+}

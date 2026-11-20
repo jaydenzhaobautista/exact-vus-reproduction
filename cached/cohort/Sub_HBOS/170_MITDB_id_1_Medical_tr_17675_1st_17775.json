@@ -1,0 +1,19 @@
+{
+  "file": "170_MITDB_id_1_Medical_tr_17675_1st_17775.csv",
+  "model": "Sub_HBOS",
+  "n": 500000,
+  "positives": 22845,
+  "buffer": 125,
+  "data_sha256": "a606f3cb9297bd82531b7509dfff6afc909c01cc04fb13a599a8a6455ae33ca7",
+  "score_cached": false,
+  "detector_seconds": 3.574665832798928,
+  "score_sha256": "4919b9773891081916189c3cea48147924dd449efc3dc90ee0c235e606da388b",
+  "metric_seconds": 2.7518398340325803,
+  "exact_pr": 0.06036235300994023,
+  "exact_roc": 0.5780302521757414,
+  "k250_pr": 0.06043141025896501,
+  "k250_roc": 0.578045559577239,
+  "k1000_pr": 0.060421710472642116,
+  "k1000_roc": 0.5780540779724754,
+  "status": "ok"
+}

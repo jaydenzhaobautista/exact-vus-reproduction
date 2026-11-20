@@ -1,0 +1,19 @@
+{
+  "file": "203_SMD_id_26_Facility_tr_7174_1st_21230.csv",
+  "model": "Sub_IForest",
+  "n": 28696,
+  "positives": 198,
+  "buffer": 125,
+  "data_sha256": "a3d37ae0e041f88bac9c5588496e6ce9a4667c8fcdfb7fc0ef1ecc9b4774ead2",
+  "score_cached": false,
+  "detector_seconds": 0.4589722908567637,
+  "score_sha256": "31ceb7c8f63bb37c7f9efc2b5b0135d3f74bada9a7508bc43f34531a26881b7e",
+  "metric_seconds": 0.10668854112736881,
+  "exact_pr": 0.015952375232909904,
+  "exact_roc": 0.7108835929073293,
+  "k250_pr": 0.016098425528047914,
+  "k250_roc": 0.7111415014774465,
+  "k1000_pr": 0.015975497484555252,
+  "k1000_roc": 0.7107970726820958,
+  "status": "ok"
+}

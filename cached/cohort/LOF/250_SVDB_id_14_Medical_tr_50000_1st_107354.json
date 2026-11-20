@@ -1,0 +1,19 @@
+{
+  "file": "250_SVDB_id_14_Medical_tr_50000_1st_107354.csv",
+  "model": "LOF",
+  "n": 230400,
+  "positives": 6469,
+  "buffer": 95,
+  "data_sha256": "2e39e0840f2984b96927d0bf072bf1cad09731aba4b222f23333a60892b82c9c",
+  "score_cached": false,
+  "detector_seconds": 3.6210160420741886,
+  "score_sha256": "3e1f9b40e9804d5ec3a5962f8c892f8b52eaf6c27e1d0a200ed2a040db6d6ec9",
+  "metric_seconds": 0.6390774159226567,
+  "exact_pr": 0.0319659957374933,
+  "exact_roc": 0.515969852090582,
+  "k250_pr": 0.031268191268423,
+  "k250_roc": 0.5159373415505036,
+  "k1000_pr": 0.03177270252985221,
+  "k1000_roc": 0.5156019839870941,
+  "status": "ok"
+}

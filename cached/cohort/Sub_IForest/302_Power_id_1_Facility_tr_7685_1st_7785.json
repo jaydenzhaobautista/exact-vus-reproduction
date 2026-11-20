@@ -1,0 +1,19 @@
+{
+  "file": "302_Power_id_1_Facility_tr_7685_1st_7785.csv",
+  "model": "Sub_IForest",
+  "n": 35040,
+  "positives": 3000,
+  "buffer": 96,
+  "data_sha256": "e66b44632cace27b973a55465cb08843715c5d050ed90763d766bc4c61c3ba2b",
+  "score_cached": false,
+  "detector_seconds": 0.5978523341473192,
+  "score_sha256": "ea6c98bf3c2dbfea70d756dbc999df166a2f831f32fafda84041db6ed11daea8",
+  "metric_seconds": 0.13136474997736514,
+  "exact_pr": 0.0736171344840884,
+  "exact_roc": 0.4375258254022078,
+  "k250_pr": 0.07366877301865342,
+  "k250_roc": 0.4375027523016259,
+  "k1000_pr": 0.07364100612438008,
+  "k1000_roc": 0.4375372641990913,
+  "status": "ok"
+}

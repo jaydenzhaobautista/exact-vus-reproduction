@@ -1,0 +1,19 @@
+{
+  "file": "249_SVDB_id_13_Medical_tr_50000_1st_54982.csv",
+  "model": "Sub_HBOS",
+  "n": 230400,
+  "positives": 8578,
+  "buffer": 131,
+  "data_sha256": "32d872928359d66bc0cb9e9394b1866d269c4d40ca41bad8fd7dd36172fe42fe",
+  "score_cached": false,
+  "detector_seconds": 2.176746374927461,
+  "score_sha256": "d242626ae285cb71c3f09ac65b7f831ac492c51e32614fc42f76ae9627bf304b",
+  "metric_seconds": 1.5819850000552833,
+  "exact_pr": 0.07696545773738662,
+  "exact_roc": 0.6316093354759108,
+  "k250_pr": 0.07737170031008535,
+  "k250_roc": 0.6315838860671806,
+  "k1000_pr": 0.07722494718988292,
+  "k1000_roc": 0.6315955599454487,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+  "model": "Sub_PCA",
+  "n": 2499,
+  "positives": 238,
+  "buffer": 8,
+  "data_sha256": "0de0b629a8dc0c7b7f086fce457c2f0f36c4e33e93b95030e11ba1eb8addf8ab",
+  "score_cached": false,
+  "detector_seconds": 0.0015639581251889467,
+  "score_sha256": "71ecfce7b3b4dc7e604204b767ef4cd0300e66c4cc4f66afd811e4fd72e37a0c",
+  "metric_seconds": 0.0014824578538537025,
+  "exact_pr": 0.19134690486513328,
+  "exact_roc": 0.5406791064342498,
+  "k250_pr": 0.18743512066838947,
+  "k250_roc": 0.5406645651090618,
+  "k1000_pr": 0.19063246749507998,
+  "k1000_roc": 0.5406805471403273,
+  "status": "ok"
+}

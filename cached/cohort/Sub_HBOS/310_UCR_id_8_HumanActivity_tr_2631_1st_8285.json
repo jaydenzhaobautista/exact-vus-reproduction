@@ -1,0 +1,19 @@
+{
+  "file": "310_UCR_id_8_HumanActivity_tr_2631_1st_8285.csv",
+  "model": "Sub_HBOS",
+  "n": 10524,
+  "positives": 30,
+  "buffer": 24,
+  "data_sha256": "3b541495a72acae4119746713f9abb3adb65c77d07794eeb0da0d992a03f2590",
+  "score_cached": false,
+  "detector_seconds": 0.01286641601473093,
+  "score_sha256": "c490423ea87681e47c443c337f56a00935e73c84d3f195fcf17fd8562f7498d4",
+  "metric_seconds": 0.019845166010782123,
+  "exact_pr": 0.17181700572495312,
+  "exact_roc": 0.541126287207296,
+  "k250_pr": 0.07091945531187277,
+  "k250_roc": 0.5406326485353964,
+  "k1000_pr": 0.10572348536661355,
+  "k1000_roc": 0.5410821864842856,
+  "status": "ok"
+}

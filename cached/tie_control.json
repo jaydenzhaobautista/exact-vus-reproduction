@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "perfect_distinct",
+    "exact": 1.0,
+    "sampled": 0.09726368159203966
+  },
+  {
+    "kind": "perfect_tied",
+    "exact": 1.0,
+    "sampled": 1.0
+  },
+  {
+    "kind": "inferior_tied",
+    "exact": 0.9523809523809522,
+    "sampled": 0.9523809523809512
+  }
+]

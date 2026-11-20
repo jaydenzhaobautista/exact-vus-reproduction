@@ -1,0 +1,19 @@
+{
+  "file": "253_SVDB_id_17_Medical_tr_17803_1st_17903.csv",
+  "model": "Sub_PCA",
+  "n": 130400,
+  "positives": 3941,
+  "buffer": 114,
+  "data_sha256": "ec91da0ce1dcf1c759ee2ca5402cc8e57f8d9a5a93a444b4f211bb802406dee7",
+  "score_cached": false,
+  "detector_seconds": 0.7826902500819415,
+  "score_sha256": "11fec5ead513d37a976ca86348bcb553cc4f8fb2a37872b2ba03ae129280f0e9",
+  "metric_seconds": 0.6126026250422001,
+  "exact_pr": 0.6110002569084749,
+  "exact_roc": 0.7872749899979784,
+  "k250_pr": 0.5958570073604778,
+  "k250_roc": 0.7872284204888508,
+  "k1000_pr": 0.60777833522013,
+  "k1000_roc": 0.7872684076430382,
+  "status": "ok"
+}

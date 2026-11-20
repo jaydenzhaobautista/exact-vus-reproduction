@@ -1,0 +1,19 @@
+{
+  "file": "344_UCR_id_42_Sensor_tr_2851_1st_5365.csv",
+  "model": "Sub_PCA",
+  "n": 11406,
+  "positives": 15,
+  "buffer": 98,
+  "data_sha256": "0648b3084577cb31bc105046cf59c59f2d880cbec62cd28993d5c3518a90d63a",
+  "score_cached": false,
+  "detector_seconds": 0.04331029090099037,
+  "score_sha256": "376b61d421ecb3e364aeeb6bcb7f82abece9e96f58d145bc985716e7308d5ddb",
+  "metric_seconds": 0.04344395804218948,
+  "exact_pr": 0.0024723343497372206,
+  "exact_roc": 0.5798913515121826,
+  "k250_pr": 0.0024931711937444903,
+  "k250_roc": 0.5801218621461646,
+  "k1000_pr": 0.0024746577941782617,
+  "k1000_roc": 0.5798764702238268,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "371_UCR_id_69_Medical_tr_1853_1st_6200.csv",
+  "model": "Sub_IForest",
+  "n": 7415,
+  "positives": 170,
+  "buffer": 173,
+  "data_sha256": "0b0c5d61ddf7e75a32a9b219a8d3d766afeffb425114284f65976b5bcf3be238",
+  "score_cached": false,
+  "detector_seconds": 0.2500916658900678,
+  "score_sha256": "ba663bc924553dad70797e66943ccf51a1030a405f3d499a3d6bf384716fcf2d",
+  "metric_seconds": 0.14295108313672245,
+  "exact_pr": 0.03273538656518207,
+  "exact_roc": 0.6138396992687813,
+  "k250_pr": 0.03268791786628627,
+  "k250_roc": 0.613798638158621,
+  "k1000_pr": 0.032679729956559024,
+  "k1000_roc": 0.613838904995582,
+  "status": "ok"
+}

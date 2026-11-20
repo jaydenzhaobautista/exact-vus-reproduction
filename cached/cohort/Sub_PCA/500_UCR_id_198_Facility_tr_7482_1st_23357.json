@@ -1,0 +1,19 @@
+{
+  "file": "500_UCR_id_198_Facility_tr_7482_1st_23357.csv",
+  "model": "Sub_PCA",
+  "n": 29931,
+  "positives": 360,
+  "buffer": 168,
+  "data_sha256": "72e97ef1a0f5807d74c55b725bc907f260ac721de55566d92f0caa8292bfa98f",
+  "score_cached": false,
+  "detector_seconds": 0.3696025409735739,
+  "score_sha256": "4ff83131b46df8bbe8062cbdd5e4b027d2a0f3ab5ea830a129beb858322351d7",
+  "metric_seconds": 0.15493337507359684,
+  "exact_pr": 0.006696524033740012,
+  "exact_roc": 0.03757310526950167,
+  "k250_pr": 0.007795950407431536,
+  "k250_roc": 0.03767311197015722,
+  "k1000_pr": 0.006953158753501902,
+  "k1000_roc": 0.03757081675328604,
+  "status": "ok"
+}

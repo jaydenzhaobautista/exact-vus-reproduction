@@ -1,0 +1,19 @@
+{
+  "file": "296_TODS_id_10_Synthetic_tr_500_1st_26.csv",
+  "model": "Sub_PCA",
+  "n": 5000,
+  "positives": 204,
+  "buffer": 100,
+  "data_sha256": "72aa0de1c9535f25a6f9f07d90f7109d2f8735f40e395230b442a9db6fdf0b72",
+  "score_cached": false,
+  "detector_seconds": 0.02607291704043746,
+  "score_sha256": "d5e7d631322351d247698db7de9c5432bf4c8d6fb98031e55f77d8b0eaac98df",
+  "metric_seconds": 0.0374372499063611,
+  "exact_pr": 0.7586644952688796,
+  "exact_roc": 0.871258169735006,
+  "k250_pr": 0.7582437568807083,
+  "k250_roc": 0.8712110388752762,
+  "k1000_pr": 0.7585971635491682,
+  "k1000_roc": 0.8712336457241974,
+  "status": "ok"
+}

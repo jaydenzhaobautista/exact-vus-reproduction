@@ -1,0 +1,19 @@
+{
+  "file": "019_NAB_id_19_Facility_tr_1007_1st_1171.csv",
+  "model": "Sub_HBOS",
+  "n": 4031,
+  "positives": 400,
+  "buffer": 8,
+  "data_sha256": "9f7c0c79aa6cebd20ba911a3bd71ca4b95230bbd75a48bde5fcdb0e4c98aa0a8",
+  "score_cached": false,
+  "detector_seconds": 0.0022671250626444817,
+  "score_sha256": "b1fe490a7df070c06dc7ba72a4b4f662494d0334d0992a51919c50ffbc2da8c0",
+  "metric_seconds": 0.0016690411139279604,
+  "exact_pr": 0.13928789362155247,
+  "exact_roc": 0.5171805318620823,
+  "k250_pr": 0.13468926802493847,
+  "k250_roc": 0.5171611151124954,
+  "k1000_pr": 0.1375762305303011,
+  "k1000_roc": 0.5171815245723058,
+  "status": "ok"
+}

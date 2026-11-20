@@ -1,0 +1,19 @@
+{
+  "file": "310_UCR_id_8_HumanActivity_tr_2631_1st_8285.csv",
+  "model": "Sub_IForest",
+  "n": 10524,
+  "positives": 30,
+  "buffer": 24,
+  "data_sha256": "3b541495a72acae4119746713f9abb3adb65c77d07794eeb0da0d992a03f2590",
+  "score_cached": false,
+  "detector_seconds": 0.24039820907637477,
+  "score_sha256": "649c22a25b232db11c0147cc496d4da9be8fec670a23f898b4d8433b232b8bb5",
+  "metric_seconds": 0.014248125022277236,
+  "exact_pr": 0.0751048225451702,
+  "exact_roc": 0.5285995982076396,
+  "k250_pr": 0.05499070242622395,
+  "k250_roc": 0.5287356647546506,
+  "k1000_pr": 0.056975747110368014,
+  "k1000_roc": 0.5285529233723214,
+  "status": "ok"
+}

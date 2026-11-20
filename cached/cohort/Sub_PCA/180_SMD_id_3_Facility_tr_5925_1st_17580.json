@@ -1,0 +1,19 @@
+{
+  "file": "180_SMD_id_3_Facility_tr_5925_1st_17580.csv",
+  "model": "Sub_PCA",
+  "n": 23703,
+  "positives": 161,
+  "buffer": 11,
+  "data_sha256": "e668c166f316a25d227abe23b969eb9e57d0f17263c15c71a51693c9efed2fe5",
+  "score_cached": false,
+  "detector_seconds": 0.029841750161722302,
+  "score_sha256": "23dc30949dcecbc662630640d31e1a8dfe0029ae2cdeb537a7b50e9a3d87b8cf",
+  "metric_seconds": 0.00717429188080132,
+  "exact_pr": 0.8077014215007822,
+  "exact_roc": 0.8968364287616087,
+  "k250_pr": 0.7414324342319564,
+  "k250_roc": 0.8939658638330132,
+  "k1000_pr": 0.8014221492408243,
+  "k1000_roc": 0.8943077811602974,
+  "status": "ok"
+}

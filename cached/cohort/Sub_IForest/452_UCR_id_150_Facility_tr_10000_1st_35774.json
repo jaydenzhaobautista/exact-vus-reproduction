@@ -1,0 +1,19 @@
+{
+  "file": "452_UCR_id_150_Facility_tr_10000_1st_35774.csv",
+  "model": "Sub_IForest",
+  "n": 40000,
+  "positives": 100,
+  "buffer": 108,
+  "data_sha256": "7265eb3620aa8b725bc365cac1d5416608054a505777b99a2f81899db0465205",
+  "score_cached": false,
+  "detector_seconds": 0.5955853329505771,
+  "score_sha256": "223d58c95b3dc5d00169c5fd367b87706011664527ac2ce01a0228503c1b281c",
+  "metric_seconds": 0.16280975006520748,
+  "exact_pr": 0.257050992149512,
+  "exact_roc": 0.9716180005989987,
+  "k250_pr": 0.17213298200803653,
+  "k250_roc": 0.9713664050077526,
+  "k1000_pr": 0.24346507928262964,
+  "k1000_roc": 0.9716272170505917,
+  "status": "ok"
+}

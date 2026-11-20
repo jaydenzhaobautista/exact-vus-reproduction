@@ -1,0 +1,19 @@
+{
+  "file": "723_YAHOO_id_173_WebService_tr_500_1st_1214.csv",
+  "model": "Sub_HBOS",
+  "n": 1420,
+  "positives": 2,
+  "buffer": 48,
+  "data_sha256": "9ade440676268d8c1516f2fabd98cf4e5a29b4d753b8f296d65fd35e2fee0d1d",
+  "score_cached": false,
+  "detector_seconds": 0.004544875118881464,
+  "score_sha256": "8ea0326ffef45282ed528bc4bae3e6c849a9c357eddbb3b792fe663adb467dfc",
+  "metric_seconds": 0.006210624938830733,
+  "exact_pr": 0.799518932565449,
+  "exact_roc": 0.9987119940669104,
+  "k250_pr": 0.7962389502348426,
+  "k250_roc": 0.9986982134392969,
+  "k1000_pr": 0.806517841535777,
+  "k1000_roc": 0.9987140689295804,
+  "status": "ok"
+}

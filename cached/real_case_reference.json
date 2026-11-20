@@ -1,0 +1,34 @@
+[
+  {
+    "file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+    "model": "Sub_PCA",
+    "implementation": "upstream",
+    "thresholds": 250,
+    "value": 0.25246268181602305,
+    "seconds": 0.0653409999795258
+  },
+  {
+    "file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+    "model": "Sub_PCA",
+    "implementation": "upstream",
+    "thresholds": 1000,
+    "value": 0.7697029972087421,
+    "seconds": 0.1548037079628557
+  },
+  {
+    "file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+    "model": "Sub_PCA",
+    "implementation": "compiled",
+    "thresholds": 20000,
+    "value": 0.9613329497357201,
+    "seconds": 0.18409779109060764
+  },
+  {
+    "file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+    "model": "Sub_PCA",
+    "implementation": "upstream",
+    "thresholds": 20000,
+    "value": 0.9613329497357201,
+    "seconds": 3.373978750081733
+  }
+]

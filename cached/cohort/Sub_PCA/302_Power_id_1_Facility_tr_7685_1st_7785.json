@@ -1,0 +1,19 @@
+{
+  "file": "302_Power_id_1_Facility_tr_7685_1st_7785.csv",
+  "model": "Sub_PCA",
+  "n": 35040,
+  "positives": 3000,
+  "buffer": 96,
+  "data_sha256": "e66b44632cace27b973a55465cb08843715c5d050ed90763d766bc4c61c3ba2b",
+  "score_cached": false,
+  "detector_seconds": 0.18140683392994106,
+  "score_sha256": "75023512418df5631fa38907c741c50b669201a7e13be2aab03de08a247fb225",
+  "metric_seconds": 0.2048663329333067,
+  "exact_pr": 0.0756647956296064,
+  "exact_roc": 0.4593564122951165,
+  "k250_pr": 0.07606428883247382,
+  "k250_roc": 0.45931149517083847,
+  "k1000_pr": 0.07577983008292605,
+  "k1000_roc": 0.4593521808739042,
+  "status": "ok"
+}

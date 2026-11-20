@@ -1,0 +1,19 @@
+{
+  "file": "393_UCR_id_91_Environment_tr_2046_1st_4852.csv",
+  "model": "Sub_IForest",
+  "n": 8184,
+  "positives": 48,
+  "buffer": 24,
+  "data_sha256": "14e584f0019e4a31d3038b7426761e045c16152c59ead47bb6d861385d11c1b9",
+  "score_cached": false,
+  "detector_seconds": 0.2401104171294719,
+  "score_sha256": "0628a6deb7ebaba98fef903bf451739edb9fa9be2a7b05cf7a66c4fbcbaa2b72",
+  "metric_seconds": 0.012674582889303565,
+  "exact_pr": 0.0313612919542888,
+  "exact_roc": 0.7969399250742143,
+  "k250_pr": 0.03155707759547019,
+  "k250_roc": 0.7971541814186005,
+  "k1000_pr": 0.03149100473952492,
+  "k1000_roc": 0.7969291086960432,
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+{
+  "file": "331_UCR_id_29_Facility_tr_50000_1st_837400.csv",
+  "model": "LOF",
+  "n": 900000,
+  "positives": 1700,
+  "buffer": 125,
+  "data_sha256": "f133b5bf3e4559f763da6ab28e884fa20e6ac1b37c0b12561ef0075983f1bfec",
+  "score_sha256": "1151f3bd00785722cb57f821f054adec16ae2615bab9273c7df1972607a64d81",
+  "detector_seconds": 2.7686175000853837,
+  "metric_seconds": 0.07578570884652436,
+  "status": "ok",
+  "score_cached": false,
+  "n_jobs": 1,
+  "execution_note": "Public LOF with identical nearest-neighbor query reuse; full training sample and normalization preserved; see duplicate_query_verification.json",
+  "exact_pr": 0.02073489301008434,
+  "exact_roc": 0.5094263003071174,
+  "k250_pr": 0.002535121837010372,
+  "k250_roc": 0.50030892339436,
+  "k1000_pr": 0.002535121837010372,
+  "k1000_roc": 0.50030892339436
+}

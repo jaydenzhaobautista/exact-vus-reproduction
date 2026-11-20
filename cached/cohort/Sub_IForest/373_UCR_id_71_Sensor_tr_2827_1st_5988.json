@@ -1,0 +1,19 @@
+{
+  "file": "373_UCR_id_71_Sensor_tr_2827_1st_5988.csv",
+  "model": "Sub_IForest",
+  "n": 11308,
+  "positives": 97,
+  "buffer": 98,
+  "data_sha256": "73cb4864314ed889bbcf442453c765d4129930da2fd0424d7a9dd5d14ee2ed60",
+  "score_cached": false,
+  "detector_seconds": 0.26483408315107226,
+  "score_sha256": "bde2cc0cbafe2ea8d0414cc044a3c7b7ae530f3f849f473f2f229b762b480bc0",
+  "metric_seconds": 0.04894820787012577,
+  "exact_pr": 0.01835443315235454,
+  "exact_roc": 0.7714246460059351,
+  "k250_pr": 0.018474491053031408,
+  "k250_roc": 0.7714510559864459,
+  "k1000_pr": 0.01836717808684582,
+  "k1000_roc": 0.7713891855580249,
+  "status": "ok"
+}

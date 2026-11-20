@@ -1,0 +1,19 @@
+{
+  "file": "411_UCR_id_109_Environment_tr_2046_1st_4852.csv",
+  "model": "Sub_PCA",
+  "n": 8184,
+  "positives": 48,
+  "buffer": 24,
+  "data_sha256": "092ffefe96cfdd0ac8f86c2389eab1503a90e169e3695b6b6b8f8e94e65e5e14",
+  "score_cached": false,
+  "detector_seconds": 0.009522167034447193,
+  "score_sha256": "9338ab0da084bc3d8b05edf09d6cb78c468d8f886992799a135edf6ee70076c9",
+  "metric_seconds": 0.010536791989579797,
+  "exact_pr": 0.012399036101282077,
+  "exact_roc": 0.6548511337072324,
+  "k250_pr": 0.012463455430089128,
+  "k250_roc": 0.6548833872277577,
+  "k1000_pr": 0.012424647984384214,
+  "k1000_roc": 0.6548455905210693,
+  "status": "ok"
+}

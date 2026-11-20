@@ -1,0 +1,15 @@
+{
+  "tsbad_source": {
+    "url": "https://codeload.github.com/TheDatumOrg/TSB-AD/zip/303dffbfc11612995b17b06633f8c9d0ea0e38e5",
+    "commit": "303dffbfc11612995b17b06633f8c9d0ea0e38e5"
+  },
+  "tsbad_data": {
+    "url": "https://www.thedatum.org/datasets/TSB-AD-U.zip",
+    "sha256": "0c47020d3423723c70773736dbd800369f2b487328becbf339450d1ae5020961"
+  },
+  "nab": {
+    "url": "https://codeload.github.com/numenta/NAB/zip/refs/heads/master",
+    "sha256": "560c86161cdbd487a52f8e1050f7c4129744d862bcbd9d985a4fe8cf8f788bd5",
+    "note": "Historical master snapshot. Download must match this hash; cached score-file hashes support checking an equivalent archive if upstream packaging changes."
+  }
+}

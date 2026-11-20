@@ -1,0 +1,19 @@
+{
+  "file": "644_YAHOO_id_94_WebService_tr_500_1st_1078.csv",
+  "model": "Sub_IForest",
+  "n": 1435,
+  "positives": 75,
+  "buffer": 24,
+  "data_sha256": "b3e33579cdef073e3b5160799ef97f379d626398085b19dd50077f1abeea05d7",
+  "score_cached": false,
+  "detector_seconds": 0.10145287495106459,
+  "score_sha256": "9f2daf316806ea032f5ef4e2ff82dd33a88862651e1ccd98934c7e156fa69e8d",
+  "metric_seconds": 0.003709249896928668,
+  "exact_pr": 0.996476368451039,
+  "exact_roc": 0.999814538076385,
+  "k250_pr": 0.9948667667555136,
+  "k250_roc": 0.9997706877423392,
+  "k1000_pr": 0.9964837026277938,
+  "k1000_roc": 0.9998146165077576,
+  "status": "ok"
+}

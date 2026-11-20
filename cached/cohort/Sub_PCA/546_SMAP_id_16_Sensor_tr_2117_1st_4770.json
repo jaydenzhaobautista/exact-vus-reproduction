@@ -1,0 +1,19 @@
+{
+  "file": "546_SMAP_id_16_Sensor_tr_2117_1st_4770.csv",
+  "model": "Sub_PCA",
+  "n": 8469,
+  "positives": 121,
+  "buffer": 95,
+  "data_sha256": "a0ff7539d81f53eb904434968110033e257b3e8b3eb055aa28c19691d86c6860",
+  "score_cached": false,
+  "detector_seconds": 0.03661200008355081,
+  "score_sha256": "584a94e647410cb2bc2fd6a2c629a07bd791e6a28573f83180beff783cd9e2fd",
+  "metric_seconds": 0.049813083140179515,
+  "exact_pr": 0.008213086620782788,
+  "exact_roc": 0.01669869336899962,
+  "k250_pr": 0.00927561008625386,
+  "k250_roc": 0.016857202789289684,
+  "k1000_pr": 0.008453598868409093,
+  "k1000_roc": 0.01673896795132791,
+  "status": "ok"
+}

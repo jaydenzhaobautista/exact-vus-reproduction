@@ -1,0 +1,19 @@
+{
+  "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+  "model": "Sub_HBOS",
+  "n": 3031,
+  "positives": 200,
+  "buffer": 5,
+  "data_sha256": "5e9c42fc399ffce975cbb203d36ea4b9b701844f913aa6a7b307913c7722aa95",
+  "score_cached": false,
+  "detector_seconds": 0.0013339580036699772,
+  "score_sha256": "e3ee6952d487f7271a271152a7db378c8815cf66eb1b137a5949d5bec4bc2d7e",
+  "metric_seconds": 0.0009948750957846642,
+  "exact_pr": 0.13841651081077874,
+  "exact_roc": 0.6687464185636497,
+  "k250_pr": 0.13642199580129175,
+  "k250_roc": 0.668699615313915,
+  "k1000_pr": 0.13784498082810145,
+  "k1000_roc": 0.6687473016438337,
+  "status": "ok"
+}

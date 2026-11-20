@@ -1,0 +1,19 @@
+{
+  "file": "463_UCR_id_161_Environment_tr_2046_1st_6006.csv",
+  "model": "LOF",
+  "n": 8184,
+  "positives": 48,
+  "buffer": 24,
+  "data_sha256": "4b65a9e125372155a521e6020f3443d035f58fd6f65e0ce72d56eca6312c7c93",
+  "score_cached": false,
+  "detector_seconds": 0.016765916952863336,
+  "score_sha256": "0c9471a4ac4808693e12e85b37b2e7005c040fb620b027b62dc7b97dab47e1a0",
+  "metric_seconds": 0.009336250135675073,
+  "exact_pr": 0.3003003795220758,
+  "exact_roc": 0.9159407838431178,
+  "k250_pr": 0.11149178772813668,
+  "k250_roc": 0.9143025014089807,
+  "k1000_pr": 0.25187041445073494,
+  "k1000_roc": 0.9150134074180979,
+  "status": "ok"
+}

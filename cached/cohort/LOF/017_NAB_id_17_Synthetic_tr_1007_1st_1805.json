@@ -1,0 +1,19 @@
+{
+  "file": "017_NAB_id_17_Synthetic_tr_1007_1st_1805.csv",
+  "model": "LOF",
+  "n": 4031,
+  "positives": 402,
+  "buffer": 100,
+  "data_sha256": "aa207fe87a529d0731d5197055e387e113035b445da99eb7ead217edd8985786",
+  "score_cached": false,
+  "detector_seconds": 0.047036082949489355,
+  "score_sha256": "e659f6b987c16d5313942cfac0e984fb58fc50b608581b087f982ba3a4a02e32",
+  "metric_seconds": 0.01283595897257328,
+  "exact_pr": 0.11026041311339012,
+  "exact_roc": 0.5029483388309434,
+  "k250_pr": 0.11026041311339012,
+  "k250_roc": 0.5029483388309434,
+  "k1000_pr": 0.11026041311339012,
+  "k1000_roc": 0.5029483388309434,
+  "status": "ok"
+}

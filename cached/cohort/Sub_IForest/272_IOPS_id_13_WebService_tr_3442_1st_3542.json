@@ -1,0 +1,19 @@
+{
+  "file": "272_IOPS_id_13_WebService_tr_3442_1st_3542.csv",
+  "model": "Sub_IForest",
+  "n": 149156,
+  "positives": 633,
+  "buffer": 4,
+  "data_sha256": "9a2268c2376225f427ec5a9cd3c480a95968e84fc29ca5a276c9c6b94b4b72f8",
+  "score_cached": false,
+  "detector_seconds": 1.45314379199408,
+  "score_sha256": "5e19d815923f002c85e3d066d50c8e2838f5aa2342df94564f06e0879426fba2",
+  "metric_seconds": 0.03987137507647276,
+  "exact_pr": 0.0658056489163315,
+  "exact_roc": 0.8913019837988042,
+  "k250_pr": 0.04559288979800726,
+  "k250_roc": 0.8912799813447789,
+  "k1000_pr": 0.052830809244885014,
+  "k1000_roc": 0.891314880211076,
+  "status": "ok"
+}

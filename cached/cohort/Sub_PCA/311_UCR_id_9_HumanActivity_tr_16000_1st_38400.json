@@ -1,0 +1,19 @@
+{
+  "file": "311_UCR_id_9_HumanActivity_tr_16000_1st_38400.csv",
+  "model": "Sub_PCA",
+  "n": 64000,
+  "positives": 800,
+  "buffer": 125,
+  "data_sha256": "7a0e9eabe81044297ccfa2c0e4b612c997463d0184df6873bb8b562006f387b2",
+  "score_cached": false,
+  "detector_seconds": 0.4050937909632921,
+  "score_sha256": "276e93bc5a91b93f8bb1a5ced0e1e2388949e2bf5d612b007aedb6d6a6e11318",
+  "metric_seconds": 0.27502154209651053,
+  "exact_pr": 0.010353665537063246,
+  "exact_roc": 0.42763682540429926,
+  "k250_pr": 0.010412444976564707,
+  "k250_roc": 0.42764485857319007,
+  "k1000_pr": 0.010370152726304111,
+  "k1000_roc": 0.42764193178915694,
+  "status": "ok"
+}

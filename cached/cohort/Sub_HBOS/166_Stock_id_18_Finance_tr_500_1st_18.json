@@ -1,0 +1,19 @@
+{
+  "file": "166_Stock_id_18_Finance_tr_500_1st_18.csv",
+  "model": "Sub_HBOS",
+  "n": 20000,
+  "positives": 2797,
+  "buffer": 50,
+  "data_sha256": "1278ddd6f7b5a7499f1aa13404ab09afa51ab1fdd0b26689372168240bdcc21e",
+  "score_cached": false,
+  "detector_seconds": 0.04140283307060599,
+  "score_sha256": "61a1438a93a75605654e68ce45ac555162ecb6120841b989495325ac6543d524",
+  "metric_seconds": 0.04642154206521809,
+  "exact_pr": 0.877636803175894,
+  "exact_roc": 0.9161502352668114,
+  "k250_pr": 0.8775280635916923,
+  "k250_roc": 0.9161508287502468,
+  "k1000_pr": 0.877610013387975,
+  "k1000_roc": 0.9161484397642837,
+  "status": "ok"
+}

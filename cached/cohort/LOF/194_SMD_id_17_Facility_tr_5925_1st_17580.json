@@ -1,0 +1,19 @@
+{
+  "file": "194_SMD_id_17_Facility_tr_5925_1st_17580.csv",
+  "model": "LOF",
+  "n": 23703,
+  "positives": 161,
+  "buffer": 61,
+  "data_sha256": "d62bea2d6d85897a86295896427e02b2c822d18a79e865c53aa7bbae63e070e7",
+  "score_cached": false,
+  "detector_seconds": 0.6794556251261383,
+  "score_sha256": "c6840b8acd2a9aa5bf2c8a4a813afbdfc02105f18c35fc5404ddab0eab0d1fb7",
+  "metric_seconds": 0.055382957914844155,
+  "exact_pr": 0.3545897086658658,
+  "exact_roc": 0.8155313932263726,
+  "k250_pr": 0.2341641039732395,
+  "k250_roc": 0.6917944883795151,
+  "k1000_pr": 0.35517648714946254,
+  "k1000_roc": 0.8032292545235952,
+  "status": "ok"
+}

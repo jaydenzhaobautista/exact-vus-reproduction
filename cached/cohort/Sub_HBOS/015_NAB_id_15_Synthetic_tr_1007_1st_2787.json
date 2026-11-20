@@ -1,0 +1,19 @@
+{
+  "file": "015_NAB_id_15_Synthetic_tr_1007_1st_2787.csv",
+  "model": "Sub_HBOS",
+  "n": 4031,
+  "positives": 513,
+  "buffer": 288,
+  "data_sha256": "ffb91e1bd3f41a9f23b37f7427d3ebb3b9024b854ff136adb81e4b0a5be00b34",
+  "score_cached": false,
+  "detector_seconds": 0.03969029104337096,
+  "score_sha256": "7db8e7d5a11018416c8bb8be9a2f9eb0f9ebfb7c19c1d98de694290c8159502a",
+  "metric_seconds": 0.04413158306851983,
+  "exact_pr": 0.7565034952594583,
+  "exact_roc": 0.8207690085733005,
+  "k250_pr": 0.7561173018293396,
+  "k250_roc": 0.8207259033854898,
+  "k1000_pr": 0.7564810488981794,
+  "k1000_roc": 0.8207643196229307,
+  "status": "ok"
+}

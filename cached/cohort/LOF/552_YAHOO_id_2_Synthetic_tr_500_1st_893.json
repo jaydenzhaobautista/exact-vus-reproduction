@@ -1,0 +1,19 @@
+{
+  "file": "552_YAHOO_id_2_Synthetic_tr_500_1st_893.csv",
+  "model": "LOF",
+  "n": 1421,
+  "positives": 1,
+  "buffer": 100,
+  "data_sha256": "4d23ed893301764a0dc73251288c07023c9923502e4bbf019d3b4d4afe5f9e4c",
+  "score_cached": false,
+  "detector_seconds": 0.004461291944608092,
+  "score_sha256": "c55d51290dca91ca62c61325feccb435c00043e9e0e2a9b9615d9553283e517b",
+  "metric_seconds": 0.013755874941125512,
+  "exact_pr": 1.0,
+  "exact_roc": 1.0,
+  "k250_pr": 1.0,
+  "k250_roc": 1.0,
+  "k1000_pr": 1.0,
+  "k1000_roc": 1.0,
+  "status": "ok"
+}

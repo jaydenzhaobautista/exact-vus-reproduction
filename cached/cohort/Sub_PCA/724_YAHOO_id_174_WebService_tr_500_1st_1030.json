@@ -1,0 +1,19 @@
+{
+  "file": "724_YAHOO_id_174_WebService_tr_500_1st_1030.csv",
+  "model": "Sub_PCA",
+  "n": 1680,
+  "positives": 5,
+  "buffer": 24,
+  "data_sha256": "8ea1ac25b863e882288333d113c55771b89989f72b47dd053f3d7e7ee272c8f4",
+  "score_cached": false,
+  "detector_seconds": 0.0029403329826891422,
+  "score_sha256": "199be265ce71a2dc5f6fb9869064acae16d48873e1273a6a1e0f1cc01a2f0fc9",
+  "metric_seconds": 0.0035999168176203966,
+  "exact_pr": 0.32567781565944287,
+  "exact_roc": 0.933632759986974,
+  "k250_pr": 0.31922055831502644,
+  "k250_roc": 0.9333394072453501,
+  "k1000_pr": 0.3238815825261894,
+  "k1000_roc": 0.933607871743945,
+  "status": "ok"
+}

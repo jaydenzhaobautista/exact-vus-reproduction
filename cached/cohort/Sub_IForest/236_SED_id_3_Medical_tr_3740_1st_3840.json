@@ -1,0 +1,19 @@
+{
+  "file": "236_SED_id_3_Medical_tr_3740_1st_3840.csv",
+  "model": "Sub_IForest",
+  "n": 39999,
+  "positives": 1472,
+  "buffer": 125,
+  "data_sha256": "2041615b9918c2b36528d8bbcbd62c3144c9f225f5d6be80f0b68dcea03e1a44",
+  "score_cached": false,
+  "detector_seconds": 0.5958249170798808,
+  "score_sha256": "f3f73b40977e000430983e0538216251bd53232e947a668071da560452bb1c33",
+  "metric_seconds": 0.22217174991965294,
+  "exact_pr": 0.6848704888413366,
+  "exact_roc": 0.9822639627312184,
+  "k250_pr": 0.6753381526706367,
+  "k250_roc": 0.9822839236927754,
+  "k1000_pr": 0.6826065059419727,
+  "k1000_roc": 0.9822658202176163,
+  "status": "ok"
+}

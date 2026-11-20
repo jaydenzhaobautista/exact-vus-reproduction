@@ -1,0 +1,19 @@
+{
+  "file": "236_SED_id_3_Medical_tr_3740_1st_3840.csv",
+  "model": "Sub_HBOS",
+  "n": 39999,
+  "positives": 1472,
+  "buffer": 125,
+  "data_sha256": "2041615b9918c2b36528d8bbcbd62c3144c9f225f5d6be80f0b68dcea03e1a44",
+  "score_cached": false,
+  "detector_seconds": 0.2358505418524146,
+  "score_sha256": "0286f3fd4589a86947ac80f829220a3a883e18fd8c46ab55655b08bf1f865986",
+  "metric_seconds": 0.19455079198814929,
+  "exact_pr": 0.8293801085448704,
+  "exact_roc": 0.9945052027029381,
+  "k250_pr": 0.8356912351329961,
+  "k250_roc": 0.9945085600021868,
+  "k1000_pr": 0.8311266300553871,
+  "k1000_roc": 0.9945122770344463,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "437_UCR_id_135_Medical_tr_2499_1st_8000.csv",
+  "model": "Sub_HBOS",
+  "n": 9998,
+  "positives": 25,
+  "buffer": 26,
+  "data_sha256": "68d5b268ad7edf315c0687f7e23f38960a3b0ae2dc1a4bf200a9d481a249ea34",
+  "score_cached": false,
+  "detector_seconds": 0.016465915832668543,
+  "score_sha256": "dae7afedf9049359706aff6e89031303227b357a08571a6aad816dc3094911e1",
+  "metric_seconds": 0.010828541126102209,
+  "exact_pr": 0.7730023216613686,
+  "exact_roc": 0.9981494979396203,
+  "k250_pr": 0.4265785094162546,
+  "k250_roc": 0.9974258876427051,
+  "k1000_pr": 0.7276910892709266,
+  "k1000_roc": 0.9981316081283199,
+  "status": "ok"
+}

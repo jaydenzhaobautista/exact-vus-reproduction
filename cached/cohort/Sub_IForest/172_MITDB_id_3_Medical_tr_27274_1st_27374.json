@@ -1,0 +1,19 @@
+{
+  "file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+  "model": "Sub_IForest",
+  "n": 650000,
+  "positives": 18109,
+  "buffer": 297,
+  "data_sha256": "a89dde496d5e5ef40937f8f68ae515cf43be080ed6f76a8930b2bd9175cbf7fd",
+  "score_cached": false,
+  "detector_seconds": 8.276017915923148,
+  "score_sha256": "bf5fda39672a17ee7b7ec26bf2a508b794218dd9045460889a1bedea4808446f",
+  "metric_seconds": 11.819289166014642,
+  "exact_pr": 0.0199445179596693,
+  "exact_roc": 0.19707079721496754,
+  "k250_pr": 0.01892703320910297,
+  "k250_roc": 0.19708032831598055,
+  "k1000_pr": 0.01918438613623497,
+  "k1000_roc": 0.19707184040697187,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "644_YAHOO_id_94_WebService_tr_500_1st_1078.csv",
+  "model": "LOF",
+  "n": 1435,
+  "positives": 75,
+  "buffer": 24,
+  "data_sha256": "b3e33579cdef073e3b5160799ef97f379d626398085b19dd50077f1abeea05d7",
+  "score_cached": false,
+  "detector_seconds": 0.0052328750025480986,
+  "score_sha256": "d65053351aa874398e19bf36c1366b76547039f0febe12d377f69b6c7d72c52f",
+  "metric_seconds": 0.004003334091976285,
+  "exact_pr": 0.1476570475852694,
+  "exact_roc": 0.5260901504924285,
+  "k250_pr": 0.14378391347179928,
+  "k250_roc": 0.5262611449754252,
+  "k1000_pr": 0.14870602593750812,
+  "k1000_roc": 0.5261258946590159,
+  "status": "ok"
+}

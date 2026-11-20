@@ -1,0 +1,19 @@
+{
+  "file": "113_WSD_id_85_WebService_tr_500_1st_335.csv",
+  "model": "Sub_IForest",
+  "n": 18242,
+  "positives": 113,
+  "buffer": 125,
+  "data_sha256": "6436241b93499e81ab44259febc78c20eb97ba614569bf0d552d498f479be82f",
+  "score_cached": false,
+  "detector_seconds": 0.2810624169651419,
+  "score_sha256": "e1e2e90c09888b2381af5fdcf820cb32ef04df6dcdb6e841d374bd46cb09bf90",
+  "metric_seconds": 0.05655550002120435,
+  "exact_pr": 0.014681680656651225,
+  "exact_roc": 0.3645581810463015,
+  "k250_pr": 0.01537755560035689,
+  "k250_roc": 0.364919295246019,
+  "k1000_pr": 0.014893655784374986,
+  "k1000_roc": 0.36453987770938695,
+  "status": "ok"
+}

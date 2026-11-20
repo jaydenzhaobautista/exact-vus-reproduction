@@ -1,0 +1,19 @@
+{
+  "file": "840_Exathlon_id_31_Facility_tr_10766_1st_12590.csv",
+  "model": "LOF",
+  "n": 43066,
+  "positives": 5437,
+  "buffer": 10,
+  "data_sha256": "721d44bf41f455ec6aa0db4811fba18e440a6f7cc79cf5e705cd490dd93900f0",
+  "score_cached": false,
+  "detector_seconds": 3.561931250151247,
+  "score_sha256": "b893bcbd7acc633cf6b58993d62b82082514f7df366426c9a733cb2b372687ca",
+  "metric_seconds": 0.010510040912777185,
+  "exact_pr": 0.1370963479921645,
+  "exact_roc": 0.5074810520705862,
+  "k250_pr": 0.12646525951320545,
+  "k250_roc": 0.49996913704054113,
+  "k1000_pr": 0.13757431024862346,
+  "k1000_roc": 0.5074809592014107,
+  "status": "ok"
+}

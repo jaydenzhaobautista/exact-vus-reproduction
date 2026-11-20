@@ -1,0 +1,56 @@
+{
+  "methods": {
+    "compiled1000": {
+      "n": 48,
+      "median_ratio": 3.2410668858740905,
+      "min_ratio": 1.6780119541701541,
+      "max_ratio": 30.679518147704844,
+      "exact_faster": 48,
+      "median_seconds": 0.01640595856588334
+    },
+    "compiled250": {
+      "n": 48,
+      "median_ratio": 2.2179232053070774,
+      "min_ratio": 1.4899969431424496,
+      "max_ratio": 12.030181717158648,
+      "exact_faster": 48,
+      "median_seconds": 0.007658937480300665
+    },
+    "compiled4000": {
+      "n": 48,
+      "median_ratio": 6.382058750763271,
+      "min_ratio": 2.2532774482006386,
+      "max_ratio": 109.91490903637035,
+      "exact_faster": 48,
+      "median_seconds": 0.03503914608154446
+    },
+    "compiled_distinct": {
+      "n": 32,
+      "median_ratio": 5.242295994248321,
+      "min_ratio": 1.397201463993002,
+      "max_ratio": 64.07483350267826,
+      "exact_faster": 32,
+      "median_seconds": 0.010894000064581633
+    },
+    "exact": {
+      "n": 48,
+      "median_ratio": 1.0,
+      "min_ratio": 1.0,
+      "max_ratio": 1.0,
+      "exact_faster": 0,
+      "median_seconds": 0.003584895981475711
+    },
+    "geometric250": {
+      "n": 48,
+      "median_ratio": 2.0559952504872614,
+      "min_ratio": 1.447939645112642,
+      "max_ratio": 9.755474587381864,
+      "exact_faster": 48,
+      "median_seconds": 0.007329999469220638
+    }
+  },
+  "max_grid_discrepancy": 3.3306690738754696e-16,
+  "statuses": {
+    "ok": 272
+  }
+}

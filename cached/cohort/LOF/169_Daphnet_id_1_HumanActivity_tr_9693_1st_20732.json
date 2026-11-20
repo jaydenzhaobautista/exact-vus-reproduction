@@ -1,0 +1,19 @@
+{
+  "file": "169_Daphnet_id_1_HumanActivity_tr_9693_1st_20732.csv",
+  "model": "LOF",
+  "n": 38774,
+  "positives": 2306,
+  "buffer": 56,
+  "data_sha256": "65816c0493f760abfab2e7ff0232b38cccc8d8a94f35f115cd007ef7f1576710",
+  "score_cached": false,
+  "detector_seconds": 0.5707886249292642,
+  "score_sha256": "9bd82a15498a43f25fb0ce8a28941c0d573f01e0cf8c1d53146a96652ae582f0",
+  "metric_seconds": 0.08178708306513727,
+  "exact_pr": 0.1354739439601047,
+  "exact_roc": 0.5874614650900042,
+  "k250_pr": 0.13613208606300936,
+  "k250_roc": 0.5874488621186731,
+  "k1000_pr": 0.13588833747274454,
+  "k1000_roc": 0.5874534515758884,
+  "status": "ok"
+}

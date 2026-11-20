@@ -1,0 +1,19 @@
+{
+  "file": "016_NAB_id_16_Environment_tr_1816_1st_3540.csv",
+  "model": "Sub_HBOS",
+  "n": 7266,
+  "positives": 724,
+  "buffer": 23,
+  "data_sha256": "ed883ebe1556efd3f260e6991fb82aafd95cf150c69dc7ab31043e2c32598687",
+  "score_cached": false,
+  "detector_seconds": 0.006935582961887121,
+  "score_sha256": "45dc1a989a64b01bfc425b67cada4760b781c2e9d5e2aabbb25ecc42753591ed",
+  "metric_seconds": 0.006010332843288779,
+  "exact_pr": 0.38944327005023727,
+  "exact_roc": 0.810434988974496,
+  "k250_pr": 0.38259177796047966,
+  "k250_roc": 0.8103743062609002,
+  "k1000_pr": 0.38795426676157363,
+  "k1000_roc": 0.8104482695219826,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "282_NEK_id_6_WebService_tr_500_1st_64.csv",
+  "model": "Sub_IForest",
+  "n": 1073,
+  "positives": 63,
+  "buffer": 24,
+  "data_sha256": "d390b1ffb45cc2b689f57f168bc5e02836163add4c2bce6bb3a893ce299092e0",
+  "score_cached": false,
+  "detector_seconds": 0.09459687490016222,
+  "score_sha256": "64cda6d1477898ec1a98bbefe786e6a1d65d3858880db7bfb6518d9d9df54444",
+  "metric_seconds": 0.00354862492531538,
+  "exact_pr": 0.4487303442916,
+  "exact_roc": 0.8503012258967391,
+  "k250_pr": 0.4341392513021776,
+  "k250_roc": 0.8503566370738663,
+  "k1000_pr": 0.4487820802374171,
+  "k1000_roc": 0.8503127089475346,
+  "status": "ok"
+}

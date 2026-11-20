@@ -1,0 +1,19 @@
+{
+  "file": "225_MGAB_id_1_Synthetic_tr_25000_1st_38478.csv",
+  "model": "Sub_IForest",
+  "n": 100000,
+  "positives": 200,
+  "buffer": 49,
+  "data_sha256": "4c685ccce1e6ea455e6a131b1566bb200681ad2d9d7943f026a8919ff9658fc0",
+  "score_cached": false,
+  "detector_seconds": 1.0013385000638664,
+  "score_sha256": "8f179ea42cda50e7e26bddac7099788f07d53fd73f4913bdef2c337b0809e784",
+  "metric_seconds": 0.14318366697989404,
+  "exact_pr": 0.003744932085316278,
+  "exact_roc": 0.6597286147102916,
+  "k250_pr": 0.003768070091375981,
+  "k250_roc": 0.6598166199418851,
+  "k1000_pr": 0.0037497264118340028,
+  "k1000_roc": 0.6597542428345335,
+  "status": "ok"
+}

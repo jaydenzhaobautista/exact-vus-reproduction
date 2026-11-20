@@ -1,0 +1,19 @@
+{
+  "file": "570_YAHOO_id_20_Synthetic_tr_500_1st_658.csv",
+  "model": "Sub_HBOS",
+  "n": 1421,
+  "positives": 4,
+  "buffer": 135,
+  "data_sha256": "a12cad911f759a908559a6e01054864f1dacb4f5b5d45a037e29d762b838e379",
+  "score_cached": false,
+  "detector_seconds": 0.011408290825784206,
+  "score_sha256": "d30db45ace970975a5e7f6b75d54d92a1b732f00fe7bdfc98934927a7555698b",
+  "metric_seconds": 0.02032287511974573,
+  "exact_pr": 0.017110683268406673,
+  "exact_roc": 0.2589750464464041,
+  "k250_pr": 0.01784939006386825,
+  "k250_roc": 0.25885259067213773,
+  "k1000_pr": 0.017172903650204234,
+  "k1000_roc": 0.25896218255266035,
+  "status": "ok"
+}

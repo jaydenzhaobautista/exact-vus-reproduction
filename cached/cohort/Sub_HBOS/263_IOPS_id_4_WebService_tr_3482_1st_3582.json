@@ -1,0 +1,19 @@
+{
+  "file": "263_IOPS_id_4_WebService_tr_3482_1st_3582.csv",
+  "model": "Sub_HBOS",
+  "n": 149123,
+  "positives": 790,
+  "buffer": 4,
+  "data_sha256": "33bc183fd8c9ba409d0a5b10a6e602133ba149f5aa7dbd84052b4c8f52b17de1",
+  "score_cached": false,
+  "detector_seconds": 0.038717334158718586,
+  "score_sha256": "8771ea97cb1c918d997956dce3eb6aa4c951c3eeef03d556a7234a4b5238f92c",
+  "metric_seconds": 0.020008499966934323,
+  "exact_pr": 0.2845696590713683,
+  "exact_roc": 0.7557418159361251,
+  "k250_pr": 0.18197577680826132,
+  "k250_roc": 0.6948273983874852,
+  "k1000_pr": 0.2809209156929495,
+  "k1000_roc": 0.7557414274145754,
+  "status": "ok"
+}

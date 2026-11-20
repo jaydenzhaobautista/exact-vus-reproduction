@@ -1,0 +1,19 @@
+{
+  "file": "297_TODS_id_11_Synthetic_tr_500_1st_7.csv",
+  "model": "Sub_IForest",
+  "n": 5000,
+  "positives": 251,
+  "buffer": 98,
+  "data_sha256": "284987026055016438d6d6755d99090c1a58d45bd191a4e19290a73ebf60e378",
+  "score_cached": false,
+  "detector_seconds": 0.15025987499393523,
+  "score_sha256": "25220336a0d5482705fc50c0e125f93fabaf6f3928e9b9d95db9e74f2f7eed80",
+  "metric_seconds": 0.040065040811896324,
+  "exact_pr": 0.26807584509732,
+  "exact_roc": 0.7506891147643493,
+  "k250_pr": 0.2693744747711196,
+  "k250_roc": 0.7507384077857723,
+  "k1000_pr": 0.2684543288984746,
+  "k1000_roc": 0.7506913996218415,
+  "status": "ok"
+}

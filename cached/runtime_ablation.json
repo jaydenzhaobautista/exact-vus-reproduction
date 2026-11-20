@@ -1,0 +1,1154 @@
+[
+  {
+    "file": "001_NAB_id_1_Facility_tr_1007_1st_2014.csv",
+    "model": "Sub_PCA",
+    "n": 4031,
+    "buffer": 6,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 358,
+    "support_fraction": 0.08881170925328702,
+    "distinct_scores": 4026,
+    "timings": {
+      "support": [
+        0.0008627912029623985,
+        0.0007074580062180758,
+        0.0007164590060710907
+      ],
+      "full": [
+        0.0011961250565946102,
+        0.0010625410359352827,
+        0.0010605829302221537
+      ]
+    },
+    "speedup": 1.4830451246080811
+  },
+  {
+    "file": "001_NAB_id_1_Facility_tr_1007_1st_2014.csv",
+    "model": "Sub_IForest",
+    "n": 4031,
+    "buffer": 6,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 358,
+    "support_fraction": 0.08881170925328702,
+    "distinct_scores": 4026,
+    "timings": {
+      "support": [
+        0.0008005001582205296,
+        0.0006952909752726555,
+        0.00066175009123981
+      ],
+      "full": [
+        0.0011006249114871025,
+        0.0010365000925958157,
+        0.0010379590094089508
+      ]
+    },
+    "speedup": 1.4928411935764296
+  },
+  {
+    "file": "001_NAB_id_1_Facility_tr_1007_1st_2014.csv",
+    "model": "Sub_HBOS",
+    "n": 4031,
+    "buffer": 6,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 358,
+    "support_fraction": 0.08881170925328702,
+    "distinct_scores": 112,
+    "timings": {
+      "support": [
+        0.0006139168981462717,
+        0.0005946250166743994,
+        0.0005825830157846212
+      ],
+      "full": [
+        0.0009300000965595245,
+        0.0008332501165568829,
+        0.0008215829730033875
+      ]
+    },
+    "speedup": 1.4013034991650009
+  },
+  {
+    "file": "001_NAB_id_1_Facility_tr_1007_1st_2014.csv",
+    "model": "LOF",
+    "n": 4031,
+    "buffer": 6,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 358,
+    "support_fraction": 0.08881170925328702,
+    "distinct_scores": 1578,
+    "timings": {
+      "support": [
+        0.0006695420015603304,
+        0.0006553339771926403,
+        0.0006815830711275339
+      ],
+      "full": [
+        0.0009422088041901588,
+        0.0009500831365585327,
+        0.0009527080692350864
+      ]
+    },
+    "speedup": 1.4190045349573541
+  },
+  {
+    "file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv",
+    "model": "Sub_PCA",
+    "n": 18197,
+    "buffer": 30,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 89,
+    "support_fraction": 0.004890916085068967,
+    "distinct_scores": 18168,
+    "timings": {
+      "support": [
+        0.0024929579813033342,
+        0.0023761659394949675,
+        0.0024593339767307043
+      ],
+      "full": [
+        0.011442416114732623,
+        0.011539124883711338,
+        0.011470041004940867
+      ]
+    },
+    "speedup": 4.663880999273012
+  },
+  {
+    "file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv",
+    "model": "Sub_IForest",
+    "n": 18197,
+    "buffer": 30,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 89,
+    "support_fraction": 0.004890916085068967,
+    "distinct_scores": 18168,
+    "timings": {
+      "support": [
+        0.002695709001272917,
+        0.002644999884068966,
+        0.002685708925127983
+      ],
+      "full": [
+        0.01193066593259573,
+        0.01189429103396833,
+        0.011727166129276156
+      ]
+    },
+    "speedup": 4.4287342245777905
+  },
+  {
+    "file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv",
+    "model": "Sub_HBOS",
+    "n": 18197,
+    "buffer": 30,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 89,
+    "support_fraction": 0.004890916085068967,
+    "distinct_scores": 13387,
+    "timings": {
+      "support": [
+        0.0023434998001903296,
+        0.0023528330493718386,
+        0.0023149161133915186
+      ],
+      "full": [
+        0.011062792036682367,
+        0.010823459131643176,
+        0.010935292113572359
+      ]
+    },
+    "speedup": 4.666222763357709
+  },
+  {
+    "file": "068_WSD_id_40_WebService_tr_4549_1st_13322.csv",
+    "model": "LOF",
+    "n": 18197,
+    "buffer": 30,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 89,
+    "support_fraction": 0.004890916085068967,
+    "distinct_scores": 6326,
+    "timings": {
+      "support": [
+        0.0028762081637978554,
+        0.0028049589600414038,
+        0.002831666963174939
+      ],
+      "full": [
+        0.010035207960754633,
+        0.010155250085517764,
+        0.010118250036612153
+      ]
+    },
+    "speedup": 3.5732486087514
+  },
+  {
+    "file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+    "model": "Sub_PCA",
+    "n": 650000,
+    "buffer": 296,
+    "original_events": 27,
+    "expanded_events": 26,
+    "support": 26098,
+    "support_fraction": 0.04015076923076923,
+    "distinct_scores": 649705,
+    "timings": {
+      "support": [
+        0.2561254168394953,
+        0.3155132499523461,
+        0.31156029109843075
+      ],
+      "full": [
+        3.676193500170484,
+        3.7856540421489626,
+        3.8187339170835912
+      ]
+    },
+    "speedup": 12.150630713568589
+  },
+  {
+    "file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+    "model": "Sub_IForest",
+    "n": 650000,
+    "buffer": 296,
+    "original_events": 27,
+    "expanded_events": 26,
+    "support": 26098,
+    "support_fraction": 0.04015076923076923,
+    "distinct_scores": 649705,
+    "timings": {
+      "support": [
+        0.3445714160334319,
+        0.32263850001618266,
+        0.35628687497228384
+      ],
+      "full": [
+        3.8102805418893695,
+        4.245980334002525,
+        3.816425499971956
+      ]
+    },
+    "speedup": 11.075862135940113
+  },
+  {
+    "file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+    "model": "Sub_HBOS",
+    "n": 650000,
+    "buffer": 296,
+    "original_events": 27,
+    "expanded_events": 26,
+    "support": 26098,
+    "support_fraction": 0.04015076923076923,
+    "distinct_scores": 648288,
+    "timings": {
+      "support": [
+        0.2929903329350054,
+        0.2906047918368131,
+        0.3206073339097202
+      ],
+      "full": [
+        3.716648458968848,
+        3.701800666982308,
+        3.7244147080928087
+      ]
+    },
+    "speedup": 12.6852255558661
+  },
+  {
+    "file": "175_MITDB_id_6_Medical_tr_27274_1st_27374.csv",
+    "model": "LOF",
+    "n": 650000,
+    "buffer": 296,
+    "original_events": 27,
+    "expanded_events": 26,
+    "support": 26098,
+    "support_fraction": 0.04015076923076923,
+    "distinct_scores": 126,
+    "timings": {
+      "support": [
+        0.19273987505584955,
+        0.20307154208421707,
+        0.1960229999385774
+      ],
+      "full": [
+        3.5886183748953044,
+        3.502391792135313,
+        3.5525945408735424
+      ]
+    },
+    "speedup": 18.123355636770818
+  },
+  {
+    "file": "212_SMD_id_35_Facility_tr_5925_1st_17580.csv",
+    "model": "Sub_PCA",
+    "n": 23703,
+    "buffer": 37,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 197,
+    "support_fraction": 0.008311184238282074,
+    "distinct_scores": 23667,
+    "timings": {
+      "support": [
+        0.003898708149790764,
+        0.0038300000596791506,
+        0.0038608750328421593
+      ],
+      "full": [
+        0.020080249989405274,
+        0.019656291930004954,
+        0.019645083928480744
+      ]
+    },
+    "speedup": 5.091149483679376
+  },
+  {
+    "file": "212_SMD_id_35_Facility_tr_5925_1st_17580.csv",
+    "model": "Sub_IForest",
+    "n": 23703,
+    "buffer": 37,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 197,
+    "support_fraction": 0.008311184238282074,
+    "distinct_scores": 23652,
+    "timings": {
+      "support": [
+        0.0037856660783290863,
+        0.0036046248860657215,
+        0.0048911250196397305
+      ],
+      "full": [
+        0.019709249958395958,
+        0.01920541701838374,
+        0.024509707931429148
+      ]
+    },
+    "speedup": 5.206283267090268
+  },
+  {
+    "file": "212_SMD_id_35_Facility_tr_5925_1st_17580.csv",
+    "model": "Sub_HBOS",
+    "n": 23703,
+    "buffer": 37,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 197,
+    "support_fraction": 0.008311184238282074,
+    "distinct_scores": 2896,
+    "timings": {
+      "support": [
+        0.0036301249638199806,
+        0.0030722080264240503,
+        0.002838375046849251
+      ],
+      "full": [
+        0.014787083957344294,
+        0.014800792094320059,
+        0.014480500016361475
+      ]
+    },
+    "speedup": 4.813177958706128
+  },
+  {
+    "file": "212_SMD_id_35_Facility_tr_5925_1st_17580.csv",
+    "model": "LOF",
+    "n": 23703,
+    "buffer": 37,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 197,
+    "support_fraction": 0.008311184238282074,
+    "distinct_scores": 2275,
+    "timings": {
+      "support": [
+        0.0034887499641627073,
+        0.003422084031626582,
+        0.00343699986115098
+      ],
+      "full": [
+        0.014787583146244287,
+        0.014918457949534059,
+        0.01712783402763307
+      ]
+    },
+    "speedup": 4.340546567417718
+  },
+  {
+    "file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+    "model": "Sub_PCA",
+    "n": 80400,
+    "buffer": 97,
+    "original_events": 8,
+    "expanded_events": 3,
+    "support": 1574,
+    "support_fraction": 0.019577114427860698,
+    "distinct_scores": 80304,
+    "timings": {
+      "support": [
+        0.015435999957844615,
+        0.01526933303102851,
+        0.015227125026285648
+      ],
+      "full": [
+        0.14789770892821252,
+        0.1650418338831514,
+        0.16447295807301998
+      ]
+    },
+    "speedup": 10.771456601201752
+  },
+  {
+    "file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+    "model": "Sub_IForest",
+    "n": 80400,
+    "buffer": 97,
+    "original_events": 8,
+    "expanded_events": 3,
+    "support": 1574,
+    "support_fraction": 0.019577114427860698,
+    "distinct_scores": 80304,
+    "timings": {
+      "support": [
+        0.01634862506762147,
+        0.015926457941532135,
+        0.016258290968835354
+      ],
+      "full": [
+        0.15045508393086493,
+        0.142106540966779,
+        0.16164191579446197
+      ]
+    },
+    "speedup": 9.254052853357356
+  },
+  {
+    "file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+    "model": "Sub_HBOS",
+    "n": 80400,
+    "buffer": 97,
+    "original_events": 8,
+    "expanded_events": 3,
+    "support": 1574,
+    "support_fraction": 0.019577114427860698,
+    "distinct_scores": 80227,
+    "timings": {
+      "support": [
+        0.013899332843720913,
+        0.01419783290475607,
+        0.013679541181772947
+      ],
+      "full": [
+        0.15101795899681747,
+        0.14394766697660089,
+        0.15567525010555983
+      ]
+    },
+    "speedup": 10.865122858399676
+  },
+  {
+    "file": "247_SVDB_id_11_Medical_tr_20100_1st_23611.csv",
+    "model": "LOF",
+    "n": 80400,
+    "buffer": 97,
+    "original_events": 8,
+    "expanded_events": 3,
+    "support": 1574,
+    "support_fraction": 0.019577114427860698,
+    "distinct_scores": 307,
+    "timings": {
+      "support": [
+        0.010764250066131353,
+        0.01078995899297297,
+        0.010707624955102801
+      ],
+      "full": [
+        0.10388791700825095,
+        0.11120087490417063,
+        0.10901729110628366
+      ]
+    },
+    "speedup": 10.127718181621939
+  },
+  {
+    "file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+    "model": "Sub_PCA",
+    "n": 1073,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 109,
+    "support_fraction": 0.1015843429636533,
+    "distinct_scores": 1050,
+    "timings": {
+      "support": [
+        0.0014205840416252613,
+        0.001405874965712428,
+        0.0013860829640179873
+      ],
+      "full": [
+        0.0017164170276373625,
+        0.0016778330318629742,
+        0.0016816251445561647
+      ]
+    },
+    "speedup": 1.1961413252024158
+  },
+  {
+    "file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+    "model": "Sub_IForest",
+    "n": 1073,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 109,
+    "support_fraction": 0.1015843429636533,
+    "distinct_scores": 1050,
+    "timings": {
+      "support": [
+        0.0014251249376684427,
+        0.0014118750113993883,
+        0.001402250025421381
+      ],
+      "full": [
+        0.001712749944999814,
+        0.0016822910401970148,
+        0.00168674997985363
+      ]
+    },
+    "speedup": 1.194687891091576
+  },
+  {
+    "file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+    "model": "Sub_HBOS",
+    "n": 1073,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 109,
+    "support_fraction": 0.1015843429636533,
+    "distinct_scores": 1050,
+    "timings": {
+      "support": [
+        0.0014217919670045376,
+        0.001394249964505434,
+        0.001393957994878292
+      ],
+      "full": [
+        0.00172904203645885,
+        0.0016662089619785547,
+        0.001686624949797988
+      ]
+    },
+    "speedup": 1.2097005506442775
+  },
+  {
+    "file": "284_NEK_id_8_WebService_tr_500_1st_976.csv",
+    "model": "LOF",
+    "n": 1073,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 109,
+    "support_fraction": 0.1015843429636533,
+    "distinct_scores": 1045,
+    "timings": {
+      "support": [
+        0.0013874159194529057,
+        0.0013917090836912394,
+        0.0014059159439057112
+      ],
+      "full": [
+        0.0016231669578701258,
+        0.0016874170396476984,
+        0.001689000055193901
+      ]
+    },
+    "speedup": 1.2124782825819824
+  },
+  {
+    "file": "349_UCR_id_47_Facility_tr_29954_1st_74900.csv",
+    "model": "Sub_PCA",
+    "n": 119819,
+    "buffer": 96,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 192,
+    "support_fraction": 0.0016024169789432394,
+    "distinct_scores": 119722,
+    "timings": {
+      "support": [
+        0.011970957973971963,
+        0.011553124990314245,
+        0.012500541983172297
+      ],
+      "full": [
+        0.2169362921267748,
+        0.22248737490735948,
+        0.2213817499577999
+      ]
+    },
+    "speedup": 18.49323591638552
+  },
+  {
+    "file": "349_UCR_id_47_Facility_tr_29954_1st_74900.csv",
+    "model": "Sub_IForest",
+    "n": 119819,
+    "buffer": 96,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 192,
+    "support_fraction": 0.0016024169789432394,
+    "distinct_scores": 119719,
+    "timings": {
+      "support": [
+        0.016174500109627843,
+        0.014238916803151369,
+        0.014330999925732613
+      ],
+      "full": [
+        0.22633979213424027,
+        0.23042204091325402,
+        0.2327079998794943
+      ]
+    },
+    "speedup": 16.07857386835306
+  },
+  {
+    "file": "349_UCR_id_47_Facility_tr_29954_1st_74900.csv",
+    "model": "Sub_HBOS",
+    "n": 119819,
+    "buffer": 96,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 192,
+    "support_fraction": 0.0016024169789432394,
+    "distinct_scores": 119702,
+    "timings": {
+      "support": [
+        0.012390375137329102,
+        0.012986208079382777,
+        0.012409791117534041
+      ],
+      "full": [
+        0.21775950002484024,
+        0.21099200006574392,
+        0.2284552501514554
+      ]
+    },
+    "speedup": 17.54739446961065
+  },
+  {
+    "file": "349_UCR_id_47_Facility_tr_29954_1st_74900.csv",
+    "model": "LOF",
+    "n": 119819,
+    "buffer": 96,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 192,
+    "support_fraction": 0.0016024169789432394,
+    "distinct_scores": 3318,
+    "timings": {
+      "support": [
+        0.011026125168427825,
+        0.011421832954511046,
+        0.011688208905979991
+      ],
+      "full": [
+        0.1636088751256466,
+        0.16620562504976988,
+        0.16978604206815362
+      ]
+    },
+    "speedup": 14.55157203854282
+  },
+  {
+    "file": "411_UCR_id_109_Environment_tr_2046_1st_4852.csv",
+    "model": "Sub_PCA",
+    "n": 8184,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 72,
+    "support_fraction": 0.008797653958944282,
+    "distinct_scores": 8161,
+    "timings": {
+      "support": [
+        0.00239258399233222,
+        0.0017160000279545784,
+        0.001711792079731822
+      ],
+      "full": [
+        0.005227165995165706,
+        0.005276666954159737,
+        0.00520833395421505
+      ]
+    },
+    "speedup": 3.0461339801936567
+  },
+  {
+    "file": "411_UCR_id_109_Environment_tr_2046_1st_4852.csv",
+    "model": "Sub_IForest",
+    "n": 8184,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 72,
+    "support_fraction": 0.008797653958944282,
+    "distinct_scores": 8161,
+    "timings": {
+      "support": [
+        0.0022469169925898314,
+        0.002125292085111141,
+        0.00210154103115201
+      ],
+      "full": [
+        0.008299916982650757,
+        0.007794082863256335,
+        0.007768457988277078
+      ]
+    },
+    "speedup": 3.6672996233591806
+  },
+  {
+    "file": "411_UCR_id_109_Environment_tr_2046_1st_4852.csv",
+    "model": "Sub_HBOS",
+    "n": 8184,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 72,
+    "support_fraction": 0.008797653958944282,
+    "distinct_scores": 8111,
+    "timings": {
+      "support": [
+        0.0024692080914974213,
+        0.0021130831446498632,
+        0.002056583994999528
+      ],
+      "full": [
+        0.007321250159293413,
+        0.007383666001260281,
+        0.007086833007633686
+      ]
+    },
+    "speedup": 3.464724129682337
+  },
+  {
+    "file": "411_UCR_id_109_Environment_tr_2046_1st_4852.csv",
+    "model": "LOF",
+    "n": 8184,
+    "buffer": 24,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 72,
+    "support_fraction": 0.008797653958944282,
+    "distinct_scores": 8055,
+    "timings": {
+      "support": [
+        0.0026652920059859753,
+        0.0021982500329613686,
+        0.002147708088159561
+      ],
+      "full": [
+        0.008021667134016752,
+        0.007865458028391004,
+        0.0080762910656631
+      ]
+    },
+    "speedup": 3.649114984072298
+  },
+  {
+    "file": "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv",
+    "model": "Sub_PCA",
+    "n": 8205,
+    "buffer": 93,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 278,
+    "support_fraction": 0.03388177940280317,
+    "distinct_scores": 8113,
+    "timings": {
+      "support": [
+        0.00578029197640717,
+        0.005910541163757443,
+        0.006256917025893927
+      ],
+      "full": [
+        0.019194167107343674,
+        0.019258292159065604,
+        0.02115670801140368
+      ]
+    },
+    "speedup": 3.2582959200342905
+  },
+  {
+    "file": "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv",
+    "model": "Sub_IForest",
+    "n": 8205,
+    "buffer": 93,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 278,
+    "support_fraction": 0.03388177940280317,
+    "distinct_scores": 8112,
+    "timings": {
+      "support": [
+        0.007399083115160465,
+        0.005997125059366226,
+        0.005997332977131009
+      ],
+      "full": [
+        0.02807200001552701,
+        0.027479832991957664,
+        0.0273073751013726
+      ]
+    },
+    "speedup": 4.582008885740309
+  },
+  {
+    "file": "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv",
+    "model": "Sub_HBOS",
+    "n": 8205,
+    "buffer": 93,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 278,
+    "support_fraction": 0.03388177940280317,
+    "distinct_scores": 8113,
+    "timings": {
+      "support": [
+        0.005711332894861698,
+        0.005825832951813936,
+        0.005840042140334845
+      ],
+      "full": [
+        0.025556999957188964,
+        0.0244696659501642,
+        0.024403665913268924
+      ]
+    },
+    "speedup": 4.200200409547497
+  },
+  {
+    "file": "540_SMAP_id_10_Sensor_tr_2051_1st_4575.csv",
+    "model": "LOF",
+    "n": 8205,
+    "buffer": 93,
+    "original_events": 1,
+    "expanded_events": 1,
+    "support": 278,
+    "support_fraction": 0.03388177940280317,
+    "distinct_scores": 41,
+    "timings": {
+      "support": [
+        0.005777624901384115,
+        0.005611666012555361,
+        0.005585666047409177
+      ],
+      "full": [
+        0.02046862500719726,
+        0.019319165963679552,
+        0.019367167027667165
+      ]
+    },
+    "speedup": 3.45123301784812
+  },
+  {
+    "file": "741_YAHOO_id_191_WebService_tr_500_1st_1114.csv",
+    "model": "Sub_PCA",
+    "n": 1680,
+    "buffer": 24,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 50,
+    "support_fraction": 0.02976190476190476,
+    "distinct_scores": 1657,
+    "timings": {
+      "support": [
+        0.001382665941491723,
+        0.001411332981660962,
+        0.0014073329512029886
+      ],
+      "full": [
+        0.002026916015893221,
+        0.002008582931011915,
+        0.002012416021898389
+      ]
+    },
+    "speedup": 1.42995019066254
+  },
+  {
+    "file": "741_YAHOO_id_191_WebService_tr_500_1st_1114.csv",
+    "model": "Sub_IForest",
+    "n": 1680,
+    "buffer": 24,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 50,
+    "support_fraction": 0.02976190476190476,
+    "distinct_scores": 1657,
+    "timings": {
+      "support": [
+        0.001406041905283928,
+        0.0014161670114845037,
+        0.001413250109180808
+      ],
+      "full": [
+        0.0020423750393092632,
+        0.0020260829478502274,
+        0.0020321670453995466
+      ]
+    },
+    "speedup": 1.4379387145970182
+  },
+  {
+    "file": "741_YAHOO_id_191_WebService_tr_500_1st_1114.csv",
+    "model": "Sub_HBOS",
+    "n": 1680,
+    "buffer": 24,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 50,
+    "support_fraction": 0.02976190476190476,
+    "distinct_scores": 1560,
+    "timings": {
+      "support": [
+        0.0014010421000421047,
+        0.001434209058061242,
+        0.0014297920279204845
+      ],
+      "full": [
+        0.002035417128354311,
+        0.0020262908656150103,
+        0.00200645811855793
+      ]
+    },
+    "speedup": 1.417192728764955
+  },
+  {
+    "file": "741_YAHOO_id_191_WebService_tr_500_1st_1114.csv",
+    "model": "LOF",
+    "n": 1680,
+    "buffer": 24,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 50,
+    "support_fraction": 0.02976190476190476,
+    "distinct_scores": 1667,
+    "timings": {
+      "support": [
+        0.0014456671196967363,
+        0.0014459160156548023,
+        0.0014351659920066595
+      ],
+      "full": [
+        0.0019799591973423958,
+        0.0020263339392840862,
+        0.002012541051954031
+      ]
+    },
+    "speedup": 1.3921192676611545
+  },
+  {
+    "file": "836_Exathlon_id_27_Facility_tr_10766_1st_12590.csv",
+    "model": "Sub_PCA",
+    "n": 43066,
+    "buffer": 5,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 5447,
+    "support_fraction": 0.12648028607253983,
+    "distinct_scores": 7553,
+    "timings": {
+      "support": [
+        0.005540540907531977,
+        0.0049689579755067825,
+        0.004840249894186854
+      ],
+      "full": [
+        0.007286124862730503,
+        0.007001458201557398,
+        0.007161416113376617
+      ]
+    },
+    "speedup": 1.4412309680776132
+  },
+  {
+    "file": "836_Exathlon_id_27_Facility_tr_10766_1st_12590.csv",
+    "model": "Sub_IForest",
+    "n": 43066,
+    "buffer": 5,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 5447,
+    "support_fraction": 0.12648028607253983,
+    "distinct_scores": 7137,
+    "timings": {
+      "support": [
+        0.00475895800627768,
+        0.004219208145514131,
+        0.004107624990865588
+      ],
+      "full": [
+        0.006679458077996969,
+        0.006567375035956502,
+        0.0065984169486910105
+      ]
+    },
+    "speedup": 1.5638993671612194
+  },
+  {
+    "file": "836_Exathlon_id_27_Facility_tr_10766_1st_12590.csv",
+    "model": "Sub_HBOS",
+    "n": 43066,
+    "buffer": 5,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 5447,
+    "support_fraction": 0.12648028607253983,
+    "distinct_scores": 1784,
+    "timings": {
+      "support": [
+        0.003065333003178239,
+        0.002824542112648487,
+        0.0027771659661084414
+      ],
+      "full": [
+        0.0068536249455064535,
+        0.0055066668428480625,
+        0.00545495911501348
+      ]
+    },
+    "speedup": 1.949578594770757
+  },
+  {
+    "file": "836_Exathlon_id_27_Facility_tr_10766_1st_12590.csv",
+    "model": "LOF",
+    "n": 43066,
+    "buffer": 5,
+    "original_events": 3,
+    "expanded_events": 3,
+    "support": 5447,
+    "support_fraction": 0.12648028607253983,
+    "distinct_scores": 361,
+    "timings": {
+      "support": [
+        0.002509291982278228,
+        0.002260624896734953,
+        0.0026692079845815897
+      ],
+      "full": [
+        0.00579354097135365,
+        0.005172166973352432,
+        0.005560833029448986
+      ]
+    },
+    "speedup": 2.216096440239774
+  },
+  {
+    "file": "870_OPPORTUNITY_id_29_HumanActivity_tr_1477_1st_1577.csv",
+    "model": "Sub_PCA",
+    "n": 18011,
+    "buffer": 78,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 546,
+    "support_fraction": 0.030314807617567042,
+    "distinct_scores": 17934,
+    "timings": {
+      "support": [
+        0.006597541971132159,
+        0.006346417125314474,
+        0.006603666115552187
+      ],
+      "full": [
+        0.034167541889473796,
+        0.03327562496997416,
+        0.03230508416891098
+      ]
+    },
+    "speedup": 5.0436397548622125
+  },
+  {
+    "file": "870_OPPORTUNITY_id_29_HumanActivity_tr_1477_1st_1577.csv",
+    "model": "Sub_IForest",
+    "n": 18011,
+    "buffer": 78,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 546,
+    "support_fraction": 0.030314807617567042,
+    "distinct_scores": 17927,
+    "timings": {
+      "support": [
+        0.006115959025919437,
+        0.0073853749781847,
+        0.0067471659276634455
+      ],
+      "full": [
+        0.03184174979105592,
+        0.034662541933357716,
+        0.03385675000026822
+      ]
+    },
+    "speedup": 5.017921652327419
+  },
+  {
+    "file": "870_OPPORTUNITY_id_29_HumanActivity_tr_1477_1st_1577.csv",
+    "model": "Sub_HBOS",
+    "n": 18011,
+    "buffer": 78,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 546,
+    "support_fraction": 0.030314807617567042,
+    "distinct_scores": 15362,
+    "timings": {
+      "support": [
+        0.005991166923195124,
+        0.006508958991616964,
+        0.00599358300678432
+      ],
+      "full": [
+        0.034001042135059834,
+        0.034542125184088945,
+        0.034389917040243745
+      ]
+    },
+    "speedup": 5.737789399315359
+  },
+  {
+    "file": "870_OPPORTUNITY_id_29_HumanActivity_tr_1477_1st_1577.csv",
+    "model": "LOF",
+    "n": 18011,
+    "buffer": 78,
+    "original_events": 2,
+    "expanded_events": 2,
+    "support": 546,
+    "support_fraction": 0.030314807617567042,
+    "distinct_scores": 1250,
+    "timings": {
+      "support": [
+        0.006399292033165693,
+        0.006624666042625904,
+        0.006530666025355458
+      ],
+      "full": [
+        0.027408166090026498,
+        0.02571754204109311,
+        0.025533624924719334
+      ]
+    },
+    "speedup": 3.9379661953687686
+  }
+]

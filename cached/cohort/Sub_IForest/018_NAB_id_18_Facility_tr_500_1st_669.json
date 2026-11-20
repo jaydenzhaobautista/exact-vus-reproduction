@@ -1,0 +1,19 @@
+{
+  "file": "018_NAB_id_18_Facility_tr_500_1st_669.csv",
+  "model": "Sub_IForest",
+  "n": 1881,
+  "positives": 188,
+  "buffer": 5,
+  "data_sha256": "b10ceea8a6e0eb4c5e17ffc064eee845b52003d147383dedcba4239137261695",
+  "score_cached": false,
+  "detector_seconds": 0.07998812478035688,
+  "score_sha256": "d04114af0392c09405b50aeb96666ab80a51bfcc34a033b720396e18c9898437",
+  "metric_seconds": 0.000931665999814868,
+  "exact_pr": 0.15682933954064424,
+  "exact_roc": 0.5600792903712623,
+  "k250_pr": 0.15368167203763436,
+  "k250_roc": 0.5600436214643616,
+  "k1000_pr": 0.15639321473526643,
+  "k1000_roc": 0.5600890897650418,
+  "status": "ok"
+}

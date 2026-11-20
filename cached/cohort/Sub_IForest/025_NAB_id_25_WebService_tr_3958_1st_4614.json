@@ -1,0 +1,19 @@
+{
+  "file": "025_NAB_id_25_WebService_tr_3958_1st_4614.csv",
+  "model": "Sub_IForest",
+  "n": 15832,
+  "positives": 1580,
+  "buffer": 16,
+  "data_sha256": "55cd543ef14386f8ad633ccde243d300b1fc4c59aa733a3565466915dc59903a",
+  "score_cached": false,
+  "detector_seconds": 0.20813670777715743,
+  "score_sha256": "d16b7d1d547b56f3bae8bb7dcb778de74366a81264d848f303ea3abcdf61fc6c",
+  "metric_seconds": 0.007961458060890436,
+  "exact_pr": 0.09895000794833435,
+  "exact_roc": 0.49018502485990956,
+  "k250_pr": 0.09916986287063292,
+  "k250_roc": 0.49020553834242064,
+  "k1000_pr": 0.0990035748541058,
+  "k1000_roc": 0.4901923306395869,
+  "status": "ok"
+}

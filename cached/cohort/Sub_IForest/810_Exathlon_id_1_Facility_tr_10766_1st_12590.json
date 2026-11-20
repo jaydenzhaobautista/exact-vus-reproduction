@@ -1,0 +1,19 @@
+{
+  "file": "810_Exathlon_id_1_Facility_tr_10766_1st_12590.csv",
+  "model": "Sub_IForest",
+  "n": 43066,
+  "positives": 5437,
+  "buffer": 10,
+  "data_sha256": "bbf22c4c0502fc86282451ea4af9beac3eb8ad403f4a664c8c02e1e43e444be5",
+  "score_cached": false,
+  "detector_seconds": 0.588414000114426,
+  "score_sha256": "6b1c166cbb336781bb9cbf106e93f49074831cd4e46dc7720bb935e1e673b371",
+  "metric_seconds": 0.020542124984785914,
+  "exact_pr": 0.9818044780241189,
+  "exact_roc": 0.9872405127071769,
+  "k250_pr": 0.981494413037069,
+  "k250_roc": 0.9872352704039518,
+  "k1000_pr": 0.9817531957418208,
+  "k1000_roc": 0.9872399659046774,
+  "status": "ok"
+}

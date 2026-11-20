@@ -1,0 +1,19 @@
+{
+  "file": "258_TAO_id_2_Environment_tr_500_1st_4.csv",
+  "model": "Sub_IForest",
+  "n": 10000,
+  "positives": 1380,
+  "buffer": 122,
+  "data_sha256": "a8b8ed3c71aa6dd06ded8019af0a59cae5725f133559f62a93c53a628e8af402",
+  "score_cached": false,
+  "detector_seconds": 0.25340908393263817,
+  "score_sha256": "aaadc2530d8992e39dcb21eb36d174f9bea471ae28a2a58adc7f71ea965143f7",
+  "metric_seconds": 0.06759412516839802,
+  "exact_pr": 0.9373043755982324,
+  "exact_roc": 0.9602520287965151,
+  "k250_pr": 0.937261280773044,
+  "k250_roc": 0.9602555658899526,
+  "k1000_pr": 0.9372952758237589,
+  "k1000_roc": 0.9602526338224955,
+  "status": "ok"
+}

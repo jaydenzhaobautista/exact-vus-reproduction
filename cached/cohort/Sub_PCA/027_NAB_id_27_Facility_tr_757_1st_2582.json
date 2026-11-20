@@ -1,0 +1,19 @@
+{
+  "file": "027_NAB_id_27_Facility_tr_757_1st_2582.csv",
+  "model": "Sub_PCA",
+  "n": 3031,
+  "positives": 200,
+  "buffer": 5,
+  "data_sha256": "5e9c42fc399ffce975cbb203d36ea4b9b701844f913aa6a7b307913c7722aa95",
+  "score_cached": false,
+  "detector_seconds": 0.0015229589771479368,
+  "score_sha256": "e30565ea85bc026fc4d94d65daa3f07ec5dd8ccc961ea1ba53cb296916def2bd",
+  "metric_seconds": 0.001178167061880231,
+  "exact_pr": 0.14117643261290247,
+  "exact_roc": 0.5561097224089214,
+  "k250_pr": 0.1293601778612313,
+  "k250_roc": 0.5560266836145352,
+  "k1000_pr": 0.13904756922259354,
+  "k1000_roc": 0.556153405620736,
+  "status": "ok"
+}

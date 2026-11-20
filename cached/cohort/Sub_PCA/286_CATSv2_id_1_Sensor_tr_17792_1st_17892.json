@@ -1,0 +1,19 @@
+{
+  "file": "286_CATSv2_id_1_Sensor_tr_17792_1st_17892.csv",
+  "model": "Sub_PCA",
+  "n": 300000,
+  "positives": 14800,
+  "buffer": 135,
+  "data_sha256": "5d2a161e8bd6cd5874d119e64b2040637ec937d3e6136a8fcb45f2cb772fb027",
+  "score_cached": false,
+  "detector_seconds": 2.4480830000247806,
+  "score_sha256": "2744461451eed5ce42b5f5c88cb15a7ab65627ad45aef111548815b9780ec86e",
+  "metric_seconds": 2.1009560839738697,
+  "exact_pr": 0.27156442409210046,
+  "exact_roc": 0.6468624027532275,
+  "k250_pr": 0.26465421551107027,
+  "k250_roc": 0.6467868040440545,
+  "k1000_pr": 0.26976827339778237,
+  "k1000_roc": 0.6468845786574738,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "010_NAB_id_10_WebService_tr_500_1st_271.csv",
+  "model": "LOF",
+  "n": 1000,
+  "positives": 148,
+  "buffer": 142,
+  "data_sha256": "af6be1972ec7cf6b33d267f7f96e38e9781fce87917c461870a1ff83dcd12c3f",
+  "score_cached": false,
+  "detector_seconds": 0.0036628751549869776,
+  "score_sha256": "5d3c7f8a5dc12e5c4f5a4d1f24ab5cda64f1334c4b8ad624e2f9d64a20229954",
+  "metric_seconds": 0.013908332912251353,
+  "exact_pr": 0.31997750911242456,
+  "exact_roc": 0.7202224763009835,
+  "k250_pr": 0.31893188913903464,
+  "k250_roc": 0.7201925924792494,
+  "k1000_pr": 0.3199775091124245,
+  "k1000_roc": 0.7202224763009835,
+  "status": "ok"
+}

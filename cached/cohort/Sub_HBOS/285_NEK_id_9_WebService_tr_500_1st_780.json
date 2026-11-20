@@ -1,0 +1,19 @@
+{
+  "file": "285_NEK_id_9_WebService_tr_500_1st_780.csv",
+  "model": "Sub_HBOS",
+  "n": 1073,
+  "positives": 108,
+  "buffer": 24,
+  "data_sha256": "aaf5a68fc0ab0f7a291e87c418918f9abf2d9ea6065490b820d562fe94fce26c",
+  "score_cached": false,
+  "detector_seconds": 0.0030950000509619713,
+  "score_sha256": "d3bf28b8070fa3c9832aea35af151531785cf0935cacaa7e61091f8a0f0678c5",
+  "metric_seconds": 0.0029565407894551754,
+  "exact_pr": 0.6690729614048934,
+  "exact_roc": 0.9225481394186252,
+  "k250_pr": 0.6692855328335955,
+  "k250_roc": 0.9228350229530282,
+  "k1000_pr": 0.6690936517431095,
+  "k1000_roc": 0.9225481394186252,
+  "status": "ok"
+}

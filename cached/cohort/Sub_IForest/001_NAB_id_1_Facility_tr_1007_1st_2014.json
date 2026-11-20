@@ -1,0 +1,19 @@
+{
+  "file": "001_NAB_id_1_Facility_tr_1007_1st_2014.csv",
+  "model": "Sub_IForest",
+  "n": 4031,
+  "positives": 343,
+  "buffer": 6,
+  "data_sha256": "e3e67660bbaa840ef24e70b38f0b384d41c7e2bce71bf0edbab65565a40a7584",
+  "score_cached": false,
+  "detector_seconds": 0.19113570800982416,
+  "score_sha256": "111d1beaf90c58b0378b56f9cf3f626facaca19eced1329511fc9fa7c435550c",
+  "metric_seconds": 0.001527500106021762,
+  "exact_pr": 0.15329042984870442,
+  "exact_roc": 0.49903261135643273,
+  "k250_pr": 0.14603415196192732,
+  "k250_roc": 0.49897929486435627,
+  "k1000_pr": 0.1521757714836543,
+  "k1000_roc": 0.4990297503890383,
+  "status": "ok"
+}

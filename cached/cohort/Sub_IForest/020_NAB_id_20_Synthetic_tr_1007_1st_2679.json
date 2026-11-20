@@ -1,0 +1,19 @@
+{
+  "file": "020_NAB_id_20_Synthetic_tr_1007_1st_2679.csv",
+  "model": "Sub_IForest",
+  "n": 4031,
+  "positives": 621,
+  "buffer": 288,
+  "data_sha256": "6293559abc7cd4a1365d76ed09e637b06f29e1d212f215a63915feaa9384945a",
+  "score_cached": false,
+  "detector_seconds": 0.11189445806667209,
+  "score_sha256": "d8e12ce83feece8f599f3d01168ffbcc2838557be1fad377f44f643742f54e38",
+  "metric_seconds": 0.044099291786551476,
+  "exact_pr": 0.9218029862252878,
+  "exact_roc": 0.9697471578614899,
+  "k250_pr": 0.9203193666871707,
+  "k250_roc": 0.9697351086256324,
+  "k1000_pr": 0.9215162281595403,
+  "k1000_roc": 0.9697561280361596,
+  "status": "ok"
+}

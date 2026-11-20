@@ -1,0 +1,19 @@
+{
+  "file": "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv",
+  "model": "LOF",
+  "n": 20000,
+  "positives": 14,
+  "buffer": 8,
+  "data_sha256": "321a3960e72a04ef5565b81a5f6e106d188df1331d8413f7142c526cf3406138",
+  "score_cached": false,
+  "detector_seconds": 0.06225012498907745,
+  "score_sha256": "fc86ab80356bda29c8eb94224f8726f2ced032f780049c4a457be008cac31f56",
+  "metric_seconds": 0.004920209059491754,
+  "exact_pr": 0.00813356086228307,
+  "exact_roc": 0.7399772066571288,
+  "k250_pr": 0.010152492937610958,
+  "k250_roc": 0.7403828477487502,
+  "k1000_pr": 0.008746876902219501,
+  "k1000_roc": 0.7399825675526128,
+  "status": "ok"
+}

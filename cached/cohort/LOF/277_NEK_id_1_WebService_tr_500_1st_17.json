@@ -1,0 +1,19 @@
+{
+  "file": "277_NEK_id_1_WebService_tr_500_1st_17.csv",
+  "model": "LOF",
+  "n": 1073,
+  "positives": 88,
+  "buffer": 4,
+  "data_sha256": "b1d34ff523efdf3ad54cead6e8f590a4a5308e05fae9b1250c17a9564bc7611f",
+  "score_cached": false,
+  "detector_seconds": 0.0048684170469641685,
+  "score_sha256": "01dea6e26107fbb9542a9d62e37d2db4c0007ae2075ef984d9b196221765559c",
+  "metric_seconds": 0.0008842081297188997,
+  "exact_pr": 0.3003993449665983,
+  "exact_roc": 0.7874025594962799,
+  "k250_pr": 0.30113474612408514,
+  "k250_roc": 0.7873102660029712,
+  "k1000_pr": 0.30025985138205025,
+  "k1000_roc": 0.7873910228096163,
+  "status": "ok"
+}

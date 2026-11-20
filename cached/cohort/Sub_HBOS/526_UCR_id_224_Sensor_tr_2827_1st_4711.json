@@ -1,0 +1,19 @@
+{
+  "file": "526_UCR_id_224_Sensor_tr_2827_1st_4711.csv",
+  "model": "Sub_HBOS",
+  "n": 11308,
+  "positives": 98,
+  "buffer": 98,
+  "data_sha256": "98b984bebaee0f566a628f516a1a2800e3d85e59aa2452bed8765b54d6e6d937",
+  "score_cached": false,
+  "detector_seconds": 0.04022191581316292,
+  "score_sha256": "2c1b8cc78ec4d927df02c1da9509171ccb5b44efd03930e6b73a5b02991a9cb9",
+  "metric_seconds": 0.04363720817491412,
+  "exact_pr": 0.006843856025357654,
+  "exact_roc": 0.2983999115596467,
+  "k250_pr": 0.0074093606801345305,
+  "k250_roc": 0.2982966743224278,
+  "k1000_pr": 0.0070744639053073426,
+  "k1000_roc": 0.2984016710113175,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "014_NAB_id_14_WebService_tr_500_1st_1045.csv",
+  "model": "Sub_PCA",
+  "n": 1537,
+  "positives": 152,
+  "buffer": 23,
+  "data_sha256": "f60ad21655a727f5f20477d0c92bdd281c810a6ffdf3d872e8690fe00887844f",
+  "score_cached": false,
+  "detector_seconds": 0.0016927081160247326,
+  "score_sha256": "aa419e910b8f6944daf5d37ce437d970291ff4c78541960d4af8aa6ae2060ed9",
+  "metric_seconds": 0.002722583943977952,
+  "exact_pr": 0.2080511251864139,
+  "exact_roc": 0.2657363338165329,
+  "k250_pr": 0.2064716568663947,
+  "k250_roc": 0.26572880772650387,
+  "k1000_pr": 0.20785717005775095,
+  "k1000_roc": 0.2657666448375621,
+  "status": "ok"
+}

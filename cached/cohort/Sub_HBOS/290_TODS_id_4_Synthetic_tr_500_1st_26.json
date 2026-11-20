@@ -1,0 +1,19 @@
+{
+  "file": "290_TODS_id_4_Synthetic_tr_500_1st_26.csv",
+  "model": "Sub_HBOS",
+  "n": 5000,
+  "positives": 429,
+  "buffer": 100,
+  "data_sha256": "b9b4f9f2b230ce7eb6e8c86cf0a764ebf0e7a100c395f3cd69cd37376c625093",
+  "score_cached": false,
+  "detector_seconds": 0.027969042072072625,
+  "score_sha256": "21340282e3a38fd29119a315736031c34b295d6a1d2375a2186ae865128dbf2e",
+  "metric_seconds": 0.03296762495301664,
+  "exact_pr": 0.6929313673629247,
+  "exact_roc": 0.8395207835187684,
+  "k250_pr": 0.6923668577190766,
+  "k250_roc": 0.8394863848157582,
+  "k1000_pr": 0.6928907600120097,
+  "k1000_roc": 0.8395459693002227,
+  "status": "ok"
+}

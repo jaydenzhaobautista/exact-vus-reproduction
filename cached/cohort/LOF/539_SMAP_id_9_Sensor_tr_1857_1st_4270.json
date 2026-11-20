@@ -1,0 +1,19 @@
+{
+  "file": "539_SMAP_id_9_Sensor_tr_1857_1st_4270.csv",
+  "model": "LOF",
+  "n": 7431,
+  "positives": 61,
+  "buffer": 125,
+  "data_sha256": "102c5c69acb67557a87822cb234a39ccf28882ba00f742f4f09ff8730075765a",
+  "score_cached": false,
+  "detector_seconds": 0.021502166986465454,
+  "score_sha256": "e7a07e1c459851cabec911df9ce81f4c925d790f851537df5b8c4e0e94a20d40",
+  "metric_seconds": 0.040136040886864066,
+  "exact_pr": 0.01545935849201648,
+  "exact_roc": 0.45921961685525375,
+  "k250_pr": 0.01545935849201648,
+  "k250_roc": 0.45921961685525375,
+  "k1000_pr": 0.01545935849201648,
+  "k1000_roc": 0.45921961685525375,
+  "status": "ok"
+}

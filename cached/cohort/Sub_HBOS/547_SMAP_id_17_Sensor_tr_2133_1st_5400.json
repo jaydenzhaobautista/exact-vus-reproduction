@@ -1,0 +1,19 @@
+{
+  "file": "547_SMAP_id_17_Sensor_tr_2133_1st_5400.csv",
+  "model": "Sub_HBOS",
+  "n": 8532,
+  "positives": 623,
+  "buffer": 98,
+  "data_sha256": "b56d62d1b32778b281102af0623c206054fab526696d60c7f2ca30a9493f6db8",
+  "score_cached": false,
+  "detector_seconds": 0.045031083980575204,
+  "score_sha256": "3aa785402e8a395776f5d19c9fd7a2696e94f6f2bc32933fd75294e5b1cd078c",
+  "metric_seconds": 0.03689708304591477,
+  "exact_pr": 0.5855123758967888,
+  "exact_roc": 0.9149638948051754,
+  "k250_pr": 0.5819677037625206,
+  "k250_roc": 0.9149095606412763,
+  "k1000_pr": 0.5850579484822223,
+  "k1000_roc": 0.9149640130547286,
+  "status": "ok"
+}

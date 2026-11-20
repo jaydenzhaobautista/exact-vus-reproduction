@@ -1,0 +1,19 @@
+{
+  "file": "014_NAB_id_14_WebService_tr_500_1st_1045.csv",
+  "model": "Sub_HBOS",
+  "n": 1537,
+  "positives": 152,
+  "buffer": 23,
+  "data_sha256": "f60ad21655a727f5f20477d0c92bdd281c810a6ffdf3d872e8690fe00887844f",
+  "score_cached": false,
+  "detector_seconds": 0.002374707954004407,
+  "score_sha256": "4275d8761ea560fff610e77738e6288c8869f050ebd5ba800c78ecefe7d71606",
+  "metric_seconds": 0.0027109580114483833,
+  "exact_pr": 0.12183117407338234,
+  "exact_roc": 0.6300414333779188,
+  "k250_pr": 0.12403915184907566,
+  "k250_roc": 0.6300026696054456,
+  "k1000_pr": 0.1221079022391257,
+  "k1000_roc": 0.6300317934280044,
+  "status": "ok"
+}

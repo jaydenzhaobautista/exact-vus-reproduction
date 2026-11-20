@@ -1,0 +1,19 @@
+{
+  "file": "026_NAB_id_26_Traffic_tr_624_1st_2261.csv",
+  "model": "LOF",
+  "n": 2499,
+  "positives": 238,
+  "buffer": 8,
+  "data_sha256": "0de0b629a8dc0c7b7f086fce457c2f0f36c4e33e93b95030e11ba1eb8addf8ab",
+  "score_cached": false,
+  "detector_seconds": 0.004720834083855152,
+  "score_sha256": "87e26b404704cccc6b734fb3c6bd8c7390192e0a308992d3a27e39ccaf1a6e97",
+  "metric_seconds": 0.001527958083897829,
+  "exact_pr": 0.10022330462803594,
+  "exact_roc": 0.522783296350747,
+  "k250_pr": 0.10013566863907307,
+  "k250_roc": 0.5227591582756883,
+  "k1000_pr": 0.10037692141026884,
+  "k1000_roc": 0.5227814395757425,
+  "status": "ok"
+}

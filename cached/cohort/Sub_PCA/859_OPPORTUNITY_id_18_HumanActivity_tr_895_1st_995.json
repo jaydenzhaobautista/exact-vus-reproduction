@@ -1,0 +1,19 @@
+{
+  "file": "859_OPPORTUNITY_id_18_HumanActivity_tr_895_1st_995.csv",
+  "model": "Sub_PCA",
+  "n": 14751,
+  "positives": 438,
+  "buffer": 17,
+  "data_sha256": "e517ee93bf3b81bccd4d6c7990169138b7817eecc2f0035f364767529e9430cc",
+  "score_cached": false,
+  "detector_seconds": 0.007913790876045823,
+  "score_sha256": "deb43dbfa2b3b2ce20022b55668dda23cb4227388fa9182c9f81b1bf368672b6",
+  "metric_seconds": 0.010255333967506886,
+  "exact_pr": 0.9432342657810516,
+  "exact_roc": 0.9988285388606393,
+  "k250_pr": 0.9348060088071717,
+  "k250_roc": 0.9987633534907037,
+  "k1000_pr": 0.942048724312241,
+  "k1000_roc": 0.9988243766503698,
+  "status": "ok"
+}

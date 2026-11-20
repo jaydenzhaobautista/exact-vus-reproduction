@@ -1,0 +1,19 @@
+{
+  "file": "542_SMAP_id_12_Sensor_tr_1908_1st_4690.csv",
+  "model": "Sub_IForest",
+  "n": 7632,
+  "positives": 31,
+  "buffer": 87,
+  "data_sha256": "390e764076d4b1c729c07d81eb274cd564bbd540edb0f8e62a076893fb7ae5b5",
+  "score_cached": false,
+  "detector_seconds": 0.1570850838907063,
+  "score_sha256": "eada34ce55d2c699ddffb934e40d73e09564466b2f0d0dfe7461b0335151d1e2",
+  "metric_seconds": 0.03389575006440282,
+  "exact_pr": 0.005833189570171807,
+  "exact_roc": 0.6055425016132824,
+  "k250_pr": 0.00583380584049639,
+  "k250_roc": 0.6052888091567873,
+  "k1000_pr": 0.005830976196639686,
+  "k1000_roc": 0.6053692201991525,
+  "status": "ok"
+}

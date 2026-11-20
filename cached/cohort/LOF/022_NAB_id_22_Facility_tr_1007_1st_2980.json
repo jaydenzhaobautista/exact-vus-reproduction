@@ -1,0 +1,19 @@
+{
+  "file": "022_NAB_id_22_Facility_tr_1007_1st_2980.csv",
+  "model": "LOF",
+  "n": 4031,
+  "positives": 520,
+  "buffer": 4,
+  "data_sha256": "4628d577133ea18a5f09c2dd6dafb240495df37edcb83e605ec91c3fcbc36c3c",
+  "score_cached": false,
+  "detector_seconds": 0.0080719580873847,
+  "score_sha256": "b5d9f2e85b81d9bb53d3044b229813621576c4c6b0dd04f97dd9f64e616e503c",
+  "metric_seconds": 0.0010254590306431055,
+  "exact_pr": 0.20655943951868433,
+  "exact_roc": 0.5383828186536179,
+  "k250_pr": 0.2030111185612029,
+  "k250_roc": 0.5383830869662185,
+  "k1000_pr": 0.20631921667377737,
+  "k1000_roc": 0.5383790070695433,
+  "status": "ok"
+}

@@ -1,0 +1,19 @@
+{
+  "file": "371_UCR_id_69_Medical_tr_1853_1st_6200.csv",
+  "model": "Sub_PCA",
+  "n": 7415,
+  "positives": 170,
+  "buffer": 173,
+  "data_sha256": "0b0c5d61ddf7e75a32a9b219a8d3d766afeffb425114284f65976b5bcf3be238",
+  "score_cached": false,
+  "detector_seconds": 0.1030487921088934,
+  "score_sha256": "6576af1117e0fb88b6a883bb845893ecf3697d625766daf2151b74dc2cd2e42b",
+  "metric_seconds": 0.07416383293457329,
+  "exact_pr": 0.028187276499062816,
+  "exact_roc": 0.35428682104285514,
+  "k250_pr": 0.022996980315991466,
+  "k250_roc": 0.3542212829916838,
+  "k1000_pr": 0.027376177149429342,
+  "k1000_roc": 0.3542942432534376,
+  "status": "ok"
+}

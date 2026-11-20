@@ -1,0 +1,19 @@
+{
+  "file": "231_MGAB_id_7_Synthetic_tr_25000_1st_35544.csv",
+  "model": "LOF",
+  "n": 100000,
+  "positives": 200,
+  "buffer": 49,
+  "data_sha256": "fc5ca4cd87b1019b2f2d80cba17e8444fd84dac351578d94827e76a671cbe31d",
+  "score_cached": false,
+  "detector_seconds": 0.3560037910938263,
+  "score_sha256": "883c90f42ac7d7cd67dd3d56042cd87ff84341ef25d1de27b2cce892447afa91",
+  "metric_seconds": 0.18988683400675654,
+  "exact_pr": 0.0037863299127467408,
+  "exact_roc": 0.6607503630658468,
+  "k250_pr": 0.003785383837056388,
+  "k250_roc": 0.6606770205169198,
+  "k1000_pr": 0.0037885250057557367,
+  "k1000_roc": 0.6607277918781782,
+  "status": "ok"
+}

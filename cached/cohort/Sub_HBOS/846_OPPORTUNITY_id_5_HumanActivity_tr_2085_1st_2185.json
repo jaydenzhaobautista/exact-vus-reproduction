@@ -1,0 +1,19 @@
+{
+  "file": "846_OPPORTUNITY_id_5_HumanActivity_tr_2085_1st_2185.csv",
+  "model": "Sub_HBOS",
+  "n": 22194,
+  "positives": 818,
+  "buffer": 33,
+  "data_sha256": "8e15c0caaf886b1d98262ba9bc226ac5dcb3264a7f63ed2be63e6d4409034400",
+  "score_cached": false,
+  "detector_seconds": 0.04066920909099281,
+  "score_sha256": "093f48f2dc5e681bfc2bff5d5360e72191300fb01b056fc75f0746bc494369ad",
+  "metric_seconds": 0.03322120802477002,
+  "exact_pr": 0.9221925760400582,
+  "exact_roc": 0.9976396476049247,
+  "k250_pr": 0.9237994213283087,
+  "k250_roc": 0.9976649797447817,
+  "k1000_pr": 0.920952564337681,
+  "k1000_roc": 0.9976346292884893,
+  "status": "ok"
+}

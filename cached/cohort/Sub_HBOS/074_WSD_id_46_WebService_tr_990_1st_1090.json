@@ -1,0 +1,19 @@
+{
+  "file": "074_WSD_id_46_WebService_tr_990_1st_1090.csv",
+  "model": "Sub_HBOS",
+  "n": 18236,
+  "positives": 290,
+  "buffer": 16,
+  "data_sha256": "d80a8f0419f1d63e8c76ca460b7b0fef0705c7e6b2540bbd9f2e67c297597f8b",
+  "score_cached": false,
+  "detector_seconds": 0.0110382498241961,
+  "score_sha256": "448b71c09aa3157ddc5a2bc8805925ad89cd3f38d709eedd1e27772359f52175",
+  "metric_seconds": 0.007560917176306248,
+  "exact_pr": 0.07590160852646223,
+  "exact_roc": 0.8564123183053874,
+  "k250_pr": 0.07901880390093043,
+  "k250_roc": 0.8554936380502964,
+  "k1000_pr": 0.07706695906465855,
+  "k1000_roc": 0.855455023380248,
+  "status": "ok"
+}

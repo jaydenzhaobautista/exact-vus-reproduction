@@ -1,0 +1,19 @@
+{
+  "file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+  "model": "LOF",
+  "n": 650000,
+  "positives": 18109,
+  "buffer": 297,
+  "data_sha256": "a89dde496d5e5ef40937f8f68ae515cf43be080ed6f76a8930b2bd9175cbf7fd",
+  "score_cached": false,
+  "detector_seconds": 7.558855500072241,
+  "score_sha256": "aa434f9b238719b9b0d8c80d68489a9db03c48d374467a5b4f84d2b554c94a66",
+  "metric_seconds": 7.794896624982357,
+  "exact_pr": 0.033159313513239246,
+  "exact_roc": 0.5011775844847408,
+  "k250_pr": 0.03315357136235599,
+  "k250_roc": 0.5013845191985832,
+  "k1000_pr": 0.03315357136235599,
+  "k1000_roc": 0.5013845191985832,
+  "status": "ok"
+}

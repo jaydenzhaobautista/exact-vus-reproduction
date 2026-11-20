@@ -1,0 +1,19 @@
+{
+  "file": "234_SED_id_1_Medical_tr_3740_1st_3840.csv",
+  "model": "Sub_PCA",
+  "n": 19999,
+  "positives": 960,
+  "buffer": 125,
+  "data_sha256": "8fb89e3a3be6fe52c95ebf0ca58fa9918006aaa57589beacf7d19e023a6ee1aa",
+  "score_cached": false,
+  "detector_seconds": 0.13822154188528657,
+  "score_sha256": "52b20543071d1512d9e6a8c74371d4b06ec63e4cd2b26c6c096dd89be16f5260",
+  "metric_seconds": 0.11996958311647177,
+  "exact_pr": 0.03456259651291792,
+  "exact_roc": 0.09056621891691878,
+  "k250_pr": 0.03591388136217825,
+  "k250_roc": 0.09065724714701108,
+  "k1000_pr": 0.03490227335678021,
+  "k1000_roc": 0.09058441234541856,
+  "status": "ok"
+}

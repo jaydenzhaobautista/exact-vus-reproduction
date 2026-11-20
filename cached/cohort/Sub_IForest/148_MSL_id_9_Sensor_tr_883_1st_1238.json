@@ -1,0 +1,19 @@
+{
+  "file": "148_MSL_id_9_Sensor_tr_883_1st_1238.csv",
+  "model": "Sub_IForest",
+  "n": 3535,
+  "positives": 228,
+  "buffer": 40,
+  "data_sha256": "ce1ba38fe9f3dffa004b6f7f02480ff5e5b53417f63db6b93be31b93bff8c500",
+  "score_cached": false,
+  "detector_seconds": 0.11797604104503989,
+  "score_sha256": "d7ced805e4608679bd6686d8381a9c8955441eff332ad8a2dc7982733bbbbd62",
+  "metric_seconds": 0.0064517909195274115,
+  "exact_pr": 0.7827154050734142,
+  "exact_roc": 0.9570031220610884,
+  "k250_pr": 0.7781380776319738,
+  "k250_roc": 0.9569465727447702,
+  "k1000_pr": 0.7817472105015636,
+  "k1000_roc": 0.9570112589420381,
+  "status": "ok"
+}

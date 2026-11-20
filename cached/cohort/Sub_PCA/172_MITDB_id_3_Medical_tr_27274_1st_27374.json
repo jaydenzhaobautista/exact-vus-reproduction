@@ -1,0 +1,19 @@
+{
+  "file": "172_MITDB_id_3_Medical_tr_27274_1st_27374.csv",
+  "model": "Sub_PCA",
+  "n": 650000,
+  "positives": 18109,
+  "buffer": 297,
+  "data_sha256": "a89dde496d5e5ef40937f8f68ae515cf43be080ed6f76a8930b2bd9175cbf7fd",
+  "score_cached": false,
+  "detector_seconds": 39.87452262500301,
+  "score_sha256": "ffdfe8337ff2583ef65c229eea1bbb5541ee4a1c5bfd0dce807e7ccd40889538",
+  "metric_seconds": 8.949567999923602,
+  "exact_pr": 0.017222794813382115,
+  "exact_roc": 0.10625195035695473,
+  "k250_pr": 0.018388668146111033,
+  "k250_roc": 0.1062898310996088,
+  "k1000_pr": 0.017521108566297156,
+  "k1000_roc": 0.10625224265065927,
+  "status": "ok"
+}

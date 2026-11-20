@@ -1,0 +1,19 @@
+{
+  "file": "471_UCR_id_169_Facility_tr_10000_1st_35774.csv",
+  "model": "LOF",
+  "n": 40000,
+  "positives": 100,
+  "buffer": 108,
+  "data_sha256": "c0975c88a9abcadc82d2bfd687b463fa6a44670183fd9bbbb6b2ed929891a649",
+  "score_cached": false,
+  "detector_seconds": 0.12667075009085238,
+  "score_sha256": "0931e67d01ef1cd7143501004648006c172e2b1afd666f06db07f4fbe8c87615",
+  "metric_seconds": 0.1116046248935163,
+  "exact_pr": 0.0038305962965013776,
+  "exact_roc": 0.5214179194265446,
+  "k250_pr": 0.0037791445627280893,
+  "k250_roc": 0.5132249206831421,
+  "k1000_pr": 0.0037893557760940353,
+  "k1000_roc": 0.5214136587749155,
+  "status": "ok"
+}

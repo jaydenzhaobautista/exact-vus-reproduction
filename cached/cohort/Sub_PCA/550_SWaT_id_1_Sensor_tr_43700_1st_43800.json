@@ -1,0 +1,19 @@
+{
+  "file": "550_SWaT_id_1_Sensor_tr_43700_1st_43800.csv",
+  "model": "Sub_PCA",
+  "n": 419919,
+  "positives": 50653,
+  "buffer": 21,
+  "data_sha256": "5bfacad8722285d70fe3326c51f07002b86bf429f5bf8b5be9b2806debd66784",
+  "score_cached": false,
+  "detector_seconds": 0.2862963748630136,
+  "score_sha256": "71861adecc096a53b62cf91ece5868e31712aaa0905be97abece27e78c2c2688",
+  "metric_seconds": 0.4088447920512408,
+  "exact_pr": 0.3963168327990116,
+  "exact_roc": 0.6134527700785505,
+  "k250_pr": 0.39296666994588936,
+  "k250_roc": 0.6137367858352585,
+  "k1000_pr": 0.3957902155886189,
+  "k1000_roc": 0.6134569292914213,
+  "status": "ok"
+}

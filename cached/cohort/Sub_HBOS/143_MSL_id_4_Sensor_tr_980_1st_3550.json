@@ -1,0 +1,19 @@
+{
+  "file": "143_MSL_id_4_Sensor_tr_980_1st_3550.csv",
+  "model": "Sub_HBOS",
+  "n": 3922,
+  "positives": 151,
+  "buffer": 260,
+  "data_sha256": "29aed92fe8ce88d04b1e3d55a17003454c7a2a00d0641a076e1813d778c067cf",
+  "score_cached": false,
+  "detector_seconds": 0.04237108305096626,
+  "score_sha256": "b59fd53d4aae8cf2495521e3233de0947ddc6d26f169e6045c60c95f4a80836d",
+  "metric_seconds": 0.045996000058948994,
+  "exact_pr": 0.31312902522428243,
+  "exact_roc": 0.9554978126094751,
+  "k250_pr": 0.32673490889088996,
+  "k250_roc": 0.9556074100137101,
+  "k1000_pr": 0.315847128072365,
+  "k1000_roc": 0.9554917251645316,
+  "status": "ok"
+}
