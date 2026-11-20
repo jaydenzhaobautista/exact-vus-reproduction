@@ -1,0 +1,9 @@
+{
+  "workloads": 48,
+  "exact_median_relative_range": 0.08018926150106748,
+  "compiled250_median_relative_range": 0.0868585472887621,
+  "exact_max_relative_range": 0.7060903701750922,
+  "compiled250_max_relative_range": 1.1807410263214597,
+  "exact_max_below_compiled_min": 47,
+  "definition": "Within-workload relative range is (max-min)/median over the three repetitions; this is descriptive variation, not a confidence interval."
+}

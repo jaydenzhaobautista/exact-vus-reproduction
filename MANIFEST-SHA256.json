@@ -5,7 +5,7 @@
   "make_mechanism.py": "a47da2c390387975500f858c965b67689c1c52d330d1ada6356c6cd616513282",
   "requirements.txt": "ac0dd2007ffa79de59bb5c61d6da304b2acce4c2c3f7820fa1872757086d0c14",
   "verify_exact_vus.py": "b44378bd875d23261bc3d5db42e21f26178e68024e5df657fea952f24be2f9cb",
-  "reproduce.py": "7b85713d2009477e9557a4e17cda96ea229e8eb42d4727fad958865ea750a553",
+  "reproduce.py": "6a08ccbe9c8e43e6c1b607e0c9727814cfd138d92b942c4e889c3997d87df0c7",
   "duplicate_query_lof.py": "0d5c4c0a39ca4baa6e84c44db1f0e7490d8ab0c9badbac29790d60e13b5333c9",
   "buffer_robustness.py": "79fab17825c4f1f608a82e5e290d1cc24222574ec6e8704292e9a92cc82806b4",
   "benchmark_density.py": "7e0a3bd016769b26f285d0d8a4259aa50a04953cb07da38c2f2ca586e1ff5432",
@@ -20,7 +20,7 @@
   "benchmark_stronger.py": "1a5820fc59ceaa23a0739dc5d93ce8e279545df47a4bcfcd2733dca7526293be",
   "verify_cached_lof_reuse.py": "96bb7241bfc707328229368ca4cef573b3aa4827222a56a6b7934b5b62ab9116",
   "check_duplicate_query_lof.py": "bebd2382a2fa2c5c962e1dfe63f4f1d471d82f218d7355c2805f387669adde0f",
-  "README.md": "5c33b3f786d887c7c72db7601a27ac04319b685337da8301f0e81d6b728b1da8",
+  "README.md": "484ae7ef07fe2627166c5bad0543c53a558303b1056fdb78922d7f2c9be272e9",
   "load_compiled_baseline.py": "88946125e3780bc0695e8c2625b9a4cf7d48be0f3efe8babd78e2a702d4e0ccc",
   ".gitignore": "1ea22cd40fe2a3ab1f927d66de09fcc77ee809c70bc8695c5c3e33900b2e710b",
   "benchmark_ablation.py": "5f6b6c4f7bf92ff8751d1e5b83c4bf3f1474c6281da51cfe7d6966ab32461332",
@@ -1465,5 +1465,8 @@
   "cached/cohort/Sub_HBOS/734_YAHOO_id_184_WebService_tr_500_1st_768.json": "38b485dfab45116f89acf94ff74ae7add00ee49f81c36a70c9dccf8b1ffa5378",
   "cached/cohort/Sub_HBOS/420_UCR_id_118_Facility_tr_13750_1st_52600.json": "ebe0b017a15986979dbd98aa17961074a26ad565633a7d25d69b8c754cc17266",
   "cached/cohort/Sub_HBOS/672_YAHOO_id_122_WebService_tr_500_1st_857.json": "097823f6ede026e4aac156f973a8450e60bf06a1fdbd5ff4715d27bbf32efeec",
-  "cached/cohort/Sub_HBOS/245_SVDB_id_9_Medical_tr_12607_1st_12707.json": "b303a56ca472df03db27de46b235cd9a6ab6907383c3f130e92367ed1eaeaec2"
+  "cached/cohort/Sub_HBOS/245_SVDB_id_9_Medical_tr_12607_1st_12707.json": "b303a56ca472df03db27de46b235cd9a6ab6907383c3f130e92367ed1eaeaec2",
+  "summarize_timing.py": "e91f6046ac1f30754040a66039ea07862ec483ee6826706c3a618df830d80930",
+  "cached/runtime_per_workload.csv": "833478070c5a9e50b4023ccb44db0cfc090cf9d9bf7669c975d31b3b32ed89d2",
+  "cached/runtime_dispersion.json": "2943668ddcd9f3c68c7191cafffdb87a52377953b24d1698ecaae5655330fd07"
 }

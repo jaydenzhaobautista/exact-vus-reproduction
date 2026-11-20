@@ -46,6 +46,8 @@ def replay():
     ns={'outputs':len(nab),'complete_comparisons':len(groups),'winner_changes':int(sum(v>1e-10 for v in losses)),'mae':float(abs(nab.exact_pr-nab.k250_pr).mean()),'max_error':float(abs(nab.exact_pr-nab.k250_pr).max())}
     assert ns['outputs']==643 and ns['complete_comparisons']==45 and ns['winner_changes']==0
     (ROOT/'results/nab_summary.json').write_text(json.dumps(ns,indent=2)+'\n')
+    run('summarize_timing.py')
+    compare(json.loads((ROOT/'results/runtime_dispersion.json').read_text()),json.loads((ROOT/'cached/runtime_dispersion.json').read_text()))
     run('make_figures.py');run('make_mechanism.py')
     print('PASS: frozen cohort, grids, buffers and raw timing medians reproduce the reported summaries. NAB:',ns)
 
@@ -79,7 +81,7 @@ def experiments():
     # Refuse cached-analysis state: an inference rerun must not silently skip the cohort.
     if (ROOT/'results/.cached-replay').exists():
         raise RuntimeError('Use a fresh checkout for a full rerun, or move results/ aside first.')
-    for name in ['run_cohort.py','analyze_cohort.py','check_grid.py','analyze_grid.py','buffer_robustness.py','verify_real_sparse.py','verify_cache_manifest.py','benchmark_stronger.py','benchmark_ablation.py','benchmark_density.py','verify_case.py','make_figures.py','make_mechanism.py']:
+    for name in ['run_cohort.py','analyze_cohort.py','check_grid.py','analyze_grid.py','buffer_robustness.py','verify_real_sparse.py','verify_cache_manifest.py','benchmark_stronger.py','summarize_timing.py','benchmark_ablation.py','benchmark_density.py','verify_case.py','make_figures.py','make_mechanism.py']:
         run(name)
 
 def main():
