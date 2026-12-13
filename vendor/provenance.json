@@ -8,12 +8,13 @@
     "date": "2026-11-03T09:11:31Z"
   },
   "tsbad_basic_metrics.py": {
-    "sha256": "1fcddedf5ada1d5221f39ee568c7fddb9e7181bd7e1c19636c2cbecf40c97707"
-  },
-  "tsbad_basic_metrics_pinned.py": {
-    "sha256": "1fcddedf5ada1d5221f39ee568c7fddb9e7181bd7e1c19636c2cbecf40c97707"
+    "sha256": "1fcddedf5ada1d5221f39ee568c7fddb9e7181bd7e1c19636c2cbecf40c97707",
+    "source": "https://github.com/TheDatumOrg/TSB-AD/blob/303dffbfc11612995b17b06633f8c9d0ea0e38e5/TSB_AD/evaluation/basic_metrics.py",
+    "license": "LICENSE-TSB-AD"
   },
   "dtaianomaly_vus.py": {
-    "sha256": "5b21cca991e05379e482ab901bd119ea47d6382e74a8cc090706d09452cf225b"
+    "sha256": "5b21cca991e05379e482ab901bd119ea47d6382e74a8cc090706d09452cf225b",
+    "source": "https://github.com/ML-KULeuven/dtaianomaly/blob/7755553ebb48de483d13429699f5eefd120ba4b8/dtaianomaly/evaluation/_volume_under_surface_metrics.py",
+    "license": "LICENSE-dtaianomaly"
   }
 }

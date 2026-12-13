@@ -49,6 +49,6 @@ Run the TSB-AD download first because NAB uses its buffer-selection function. NA
 
 ## Metric sources and interpretation
 
-The reference is TSB-AD commit `303dffbfc11612995b17b06633f8c9d0ea0e38e5`, `basic_metricor.RangeAUC_volume_opt`. The compiled comparison is dtaianomaly commit `7755553ebb48de483d13429699f5eefd120ba4b8`. `vendor/provenance.json` records source hashes. `load_compiled_baseline.py` loads the unchanged numerical methods with a small interface shim so the full dtaianomaly package is unnecessary. Third-party license notices are retained under `vendor/` and apply to those upstream files.
+The reference is TSB-AD commit `303dffbfc11612995b17b06633f8c9d0ea0e38e5`, `basic_metricor.RangeAUC_volume_opt`. The compiled comparison is dtaianomaly commit `7755553ebb48de483d13429699f5eefd120ba4b8`. `vendor/provenance.json` records source hashes. `vendor/compiled.py` loads the unchanged numerical methods with a small interface shim so the full dtaianomaly package is unnecessary. Third-party license notices are retained under `vendor/` and apply to those upstream files.
 
 Exactness means every distinct score, complete ties, and the reference PR/ROC integration rules, averaged over integer buffer widths. It does not claim equivalence to every library named VUS. The primary comparison covers four statistical detectors, not the entire TSB-AD roster. The NAB check uses a different scoring/labeling protocol but shares some source series with TSB-AD.

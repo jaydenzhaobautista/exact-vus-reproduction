@@ -8,7 +8,6 @@ results/
 output/
 .downloads/
 vendor/TSB-AD-*/
-vendor/dtaianomaly_compute_only.py
 .venv*/
 *.egg-info/
 build/
