@@ -220,14 +220,18 @@ def main():
     ]:
         g.add_argument("--" + option, action="store_true")
     a = p.parse_args()
-    if a.check or a.experiments or a.nab:
+    if a.experiments or a.nab:
         (ROOT / "results").mkdir(exist_ok=True)
     if a.cached:
         replay()
     elif a.demo:
         run("demo.py")
     elif a.check:
-        run("verify_exhaustive.py")
+        subprocess.run(
+            [sys.executable, "-m", "pytest", "-m", "not external_data", "tests"],
+            cwd=ROOT,
+            check=True,
+        )
     elif a.download:
         download()
     elif a.download_nab:

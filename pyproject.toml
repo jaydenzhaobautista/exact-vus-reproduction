@@ -25,3 +25,7 @@ training = ["statsmodels>=0.14", "arch>=7", "hurst>=0.0.5", "torch>=2.4"]
 [tool.setuptools.packages.find]
 where = ["src"]
 include = ["exact_vus*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["external_data: needs frozen local benchmark labels and score arrays"]

@@ -1,6 +1,5 @@
 """Report PR and ROC errors separately, with explicit independent oracles."""
 
-import itertools
 import json
 from pathlib import Path
 
@@ -9,38 +8,13 @@ import pandas as pd
 
 from exact_vus import sparse_vus
 
-ROOT = Path(__file__).resolve().parent
-from vendor import reference_metric
+from verify_exhaustive import exhaustive_rows
 
-m = reference_metric()
-rng = np.random.default_rng(414199)
-fixtures = []
-for n in range(2, 7):
-    for bits in itertools.product([0, 1], repeat=n):
-        y = np.array(bits)
-        if y.min() == y.max():
-            continue
-        for kind in ["ascending", "descending", "constant", "tied", "random"]:
-            s = {
-                "ascending": np.arange(n, dtype=float),
-                "descending": -np.arange(n, dtype=float),
-                "constant": np.zeros(n),
-                "tied": np.arange(n) % 2,
-                "random": rng.normal(size=n),
-            }[kind]
-            for B in [0, 3, 5 * n]:
-                a = m.RangeAUC_volume_opt(y, s, B, n)
-                b = sparse_vus(y, s, B)
-                fixtures.append(
-                    dict(
-                        n=n,
-                        labels="".join(map(str, bits)),
-                        scores=kind,
-                        buffer=B,
-                        pr_error=abs(b["vus_pr"] - a[-1]),
-                        roc_error=abs(b["vus_roc"] - a[-2]),
-                    )
-                )
+ROOT = Path(__file__).resolve().parent
+fixtures = [
+    {key: value for key, value in row.items() if key != "max_error"}
+    for row in exhaustive_rows()
+]
 real = []
 for i, p in enumerate(sorted((ROOT / "results/cohort").glob("*/*.json"))):
     a = json.loads(p.read_text())

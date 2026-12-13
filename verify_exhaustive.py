@@ -1,4 +1,4 @@
-"""Permanent exhaustive small-label and API regression checks."""
+"""Compare both local sweeps to the pinned evaluator on all small binary series."""
 
 import itertools
 import json
@@ -7,63 +7,69 @@ from pathlib import Path
 import numpy as np
 
 from exact_vus import rank_vus, sparse_vus
-
-ROOT = Path(__file__).resolve().parent
 from vendor import reference_metric
 
-m = reference_metric()
-rows = []
-rng = np.random.default_rng(414199)
-for n in range(2, 7):
-    for bits in itertools.product([0, 1], repeat=n):
-        y = np.array(bits)
-        if y.min() == y.max():
-            continue
-        for kind in ["ascending", "descending", "constant", "tied", "random"]:
-            s = {
-                "ascending": np.arange(n, dtype=float),
-                "descending": -np.arange(n, dtype=float),
-                "constant": np.zeros(n),
-                "tied": np.arange(n) % 2,
-                "random": rng.normal(size=n),
-            }[kind]
-            for B in [0, 3, 5 * n]:
-                a = m.RangeAUC_volume_opt(y, s, B, n)
-                b = sparse_vus(
-                    y,
-                    s,
-                    B,
-                    sample_counts=[1, 2, n + 2],
-                    rank_schedules={"custom": np.array([1, n])},
-                )
-                c = rank_vus(y, s, B, sample_counts=[2, n + 2])
-                errs = [
-                    abs(b["vus_pr"] - a[-1]),
-                    abs(b["vus_roc"] - a[-2]),
-                    abs(c["vus_pr"] - a[-1]),
-                    abs(c["vus_roc"] - a[-2]),
-                ]
-                for k in [2, n + 2]:
-                    for key in ["vus_pr", "vus_roc"]:
-                        errs.append(abs(b["sampled"][k][key] - c["sampled"][k][key]))
-                assert max(errs) < 3e-12
-                for q in b["sampled"].values():
-                    assert abs(q["vus_pr"] - b["vus_pr"]) <= q["pr_error_bound"] + 3e-12
-                rows.append(
-                    dict(
-                        n=n,
-                        labels="".join(map(str, bits)),
-                        scores=kind,
-                        buffer=B,
-                        max_error=max(errs),
+ROOT = Path(__file__).resolve().parent
+TOLERANCE = 3e-12
+
+
+def exhaustive_rows(lengths=range(2, 7)):
+    """Yield comparison errors in the order used by the frozen report."""
+    metric = reference_metric()
+    rng = np.random.default_rng(414199)
+    for length in lengths:
+        for bits in itertools.product((0, 1), repeat=length):
+            if not 0 < sum(bits) < length:
+                continue
+            labels = np.array(bits)
+            indices = np.arange(length)
+            score_patterns = {
+                "ascending": indices.astype(float),
+                "descending": -indices.astype(float),
+                "constant": np.zeros(length),
+                "tied": indices % 2,
+                # The original loop drew once per pattern and used the fifth draw.
+                "random": rng.normal(size=(5, length))[-1],
+            }
+            for kind, scores in score_patterns.items():
+                for width in (0, 3, 5 * length):
+                    upstream = metric.RangeAUC_volume_opt(labels, scores, width, length)
+                    sparse = sparse_vus(
+                        labels, scores, width,
+                        sample_counts=(1, 2, length + 2),
+                        rank_schedules={"custom": [1, length]},
                     )
-                )
-for fn in [rank_vus, sparse_vus]:
-    for y in [[0.2, 1.9], [0, 257], [0, 1, np.nan]]:
-        try:
-            fn(y, np.arange(len(y)))
-            raise AssertionError("Invalid labels accepted")
-        except ValueError:
-            pass
-(ROOT / "results/exhaustive_verification.json").write_text(json.dumps(rows, indent=2))
-print("PASSED", len(rows), "max error", max(x["max_error"] for x in rows), flush=True)
+                    full = rank_vus(labels, scores, width, sample_counts=(2, length + 2))
+                    pr_error = abs(sparse["vus_pr"] - upstream[-1])
+                    roc_error = abs(sparse["vus_roc"] - upstream[-2])
+                    errors = [
+                        pr_error, roc_error,
+                        abs(full["vus_pr"] - upstream[-1]),
+                        abs(full["vus_roc"] - upstream[-2]),
+                    ]
+                    for count in (2, length + 2):
+                        for key in ("vus_pr", "vus_roc"):
+                            errors.append(abs(sparse["sampled"][count][key] - full["sampled"][count][key]))
+                    for sampled in sparse["sampled"].values():
+                        error = abs(sampled["vus_pr"] - sparse["vus_pr"])
+                        assert error <= sampled["pr_error_bound"] + TOLERANCE
+                    yield {
+                        "n": length, "labels": "".join(map(str, bits)), "scores": kind, "buffer": width,
+                        "max_error": max(errors), "pr_error": pr_error, "roc_error": roc_error,
+                    }
+
+
+def main():
+    rows = list(exhaustive_rows())
+    max_error = max(row["max_error"] for row in rows)
+    assert len(rows) == 1710 and max_error < TOLERANCE
+    for row in rows:
+        del row["pr_error"], row["roc_error"]
+    output = ROOT / "results/exhaustive_verification.json"
+    output.parent.mkdir(exist_ok=True)
+    output.write_text(json.dumps(rows, indent=2))
+    print("PASSED", len(rows), "max error", max_error, flush=True)
+
+
+if __name__ == "__main__":
+    main()
