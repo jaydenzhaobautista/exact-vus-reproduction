@@ -1,6 +1,6 @@
 """Small NumPy-only demonstration; no model download or training."""
 import numpy as np
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 n=100000;y=np.zeros(n,dtype=int);y[200:220]=1
 for name,mixed in [('perfect distinct scores',False),('inferior mixed tie',True)]:
  s=np.linspace(-1,-.1,n)

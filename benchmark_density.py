@@ -5,7 +5,7 @@ from pathlib import Path
 import json,time,gc
 import numpy as np
 from threadpoolctl import threadpool_limits
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 from exact_vus import rank_vus
 from load_compiled_baseline import load
 ROOT=Path(__file__).resolve().parent;threadpool_limits(1);dta=load()

@@ -3,7 +3,7 @@ from pathlib import Path
 import itertools,json,importlib.util
 import numpy as np
 from exact_vus import rank_vus
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 ROOT=Path(__file__).resolve().parent
 spec=importlib.util.spec_from_file_location('upstream',ROOT/'vendor/tsbad_basic_metrics.py');up=importlib.util.module_from_spec(spec);spec.loader.exec_module(up);m=up.basic_metricor()
 rows=[];rng=np.random.default_rng(414199)

@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 import numpy as np
 from exact_vus import rank_vus
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 rng=np.random.default_rng(987123);rows=[]
 for n in [10,19,101,1000]:
  for rate in [.01,.2,.8]:

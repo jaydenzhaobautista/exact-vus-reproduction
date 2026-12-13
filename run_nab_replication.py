@@ -7,7 +7,7 @@ from concurrent.futures import ProcessPoolExecutor,as_completed
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(next((ROOT/'vendor').glob('TSB-AD-*'))))
 from TSB_AD.utils.slidingWindows import find_length_rank
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 ARCHIVE=Path(os.environ.get('NAB_ARCHIVE', str(ROOT/'data/NAB.zip')))
 
 def run(key):

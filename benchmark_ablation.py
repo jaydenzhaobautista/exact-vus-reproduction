@@ -5,7 +5,7 @@ from pathlib import Path
 import json,time,gc
 import numpy as np,pandas as pd
 from threadpoolctl import threadpool_limits
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 from exact_vus import rank_vus,segments,expanded_segments
 ROOT=Path(__file__).resolve().parent;threadpool_limits(1)
 chosen=json.loads((ROOT/'notes/real-timing-cohort.json').read_text());rng=np.random.default_rng(315210);rows=[]

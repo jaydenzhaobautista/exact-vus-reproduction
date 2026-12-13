@@ -1,6 +1,6 @@
 from pathlib import Path
 import numpy as np,pandas as pd,json
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 ROOT=Path(__file__).resolve().parent
 out=ROOT/'results/grid_comparison.csv'
 rows=pd.read_csv(out).to_dict('records') if out.exists() else []

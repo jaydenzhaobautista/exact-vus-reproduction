@@ -10,18 +10,15 @@ from pathlib import Path
 import json, hashlib, concurrent.futures
 import numpy as np,pandas as pd
 ROOT=Path(__file__).resolve().parent
-source=(ROOT/'sparse_vus.py').read_text()
-assert source.count('return dict(vus_pr=')==1
-instrumented=source.replace('return dict(vus_pr=', "return dict(per_buffer_pr=prs, per_buffer_sampled={k:v['pr'] for k,v in out.items()}, vus_pr=")
-namespace={};exec(compile(instrumented,'sparse_vus_instrumented','exec'),namespace)
-evaluate=namespace['sparse_vus']
-DEST=ROOT/'results/buffer_cases';DEST.mkdir(exist_ok=True)
+from exact_vus import exact
+source=Path(exact.__file__).read_text()
+DEST=ROOT/'results/buffer_cases';DEST.mkdir(parents=True,exist_ok=True)
 def run(path):
  a=json.loads(path.read_text());name=a['file'];model=a['model'];out=DEST/(model+'__'+path.name)
  if out.exists():return json.loads(out.read_text())
  y=pd.read_csv(ROOT/'data/TSB-AD-U'/name).dropna().Label.to_numpy(int)
  s=np.load(ROOT/'scores'/model/(Path(name).stem+'.npy'))
- z=evaluate(y,s,500,(250,))
+ z=exact.buffer_areas(y,s,500,(250,))
  ep=np.cumsum(z['per_buffer_pr'])/np.arange(1,502)
  sp=np.cumsum(z['per_buffer_sampled'][250])/np.arange(1,502)
  B=a['buffer'];np.testing.assert_allclose([ep[B],sp[B]],[a['exact_pr'],a['k250_pr']],atol=3e-12,rtol=0)

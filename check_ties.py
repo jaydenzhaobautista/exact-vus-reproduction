@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,importlib.util
 import numpy as np
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 ROOT=Path(__file__).resolve().parent
 spec=importlib.util.spec_from_file_location('upstream',ROOT/'vendor/tsbad_basic_metrics.py');up=importlib.util.module_from_spec(spec);spec.loader.exec_module(up);m=up.basic_metricor()
 n=100000;y=np.zeros(n,dtype=int);y[200:220]=1;base=np.linspace(-1,-.1,n)

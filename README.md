@@ -1,6 +1,6 @@
 # Exact VUS evaluation
 
-This code measures how threshold sampling changes VUS scores and detector selection. `sparse_vus.py` integrates the pinned TSB-AD metric at every distinct score without evaluating every threshold separately. It returns both VUS-PR and VUS-ROC. The release includes source code and numerical experiment records, including the cases where sampling does not change the selected detector.
+This code measures how threshold sampling changes VUS scores and detector selection. The NumPy package exposes `sparse_vus` and a full-rank reference, `rank_vus`. Both return VUS-PR and VUS-ROC.
 
 ## Setup
 
@@ -9,10 +9,10 @@ Use Python 3.12 and a virtual environment:
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -e '.[analysis,test]' -c requirements.txt
 ```
 
-The experiments used an Apple M4 Pro CPU with one numerical-library thread per worker. The timing scripts use Unix signals and were tested on macOS. `requirements-full.txt` records the original detector environment; the smaller requirements file is enough for cached analysis, the synthetic demo, and evaluator checks.
+For the metric alone, install with `python -m pip install .` and use `from exact_vus import sparse_vus`. The analysis and test extras support cached replay and reference checks. The original detector environment is recorded in `requirements-full.txt`. The timing scripts use Unix signals and were tested on an Apple M4 Pro CPU with one numerical-library thread per worker.
 
 ## Replay the reported comparisons
 

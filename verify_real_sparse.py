@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,time
 import numpy as np,pandas as pd
-from sparse_vus import sparse_vus
+from exact_vus import sparse_vus
 ROOT=Path(__file__).resolve().parent
 out=ROOT/'results/real_sparse_verification.json'
 rows=json.loads(out.read_text()) if out.exists() else []

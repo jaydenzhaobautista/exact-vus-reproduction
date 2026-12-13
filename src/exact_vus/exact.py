@@ -5,9 +5,19 @@ Their ROC area is integrated as a rectangle, retaining the predecessor of each
 positive-mass score level for the same trapezoidal rule as the reference.
 """
 import numpy as np
-from exact_vus import segments,expanded_segments
+from .reference import segments, expanded_segments
 
 def sparse_vus(y,score,max_buffer=0,sample_counts=(),rank_schedules=None):
+    """Integrate at recall-changing levels and optionally evaluate sampled ranks."""
+    return _sweep(y, score, max_buffer, sample_counts, rank_schedules, per_width=False)
+
+
+def buffer_areas(y, score, max_buffer, sample_counts=()):
+    """Return PR areas at each width for the fixed-buffer sensitivity study."""
+    return _sweep(y, score, max_buffer, sample_counts, None, per_width=True)
+
+
+def _sweep(y, score, max_buffer, sample_counts, rank_schedules, *, per_width):
     y=np.asarray(y);score=np.asarray(score,dtype=float)
     if y.ndim!=1 or y.shape!=score.shape or not np.isfinite(score).all() or not np.isin(y,[0,1]).all():raise ValueError('Finite aligned scores and binary labels required')
     n=len(y);P=float(y.sum())
@@ -68,4 +78,6 @@ def sparse_vus(y,score,max_buffer=0,sample_counts=(),rank_schedules=None):
             out[k]['bound'].append(float(np.sum(delta*np.maximum(0,sc-np.r_[0,sc[:-1]]-1)/sc)+max(0,1-st[-1])))
             tt=np.r_[0,st,1];ff=np.r_[0,sf,1]
             out[k]['roc'].append(float(np.sum(np.diff(ff)*(tt[1:]+tt[:-1])/2)))
+    if per_width:
+        return {"per_buffer_pr": prs, "per_buffer_sampled": {k: v["pr"] for k, v in out.items()}}
     return dict(vus_pr=float(np.mean(prs)),vus_roc=float(np.mean(rocs)),sampled={k:dict(vus_pr=float(np.mean(v['pr'])),vus_roc=float(np.mean(v['roc'])),pr_error_bound=float(np.mean(v['bound']))) for k,v in out.items()},support_points=int(mask.sum()))
