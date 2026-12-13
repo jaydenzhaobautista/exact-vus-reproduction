@@ -1,5 +1,7 @@
 """Final fixed real timing cohort, stronger threshold schedules and exact baseline."""
 
+from experiments.inputs import DATA, SCORES
+
 import os
 
 for k in [
@@ -58,12 +60,12 @@ chosen = json.loads((ROOT / "notes/real-timing-cohort.json").read_text())
 rows = []
 rng = np.random.default_rng(44112)
 for name in chosen:
-    y = pd.read_csv(ROOT / "data/TSB-AD-U" / name).dropna().Label.to_numpy(int)
+    y = pd.read_csv(DATA / "TSB-AD-U" / name).dropna().Label.to_numpy(int)
     for model in ["Sub_PCA", "Sub_IForest", "Sub_HBOS", "LOF"]:
         a = json.loads(
             (ROOT / "results/cohort" / model / (Path(name).stem + ".json")).read_text()
         )
-        s = np.load(ROOT / "scores" / model / (Path(name).stem + ".npy"))
+        s = np.load(SCORES / model / (Path(name).stem + ".npy"))
         B = a["buffer"]
         methods = {
             "exact": lambda: sparse_vus(y, s, B)["vus_pr"],

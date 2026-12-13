@@ -1,20 +1,21 @@
 """Replay frozen results, check the evaluator, or rerun public-data experiments."""
 
 import argparse
-import csv
 import hashlib
 import json
-import shutil
 import subprocess
 import sys
-import urllib.request
-import zipfile
 from pathlib import Path
+
+from experiments.inputs import download
 
 ROOT = Path(__file__).resolve().parent
 
 
 def run(name, *options):
+    if name.startswith("experiments."):
+        subprocess.run([sys.executable, "-m", name, *options], cwd=ROOT, check=True)
+        return
     subprocess.run([sys.executable, str(ROOT / name), *options], cwd=ROOT, check=True)
 
 
@@ -123,64 +124,6 @@ def replay():
     )
 
 
-def download(nab=False):
-    info = json.loads((ROOT / "input-archives.json").read_text())
-    downloads = ROOT / ".downloads"
-    downloads.mkdir(exist_ok=True)
-    for key in ["nab"] if nab else ["tsbad_source", "tsbad_data"]:
-        item = info[key]
-        path = downloads / (key + ".zip")
-        if not path.exists():
-            request = urllib.request.Request(
-                item["url"], headers={"User-Agent": "exact-vus-reproduction"}
-            )
-            with urllib.request.urlopen(request) as src, path.open("wb") as dst:
-                shutil.copyfileobj(src, dst)
-        if (
-            "sha256" in item
-            and hashlib.sha256(path.read_bytes()).hexdigest() != item["sha256"]
-        ):
-            raise RuntimeError(
-                key
-                + " archive differs from the recorded snapshot; inspect the source before rerunning."
-            )
-        if key == "nab":
-            (ROOT / "data").mkdir(exist_ok=True)
-            shutil.copy2(path, ROOT / "data/NAB.zip")
-            continue
-        destination = ROOT / ("vendor" if key == "tsbad_source" else "data")
-        destination.mkdir(exist_ok=True)
-        with zipfile.ZipFile(path) as z:
-            for member in z.infolist():
-                target = (destination / member.filename).resolve()
-                if not target.is_relative_to(destination.resolve()):
-                    raise ValueError("Unsafe archive path")
-            z.extractall(destination)
-    if not nab:
-        with (ROOT / "cached/cohort_completed.csv").open(newline="") as stream:
-            expected = {}
-            for row in csv.DictReader(stream):
-                if (
-                    expected.setdefault(row["file"], row["data_sha256"])
-                    != row["data_sha256"]
-                ):
-                    raise ValueError("Conflicting input hashes")
-        if len(expected) != 350:
-            raise ValueError("Expected 350 benchmark files")
-        for name, digest in expected.items():
-            assert (
-                hashlib.sha256((ROOT / "data/TSB-AD-U" / name).read_bytes()).hexdigest()
-                == digest
-            ), name
-        source = next((ROOT / "vendor").glob("TSB-AD-*"))
-        assert (source / "TSB_AD/evaluation/basic_metrics.py").read_bytes() == (
-            ROOT / "vendor/tsbad_basic_metrics.py"
-        ).read_bytes()
-        print(
-            "PASS: 350 data files and the pinned evaluator source match the recorded hashes."
-        )
-
-
 def experiments():
     # Protect older checkouts where replay populated the inference directory.
     if (ROOT / "results/.cached-replay").exists():
@@ -188,11 +131,11 @@ def experiments():
             "Use a fresh checkout for a full rerun, or move results/ aside first."
         )
     for name in [
-        "run_cohort.py",
+        "experiments.detectors",
         "analyze_cohort.py",
-        "check_grid.py",
+        "experiments.grids",
         "analyze_grid.py",
-        "buffer_robustness.py",
+        "experiments.buffers",
         "verify_real_sparse.py",
         "verify_cache_manifest.py",
         "benchmark_stronger.py",
@@ -239,7 +182,7 @@ def main():
     elif a.experiments:
         experiments()
     elif a.nab:
-        run("run_nab_replication.py")
+        run("experiments.nab")
 
 
 if __name__ == "__main__":

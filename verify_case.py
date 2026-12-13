@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from experiments.inputs import DATA, SCORES
 from vendor.compiled import load
 
 ROOT = Path(__file__).resolve().parent
@@ -14,8 +15,8 @@ m = reference_metric()
 dta = load()
 name = "260_IOPS_id_1_WebService_tr_5000_1st_11804.csv"
 model = "Sub_PCA"
-y = pd.read_csv(ROOT / "data/TSB-AD-U" / name).Label.to_numpy(int)
-s = np.load(ROOT / "scores" / model / (Path(name).stem + ".npy"))
+y = pd.read_csv(DATA / "TSB-AD-U" / name).Label.to_numpy(int)
+s = np.load(SCORES / model / (Path(name).stem + ".npy"))
 B = 8
 rows = []
 for impl, k, fn in [

@@ -54,6 +54,19 @@ python reproduce.py --nab
 
 Run the TSB-AD download first because NAB uses its buffer-selection function. NAB was archived from its public master branch. The downloader requires the recorded archive hash and stops if the upstream snapshot changes. Per-output hashes in the cached NAB results identify the original score files. A different archive can be supplied explicitly with `NAB_ARCHIVE=/path/to/NAB.zip`; it must retain the `NAB-master/` layout. A fresh upstream snapshot is not guaranteed to reproduce the historical numbers.
 
+### Local inputs and resume
+
+The `experiments` package separates benchmark downloads, detector fitting, grid comparisons, buffer sensitivity and NAB alignment. Run commands from the repository root. The following environment variables let you reuse local files.
+
+| Variable | Expected path |
+| --- | --- |
+| `VUS_DATA` | Directory containing `TSB-AD-U/` |
+| `TSBAD_SOURCE` | Extracted TSB-AD revision containing `TSB_AD/` and `Datasets/` |
+| `VUS_SCORES` | Directory containing one folder per detector with one NPY per series |
+| `NAB_ARCHIVE` | Original NAB ZIP, including its `NAB-master/` prefix |
+
+With the inputs in place, `python reproduce.py --download` verifies all 350 data hashes and the evaluator source. Use `python -m experiments.detectors` to run only the statistical models. Missing scores are computed and saved under the configured score directory. Choose a separate writable directory to start a fresh run. Completed records in `results/cohort/` are reused only when the input digest, score digest and buffer match.
+
 ## Metric sources and interpretation
 
 The reference is TSB-AD commit `303dffbfc11612995b17b06633f8c9d0ea0e38e5`, `basic_metricor.RangeAUC_volume_opt`. The compiled comparison is dtaianomaly commit `7755553ebb48de483d13429699f5eefd120ba4b8`. `vendor/provenance.json` records source hashes. `vendor/compiled.py` loads the unchanged numerical methods with a small interface shim so the full dtaianomaly package is unnecessary. Third-party license notices are retained under `vendor/` and apply to those upstream files.

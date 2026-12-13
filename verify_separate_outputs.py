@@ -1,5 +1,7 @@
 """Report PR and ROC errors separately, with explicit independent oracles."""
 
+from experiments.inputs import DATA, SCORES
+
 import json
 from pathlib import Path
 
@@ -7,7 +9,6 @@ import numpy as np
 import pandas as pd
 
 from exact_vus import sparse_vus
-
 from verify_exhaustive import exhaustive_rows
 
 ROOT = Path(__file__).resolve().parent
@@ -18,8 +19,8 @@ fixtures = [
 real = []
 for i, p in enumerate(sorted((ROOT / "results/cohort").glob("*/*.json"))):
     a = json.loads(p.read_text())
-    y = pd.read_csv(ROOT / "data/TSB-AD-U" / a["file"]).dropna().Label.to_numpy(int)
-    s = np.load(ROOT / "scores" / a["model"] / (Path(a["file"]).stem + ".npy"))
+    y = pd.read_csv(DATA / "TSB-AD-U" / a["file"]).dropna().Label.to_numpy(int)
+    s = np.load(SCORES / a["model"] / (Path(a["file"]).stem + ".npy"))
     b = sparse_vus(y, s, a["buffer"])
     real.append(
         dict(
