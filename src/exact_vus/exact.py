@@ -1,15 +1,15 @@
-"""Exact VUS via score levels carrying positive mass.
+"""Exact VUS from the score blocks that add positive or buffer mass."""
 
-Normal-only score levels have constant recall and contribute zero PR area.
-Their ROC area is integrated as a rectangle, retaining the predecessor of each
-positive-mass score level for the same trapezoidal rule as the reference.
-"""
+from dataclasses import dataclass
+
 import numpy as np
+
 from .events import BufferWeights, expanded_segments, segments
 from .thresholds import ScoreRanks, custom_counts, uniform_counts
 
-def sparse_vus(y,score,max_buffer=0,sample_counts=(),rank_schedules=None):
-    """Integrate at recall-changing levels and optionally evaluate sampled ranks."""
+
+def sparse_vus(y, score, max_buffer=0, sample_counts=(), rank_schedules=None):
+    """Integrate exact VUS and optionally evaluate sampled one-based ranks."""
     return _sweep(y, score, max_buffer, sample_counts, rank_schedules, per_width=False)
 
 
@@ -18,57 +18,144 @@ def buffer_areas(y, score, max_buffer, sample_counts=()):
     return _sweep(y, score, max_buffer, sample_counts, None, per_width=True)
 
 
+@dataclass
+class _SupportCurve:
+    """Curve coordinates at the end of each block carrying positive mass."""
+
+    counts: np.ndarray
+    preceding_counts: np.ndarray
+    true_positives: np.ndarray
+    positive_mass: np.ndarray
+    recall: np.ndarray
+    false_positive_rate: np.ndarray
+
+
+def _support_curve(size, positives, expanded, support_ranks, blocks, block_edges, core, weights):
+    active_ranks = np.flatnonzero(weights > 0)
+    active_blocks = blocks[active_ranks]
+    last_in_block = np.r_[
+        np.flatnonzero(active_blocks[1:] != active_blocks[:-1]), active_blocks.size - 1
+    ]
+    active_weights = weights[active_ranks]
+    true_positives = np.cumsum(active_weights)[last_in_block]
+    buffer_found = np.cumsum(active_weights - core[active_ranks])[last_in_block]
+    positive_mass = positives + buffer_found / 2
+
+    first_hits = np.array([support_ranks[start:stop + 1].min() for start, stop in expanded])
+    accumulated_hits = np.cumsum(np.bincount(first_hits, minlength=weights.size))
+    coverage = accumulated_hits[active_ranks[last_in_block]] / len(first_hits)
+    recall = np.minimum(true_positives / positive_mass, 1) * coverage
+
+    block_ids = active_blocks[last_in_block]
+    counts = block_edges[block_ids + 1]
+    false_positive_rate = (counts - true_positives) / (size - positive_mass)
+    return _SupportCurve(
+        counts, block_edges[block_ids], true_positives, positive_mass, recall, false_positive_rate
+    )
+
+
+def _exact_areas(curve, size, positives):
+    previous_recall = np.r_[0, curve.recall[:-1]]
+    previous_fpr = np.r_[0, curve.false_positive_rate[:-1]]
+    previous_tp = np.r_[0, curve.true_positives[:-1]]
+    previous_mass = np.r_[positives, curve.positive_mass[:-1]]
+
+    # All predictions count in precision, including the skipped normal-only blocks.
+    precision = curve.true_positives / curve.counts
+    pr = np.sum((curve.recall - previous_recall) * precision)
+
+    # Recall stays constant between active blocks. Integrate that segment up
+    # to the prediction count just before the next active block, then use a
+    # trapezoid for the tied block itself.
+    before_fpr = (curve.preceding_counts - previous_tp) / (size - previous_mass)
+    rectangles = previous_recall * (before_fpr - previous_fpr)
+    trapezoids = (previous_recall + curve.recall) / 2 * (curve.false_positive_rate - before_fpr)
+    roc = np.sum(rectangles + trapezoids) + 1 - curve.false_positive_rate[-1]
+    return float(pr), float(roc)
+
+
+def _sampled_areas(curve, counts, size, positives):
+    # Between active blocks the counts change, while TP, recall and positive mass stay fixed.
+    indices = np.searchsorted(curve.counts, counts, side="right")
+    true_positives = np.r_[0, curve.true_positives][indices]
+    positive_mass = np.r_[positives, curve.positive_mass][indices]
+    recall = np.r_[0, curve.recall][indices]
+    precision = true_positives / counts
+    false_positive_rate = (counts - true_positives) / (size - positive_mass)
+    recall_change = np.diff(np.r_[0, recall])
+
+    pr = np.sum(recall_change * precision)
+    skipped = np.maximum(0, counts - np.r_[0, counts[:-1]] - 1)
+    bound = np.sum(recall_change * skipped / counts) + max(0, 1 - recall[-1])
+    tpr = np.r_[0, recall, 1]
+    fpr = np.r_[0, false_positive_rate, 1]
+    roc = np.sum(np.diff(fpr) * (tpr[1:] + tpr[:-1]) / 2)
+    return float(pr), float(roc), float(bound)
+
+
 def _sweep(y, score, max_buffer, sample_counts, rank_schedules, *, per_width):
-    y=np.asarray(y);score=np.asarray(score,dtype=float)
-    if y.ndim!=1 or y.shape!=score.shape or not np.isfinite(score).all() or not np.isin(y,[0,1]).all():raise ValueError('Finite aligned scores and binary labels required')
-    n=len(y);P=float(y.sum())
-    if not 0<P<n or not isinstance(max_buffer,(int,np.integer)) or max_buffer<0:raise ValueError('Both classes and nonnegative integer buffer required')
-    ranks = ScoreRanks(score)
-    order = ranks.order
-    rank = ranks.positions
-    ge = ranks.block_ends - 1
-    samples = {
-        k: ranks.include_ties(uniform_counts(n, k)) for k in sample_counts
-    }
+    labels = np.asarray(y)
+    scores = np.asarray(score, dtype=float)
+    if (
+        labels.ndim != 1 or labels.shape != scores.shape
+        or not np.isfinite(scores).all() or not np.isin(labels, [0, 1]).all()
+    ):
+        raise ValueError("Finite aligned scores and binary labels required")
+    size = labels.size
+    positives = float(labels.sum())
+    if not 0 < positives < size or not isinstance(max_buffer, (int, np.integer)) or max_buffer < 0:
+        raise ValueError("Both classes and nonnegative integer buffer required")
+
+    ranks = ScoreRanks(scores)
+    schedules = {count: ranks.include_ties(uniform_counts(size, count)) for count in sample_counts}
     for key, counts in (rank_schedules or {}).items():
-        samples[key] = ranks.include_ties(custom_counts(n, counts))
-    seq = segments(y)
-    gs=np.r_[0,ge[:-1]+1]
-    groups=np.repeat(np.arange(len(ge)),ge-gs+1)
-    support=expanded_segments(seq,n,max_buffer//2)
-    mask=np.zeros(n,dtype=bool)
-    for a,b in support:mask[a:b+1]=True
-    pos=order[mask[order]];iscore=y[pos].astype(float)
-    support_rank=np.full(n,-1,dtype=int);support_rank[pos]=np.arange(len(pos))
-    weights = BufferWeights(seq, pos, iscore)
-    gpos=groups[rank[pos]]
-    out={k:dict(pr=[],roc=[],bound=[]) for k in samples};prs=[];rocs=[]
-    for w in range(max_buffer+1):
-        r=w//2
-        soft = weights.at_width(w)
-        active=soft>0;ap=pos[active];ag=gpos[active];aw=soft[active];ac=iscore[active]
-        last=np.r_[np.flatnonzero(np.diff(ag)!=0),len(ag)-1]
-        gid=ag[last];count=ge[gid]+1;before=gs[gid]
-        tp=np.cumsum(aw)[last];extra=np.cumsum(aw-ac)[last];den=P+extra/2
-        seg=expanded_segments(seq,n,r)
-        first=np.array([support_rank[a:b+1].min() for a,b in seg])
-        exist=np.cumsum(np.bincount(first,minlength=len(pos)))[np.flatnonzero(active)[last]]/len(first)
-        tpr=np.minimum(tp/den,1)*exist;fpr=(count-tp)/(n-den);prec=tp/count
-        prs.append(float(np.sum(np.diff(np.r_[0,tpr])*prec)))
-        prev_t=np.r_[0,tpr[:-1]];prev_f=np.r_[0,fpr[:-1]]
-        prev_tp=np.r_[0,tp[:-1]];prev_den=np.r_[P,den[:-1]]
-        before_f=(before-prev_tp)/(n-prev_den)
-        area=np.sum(prev_t*(before_f-prev_f)+(prev_t+tpr)/2*(fpr-before_f))
-        rocs.append(float(area+1-fpr[-1]))
-        for k,sc in samples.items():
-            ix=np.searchsorted(count,sc,side='right')
-            st=np.r_[0,tpr][ix];sp=np.r_[0,tp][ix]/sc;sd=np.r_[P,den][ix]
-            sf=(sc-np.r_[0,tp][ix])/(n-sd)
-            delta=np.diff(np.r_[0,st])
-            out[k]['pr'].append(float(np.sum(delta*sp)))
-            out[k]['bound'].append(float(np.sum(delta*np.maximum(0,sc-np.r_[0,sc[:-1]]-1)/sc)+max(0,1-st[-1])))
-            tt=np.r_[0,st,1];ff=np.r_[0,sf,1]
-            out[k]['roc'].append(float(np.sum(np.diff(ff)*(tt[1:]+tt[:-1])/2)))
+        schedules[key] = ranks.include_ties(custom_counts(size, counts))
+
+    # Sort the maximum support once. All smaller widths reuse this same rank space.
+    intervals = segments(labels)
+    mask = np.zeros(size, dtype=bool)
+    for start, stop in expanded_segments(intervals, size, max_buffer // 2):
+        mask[start:stop + 1] = True
+    in_support = mask[ranks.order]
+    points = ranks.order[in_support]
+    support_ranks = np.full(size, -1, dtype=np.intp)
+    support_ranks[points] = np.arange(points.size)
+    weights = BufferWeights(intervals, points, labels[points])
+    block_edges = np.r_[0, ranks.block_ends]
+    blocks = np.repeat(np.arange(ranks.block_ends.size), np.diff(block_edges))[in_support]
+
+    pr_by_width = []
+    roc_by_width = []
+    sampled = {key: [] for key in schedules}
+    for width in range(max_buffer + 1):
+        expanded = expanded_segments(intervals, size, width // 2)
+        curve = _support_curve(
+            size, positives, expanded, support_ranks, blocks, block_edges,
+            weights.core, weights.at_width(width),
+        )
+        pr, roc = _exact_areas(curve, size, positives)
+        pr_by_width.append(pr)
+        roc_by_width.append(roc)
+        for key, counts in schedules.items():
+            sampled[key].append(_sampled_areas(curve, counts, size, positives))
+
     if per_width:
-        return {"per_buffer_pr": prs, "per_buffer_sampled": {k: v["pr"] for k, v in out.items()}}
-    return dict(vus_pr=float(np.mean(prs)),vus_roc=float(np.mean(rocs)),sampled={k:dict(vus_pr=float(np.mean(v['pr'])),vus_roc=float(np.mean(v['roc'])),pr_error_bound=float(np.mean(v['bound']))) for k,v in out.items()},support_points=int(mask.sum()))
+        return {
+            "per_buffer_pr": pr_by_width,
+            "per_buffer_sampled": {key: [row[0] for row in areas] for key, areas in sampled.items()},
+        }
+
+    sample_results = {}
+    for key, areas in sampled.items():
+        pr, roc, bound = np.mean(areas, axis=0)
+        sample_results[key] = {
+            "vus_pr": float(pr),
+            "vus_roc": float(roc),
+            "pr_error_bound": float(bound),
+        }
+    return {
+        "vus_pr": float(np.mean(pr_by_width)),
+        "vus_roc": float(np.mean(roc_by_width)),
+        "sampled": sample_results,
+        "support_points": points.size,
+    }
