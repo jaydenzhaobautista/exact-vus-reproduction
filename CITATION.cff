@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the associated manuscript.
+title: When Threshold Sampling Changes Model Selection in Time-Series Anomaly Detection
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Jeffrey
+    affiliation: California Institute of Technology
+  - family-names: Bautista
+    given-names: Jayden
+    affiliation: California Institute of Technology
+repository-code: https://github.com/jsz-05/exact-vus-reproduction
+preferred-citation:
+  type: conference-paper
+  title: When Threshold Sampling Changes Model Selection in Time-Series Anomaly Detection
+  authors:
+    - family-names: Zhou
+      given-names: Jeffrey
+    - family-names: Bautista
+      given-names: Jayden
+  conference:
+    name: AAAI-27 ASTAD Workshop
