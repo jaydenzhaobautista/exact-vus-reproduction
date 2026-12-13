@@ -6,6 +6,7 @@ import json
 import pandas as pd
 
 from analysis_paths import analysis_paths
+from experiments.selection import winner
 
 inputs, outputs = analysis_paths()
 if inputs != outputs:
@@ -45,7 +46,7 @@ for file, z in complete.groupby("file"):
     z = z.set_index("model")
     best = z.exact_pr.idxmax()
     for k in [250, 1000]:
-        chosen = z[f"k{k}_pr"].idxmax()
+        chosen = winner(z, f"k{k}_pr", "exact_pr")
         regret = float(z.loc[best, "exact_pr"] - z.loc[chosen, "exact_pr"])
         selections.append(
             dict(

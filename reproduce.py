@@ -20,6 +20,7 @@ def run(name, *options):
 
 
 def replay():
+    from experiments.selection import winner
     import numpy as np
     import pandas as pd
 
@@ -54,7 +55,7 @@ def replay():
         losses = []
         for _, h in g.groupby("file"):
             h = h.set_index("model")
-            losses.append(h.exact.max() - h.loc[h.sampled.idxmax(), "exact"])
+            losses.append(h.exact.max() - h.loc[winner(h, "sampled", "exact"), "exact"])
         e = abs(g.exact - g.sampled)
         summary[str(width)] = {
             "n": len(g),
@@ -97,7 +98,10 @@ def replay():
     nab = pd.read_csv(ROOT / "cached/nab_replication.csv")
     nab = nab[(nab.status == "ok") & (nab.control == False)]
     groups = [g for _, g in nab.groupby("file") if len(g) == 14]
-    losses = [g.exact_pr.max() - g.loc[g.k250_pr.idxmax(), "exact_pr"] for g in groups]
+    losses = [
+        g.exact_pr.max() - g.loc[winner(g, "k250_pr", "exact_pr"), "exact_pr"]
+        for g in groups
+    ]
     ns = {
         "outputs": len(nab),
         "complete_comparisons": len(groups),
@@ -116,6 +120,8 @@ def replay():
         json.loads((out / "runtime_dispersion.json").read_text()),
         json.loads((ROOT / "cached/runtime_dispersion.json").read_text()),
     )
+    run("experiments.neural_replay")
+    run("experiments.selection")
     run("make_figures.py", "--cached")
     run("make_mechanism.py", "--cached")
     print(

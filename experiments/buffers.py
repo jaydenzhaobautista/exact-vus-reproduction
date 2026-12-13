@@ -24,6 +24,7 @@ import numpy as np
 import pandas as pd
 
 from exact_vus import exact
+from .selection import winner
 
 from .inputs import DATA, ROOT, SCORES
 
@@ -85,10 +86,9 @@ if __name__ == "__main__":
         regrets = []
         large = 0
         for name, h in g.groupby("file"):
-            e = h.set_index("model").exact
-            s = h.set_index("model").sampled
-            regret = float(e.max() - e.loc[s.idxmax()])
-            changes += e.idxmax() != s.idxmax()
+            chosen = winner(h, "sampled", "exact")
+            regret = float(h.exact.max() - h.loc[chosen, "exact"])
+            changes += regret > 1e-10
             large += regret > 0.01
             regrets.append(regret)
         summary[b] = dict(

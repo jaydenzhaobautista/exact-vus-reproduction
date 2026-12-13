@@ -4,6 +4,7 @@ import numpy as np
 import pandas as pd
 
 from analysis_paths import analysis_paths
+from experiments.selection import winner
 
 inputs, outputs = analysis_paths()
 x = pd.read_csv(inputs / "grid_comparison.csv")
@@ -14,7 +15,7 @@ for k, z in x.groupby("grid"):
         if len(g) != 4:
             continue
         best = g.exact.max()
-        pick = g.loc[g.pr.idxmax(), "exact"]
+        pick = g.loc[winner(g, "pr", "exact"), "exact"]
         sels.append(best - pick)
     out[str(k)] = {
         "n": len(z),
