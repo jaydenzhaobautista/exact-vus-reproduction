@@ -104,3 +104,11 @@ output directory.
 The reference is TSB-AD commit `303dffbfc11612995b17b06633f8c9d0ea0e38e5`, `basic_metricor.RangeAUC_volume_opt`. The compiled comparison is dtaianomaly commit `7755553ebb48de483d13429699f5eefd120ba4b8`. `vendor/provenance.json` records source hashes. `vendor/compiled.py` loads the unchanged numerical methods with a small interface shim so the full dtaianomaly package is unnecessary. Third-party license notices are retained under `vendor/` and apply to those upstream files.
 
 Exactness means every distinct score, complete ties, and the reference PR/ROC integration rules, averaged over integer buffer widths. It does not claim equivalence to every library named VUS. The primary comparison covers four statistical detectors, not the entire TSB-AD roster. The NAB check uses a different scoring/labeling protocol but shares some source series with TSB-AD.
+
+## Selection, stratification and timing
+
+Cached replay saves per-series losses and three-seed summaries in `output/replay/loss_by_series.csv` and `seed_results.json`. Sampled ties within 1e-10 receive the best exact score among the tied detectors. Run `python -m experiments.selection --check-inputs` to verify the signal and label hashes against local data. The files in `output/replay/strata/` break down both grids by anomaly prevalence, length, repeated scores and source family. Run `python -m experiments.strata` with the original score arrays to recompute the distinct counts.
+
+The observed real-data times use the evaluator archived at commit `700a0bb`. The compiled all-distinct comparison covers 32 of the 48 workloads (series of at most 25,000 points). Cached replay recomputes `output/replay/scaling.csv` from three timed calls and five separate peak-RSS measurements per method and setting. The memory columns use MiB.
+
+To measure this checkout on Linux or macOS, run `python -m experiments.scaling --smoke` for one setting or omit `--smoke` for all nine. Fresh measurements go to `results/scaling/`. They depend on the machine and installed libraries.

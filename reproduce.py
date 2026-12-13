@@ -122,6 +122,8 @@ def replay():
     )
     run("experiments.neural_replay")
     run("experiments.selection")
+    run("experiments.strata", "--cached")
+    run("experiments.scaling", "--cached")
     run("make_figures.py", "--cached")
     run("make_mechanism.py", "--cached")
     print(
@@ -144,10 +146,10 @@ def experiments():
         "experiments.buffers",
         "verify_real_sparse.py",
         "verify_cache_manifest.py",
-        "benchmark_stronger.py",
+        "experiments.timing",
         "summarize_timing.py",
-        "benchmark_ablation.py",
-        "benchmark_density.py",
+        "experiments.ablation",
+        "experiments.density",
         "verify_case.py",
         "make_figures.py",
         "make_mechanism.py",
