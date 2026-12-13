@@ -67,6 +67,38 @@ The `experiments` package separates benchmark downloads, detector fitting, grid 
 
 With the inputs in place, `python reproduce.py --download` verifies all 350 data hashes and the evaluator source. Use `python -m experiments.detectors` to run only the statistical models. Missing scores are computed and saved under the configured score directory. Choose a separate writable directory to start a fresh run. Completed records in `results/cohort/` are reused only when the input digest, score digest and buffer match.
 
+## Offline neural scoring
+
+Run `python -m experiments.neural_replay` to validate the frozen neural records
+with the standard library. `cached/modern/` contains the 350-series manifests
+and verified metrics for each model. `cached/seeds/` contains the 700 additional
+PatchTST fits and the series hashes used to identify distinct signal-label pairs.
+
+The scoring commands are the authors' offline adaptations. PatchTST fits a
+separate reconstruction network per series on its standardized training prefix.
+It averages reconstruction errors across overlapping 100-point windows at
+stride 50, including a right-aligned final window. Moirai predicts the median
+of each 64-point block from the previous 128 points and backcasts the first
+two blocks from reversed future contexts. Those backcasts require offline access.
+
+Install `requirements-neural.txt` and the local package in a separate Python 3.12
+environment. Use `VUS_DATA` and `TSBAD_SOURCE` for the pinned local inputs described
+above and supply the local Moirai snapshot with `--checkpoint`.
+
+```sh
+python -m experiments.neural PatchTST --seed 2024 --output-dir /path/to/neural-runs
+python -m experiments.neural PatchTST --seed 2025 --output-dir /path/to/neural-runs
+python -m experiments.neural PatchTST --seed 2026 --output-dir /path/to/neural-runs
+python -m experiments.neural Moirai2 --checkpoint /path/to/local/snapshot --output-dir /path/to/neural-runs
+```
+
+Use `--series` with one or more official filenames for a smoke run. The commands
+resume local scores in their model and seed directories. A fresh run may produce
+different neural scores with different software or hardware. The checkpoint
+pins, package versions and frozen record digests are in
+`cached/modern/provenance.json`. Results from new runs stay in the chosen
+output directory.
+
 ## Metric sources and interpretation
 
 The reference is TSB-AD commit `303dffbfc11612995b17b06633f8c9d0ea0e38e5`, `basic_metricor.RangeAUC_volume_opt`. The compiled comparison is dtaianomaly commit `7755553ebb48de483d13429699f5eefd120ba4b8`. `vendor/provenance.json` records source hashes. `vendor/compiled.py` loads the unchanged numerical methods with a small interface shim so the full dtaianomaly package is unnecessary. Third-party license notices are retained under `vendor/` and apply to those upstream files.
