@@ -7,6 +7,7 @@
   "cohort_summary.json": "959e049cec6432c92a50cd562c0a43d7494370a1b3962f61f40f6a92c6fe12e1",
   "compiled_equivalence.json": "4dcddb9edfad302e22771e6a5c900d9e037a072128fbf610f6b31595c96046c0",
   "density_runtime.json": "f706bfbe043fce3a0417df0c22b02087d665a22eedbabb6da97db5ed5e693f25",
+  "distinct.csv": "8138e4810df351a25bfe9f8574af89656e6942c58a35f671d09f9e9c7bf6fb30",
   "duplicate_query_verification.json": "1619d3cc79d1b927c983ae4c09b1609efffee7ae184a39e83a6870c7bb5e19d6",
   "error_by_family.csv": "c9f54cde6a34047de7619f96210b0f23cff96f78fc0342dc94c82fe9ecd203aa",
   "exhaustive_verification.json": "d43ddcb7d57a95c9ffa38a17f1f0e4007eb608143c9302671e63e27385615216",
