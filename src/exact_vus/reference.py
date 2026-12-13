@@ -8,17 +8,7 @@ An optional threshold count reproduces the upstream rank-sampling schedule.
 import numpy as np
 
 
-def segments(y):
-    d=np.diff(np.r_[0,np.asarray(y,dtype=np.int8),0])
-    return np.column_stack((np.flatnonzero(d==1),np.flatnonzero(d==-1)-1))
-
-
-def expanded_segments(seq,n,r):
-    starts=np.maximum(seq[:,0]-r,0);ends=np.minimum(seq[:,1]+r,n-1)
-    # Match upstream's overlap criterion, including its separate adjacent runs.
-    split=np.r_[True,ends[:-1]<starts[1:]]
-    idx=np.flatnonzero(split)
-    return np.column_stack((starts[idx],ends[np.r_[idx[1:]-1,len(ends)-1]]))
+from .events import BufferWeights, expanded_segments, segments
 
 
 def rank_vus(y,score,max_buffer=0,threshold_count=None,return_curves=False,sample_counts=()):
@@ -45,20 +35,10 @@ def rank_vus(y,score,max_buffer=0,threshold_count=None,return_curves=False,sampl
     count=take+1
     core=np.cumsum(y[order],dtype=float)[take]
     position=np.arange(n);rank=np.empty(n,dtype=int);rank[order]=position
-    left=position-np.maximum.accumulate(np.where(y==1,position,-(n+max_buffer+1)))
-    right=np.minimum.accumulate(np.where(y==1,position,n+max_buffer+1)[::-1])[::-1]-position
-    ends_cum=np.cumsum(np.bincount(seq[:,1],minlength=n))
-    starts_cum=np.r_[0,np.cumsum(np.bincount(seq[:,0],minlength=n))]
+    weights = BufferWeights(seq, position, y)
     pr=[];roc=[];curves=[]
     for w in range(max_buffer+1):
-        if w==0:soft=y.astype(float)
-        else:
-            r=w//2
-            soft=np.minimum(1,np.sqrt(np.maximum(0,1-left/w))*(left<=r)+np.sqrt(np.maximum(0,1-right/w))*(right<=r))
-            # Every shoulder contributes >=sqrt(1/2); any two saturate at one.
-            left_count=np.r_[0,ends_cum[:-1]]-np.r_[0,ends_cum][np.maximum(position-r,0)]
-            right_count=starts_cum[np.minimum(position+r+1,n)]-starts_cum[position+1]
-            soft[(left_count+right_count)>=2]=1
+        soft = weights.at_width(w)
         extra=np.cumsum((soft-y)[order])[take]
         tp=core+extra;den=P+extra/2
         seg=expanded_segments(seq,n,w//2)

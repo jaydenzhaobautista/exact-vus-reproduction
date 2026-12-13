@@ -5,7 +5,7 @@ Their ROC area is integrated as a rectangle, retaining the predecessor of each
 positive-mass score level for the same trapezoidal rule as the reference.
 """
 import numpy as np
-from .reference import segments, expanded_segments
+from .events import BufferWeights, expanded_segments, segments
 
 def sparse_vus(y,score,max_buffer=0,sample_counts=(),rank_schedules=None):
     """Integrate at recall-changing levels and optionally evaluate sampled ranks."""
@@ -34,13 +34,7 @@ def _sweep(y, score, max_buffer, sample_counts, rank_schedules, *, per_width):
     for a,b in support:mask[a:b+1]=True
     pos=order[mask[order]];iscore=y[pos].astype(float)
     support_rank=np.full(n,-1,dtype=int);support_rank[pos]=np.arange(len(pos))
-    ends_cum=np.r_[0,np.cumsum(np.bincount(seq[:,1],minlength=n))]
-    starts_cum=np.r_[0,np.cumsum(np.bincount(seq[:,0],minlength=n))]
-    # Nearest original event endpoints; only evaluated outside the core labels.
-    il=np.searchsorted(seq[:,1],pos,side='left')-1
-    ir=np.searchsorted(seq[:,0],pos,side='right')
-    dl=np.where(il>=0,pos-seq[np.maximum(il,0),1],np.inf)
-    dr=np.where(ir<len(seq),seq[np.minimum(ir,len(seq)-1),0]-pos,np.inf)
+    weights = BufferWeights(seq, pos, iscore)
     gpos=groups[rank[pos]]
     samples={k:np.searchsorted(-ss,-ss[np.linspace(0,n-1,k).astype(int)],side='right') for k in sample_counts}
     for key,counts in (rank_schedules or {}).items():
@@ -50,11 +44,7 @@ def _sweep(y, score, max_buffer, sample_counts, rank_schedules, *, per_width):
     out={k:dict(pr=[],roc=[],bound=[]) for k in samples};prs=[];rocs=[]
     for w in range(max_buffer+1):
         r=w//2
-        if r==0:soft=iscore.copy()
-        else:
-            cnt=(ends_cum[pos]-ends_cum[np.maximum(pos-r,0)]+starts_cum[np.minimum(pos+r+1,n)]-starts_cum[pos+1])
-            soft=np.sqrt(np.maximum(0,1-np.minimum(dl,dr)/w))*(np.minimum(dl,dr)<=r)
-            soft[(cnt>=2)|(iscore==1)]=1
+        soft = weights.at_width(w)
         active=soft>0;ap=pos[active];ag=gpos[active];aw=soft[active];ac=iscore[active]
         last=np.r_[np.flatnonzero(np.diff(ag)!=0),len(ag)-1]
         gid=ag[last];count=ge[gid]+1;before=gs[gid]
