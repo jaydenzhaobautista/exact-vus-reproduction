@@ -22,13 +22,13 @@ python reproduce.py --demo
 python reproduce.py --check
 ```
 
-The first command recomputes cohort, threshold-grid, buffer and timing summaries from `cached/`, checks them against the recorded summaries, and regenerates the three explanatory/result figures. It also recomputes the NAB comparison. `results/runtime_per_workload.csv` reports absolute median/minimum/maximum times and relative ranges for every method and workload. These three-repetition ranges describe observed variation, not confidence intervals. Outputs appear in `results/` and `output/figures/`. The demo constructs a perfectly separated rare event and a worse tied detector. The check runs 1,710 small exhaustive cases against the unchanged upstream evaluator and checks invalid inputs.
+The first command recomputes cohort, threshold-grid, buffer and timing summaries from `cached/`, checks them against the recorded summaries, and regenerates the three explanatory/result figures. It also recomputes the NAB comparison. `output/replay/runtime_per_workload.csv` reports absolute median/minimum/maximum times and relative ranges for every method and workload. These three-repetition ranges describe observed variation, not confidence intervals. Replay writes only to `output/replay/`, including its `figures/` subdirectory. The demo constructs a perfectly separated rare event and a worse tied detector. The check runs 1,710 small exhaustive cases against the unchanged upstream evaluator and checks invalid inputs.
 
 `cached/` contains numerical results, raw timing repetitions, and per-output input/score hashes. It contains no raw time series or detector score arrays. Cached replay checks the analysis, not detector inference or fresh timing performance.
 
 ## Rerun the experiments
 
-Start from a fresh checkout so `results/cohort/` does not contain the cached-analysis records.
+The canonical frozen table is `cached/cohort_completed.csv`. Replay verifies the input digests in `cached/SHA256.json`. Fresh experiments keep resumable per-output records in `results/cohort/` and score arrays in `scores/`. Both are ignored by Git. You can replay and rerun in either order in the same checkout.
 
 ```sh
 python -m pip install -r requirements-full.txt
