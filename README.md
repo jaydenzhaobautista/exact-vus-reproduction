@@ -2,7 +2,15 @@
 
 **Jeffrey Zhou and Jayden Bautista**, California Institute of Technology
 
-Reproduction code and frozen measurements for the camera-ready AAAI-27 ASTAD workshop manuscript (paper 31). This repository is a private review candidate. The evaluators compute VUS-PR and VUS-ROC with the reference treatment of time buffers, score ties, and event coverage. Use the exact support sweep for evaluation and the full-rank sweep as an independent numerical comparison.
+Can evaluating the same anomaly scores at fewer thresholds change which
+detector wins? In our four-detector experiment, it did on 19 of 350 time series.
+This repository contains the code and saved measurements for our camera-ready
+AAAI-27 ASTAD workshop manuscript (paper 31). It is a private review candidate.
+
+Start with the eight-point example to see how a perfect ranking can lose PR
+area. The package computes VUS-PR and VUS-ROC using the reference rules for
+event coverage, time buffers, and tied scores. It includes an exact support
+sweep for evaluation and a separate full-rank sweep for checking the results.
 
 ## Install and run the example
 
@@ -15,7 +23,10 @@ python -m pip install -e '.[analysis,test]' -c requirements.txt
 python examples/perfect_detection.py
 ```
 
-The three contiguous anomalies rank first among eight observations. With a zero buffer, exact PR area is 1, while ranks 1 and 8 give 7/12. The grid skips rank 3, so full recall is first observed after all five false alarms enter.
+All three anomalies rank ahead of the five normal points. At buffer zero,
+the exact PR area is 1. The two-threshold grid checks ranks 1 and 8 and skips
+rank 3, where all anomalies have been found. By its second check, all five
+false alarms have entered, bringing the sampled PR area down to 7/12.
 
 Use `python -m pip install .` for the NumPy evaluator alone. The `analysis` extra installs replay and timing dependencies, `test` installs the test runner and reference dependency, and `training` adds model-fitting dependencies. `requirements-full.txt` records the original detector environment. Use `requirements-neural.txt` in a separate environment for the neural experiments.
 
@@ -28,7 +39,15 @@ python -m experiments.neural_replay
 python -m experiments.report
 ```
 
-The checks include 1,710 oracle comparisons, full sampled curves, tied and custom schedules, and invalid inputs. Cached replay verifies the frozen measurements and writes under `output/replay/`. The report verifies 48 rows against the paper and writes CSVs plus PDF and PNG figures under `output/report/`. These commands use local compact records, without downloading models or needing LaTeX.
+Run these commands to check the evaluator and reproduce the paper from the
+records in the repository. They require neither model downloads nor LaTeX.
+
+- `--check` runs 1,710 comparisons against the pinned evaluator and checks
+  sampled curves, ties, custom schedules, and invalid inputs.
+- `--cached` replays the recorded experiments into `output/replay/`.
+  `experiments.neural_replay` checks the frozen neural manifests and metrics.
+- `experiments.report` checks 48 table rows against the paper and writes CSVs,
+  PDFs, and PNGs to `output/report/`.
 
 | Paper contents | Report output |
 | --- | --- |
@@ -37,7 +56,7 @@ The checks include 1,710 oracle comparisons, full sampled curves, tied and custo
 | Fixed buffer maxima | `buffer_results.csv` |
 | Eight-point mechanism, length control, and YAHOO 723 detector comparison | `mechanism`, `failure`, `errors` figures |
 
-`output/replay/seed_results.json` contains the six-detector analyses for all three PatchTST seeds, the training-prefix restriction, and the distinct-series sensitivity check. The statistical cohort has 1,400 fixed outputs across 350 series. Uniform-250 changes 19 choices, with seven losses above 0.01. Across all three neural seeds, the same 17 series change winners.
+`output/replay/seed_results.json` contains the six-detector analyses for all three PatchTST seeds, the training-prefix restriction, and the distinct-series sensitivity check. The statistical cohort contains 1,400 saved detector outputs. Of the 19 winner changes under the uniform 250-rank grid, seven cost more than 0.01 in exact VUS-PR. In the six-detector experiment, the same 17 series change winners at all three PatchTST seeds.
 
 ## Run fresh experiments
 
