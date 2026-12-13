@@ -9,6 +9,7 @@ import numpy as np
 
 
 from .events import BufferWeights, expanded_segments, segments
+from .thresholds import ScoreRanks, uniform_counts
 
 
 def rank_vus(y,score,max_buffer=0,threshold_count=None,return_curves=False,sample_counts=()):
@@ -16,25 +17,26 @@ def rank_vus(y,score,max_buffer=0,threshold_count=None,return_curves=False,sampl
     if y.ndim!=1 or y.shape!=score.shape or not np.isfinite(score).all():raise ValueError('Finite equal-length vectors required')
     if not np.isin(y,[0,1]).all() or y.sum()==0 or y.sum()==len(y):raise ValueError('Both binary classes required')
     if not isinstance(max_buffer,(int,np.integer)) or max_buffer<0:raise ValueError('Nonnegative integer buffer required')
-    for k in ([threshold_count] if threshold_count is not None else [])+list(sample_counts):
-        if not isinstance(k,(int,np.integer)) or k<1:raise ValueError('Positive integer threshold count required')
     y=y.astype(np.int8)
     n=len(y);P=float(y.sum());seq=segments(y)
-    order=np.argsort(-score,kind='stable');sorted_score=score[order]
-    group_end=np.r_[np.flatnonzero(np.diff(sorted_score)!=0),n-1]
-    if threshold_count is None:take=group_end
+    ranks = ScoreRanks(score)
+    order = ranks.order
+    if threshold_count is None:
+        count = ranks.block_ends
     else:
-        sampled=np.linspace(0,n-1,threshold_count).astype(int)
-        take=np.searchsorted(-sorted_score,-sorted_score[sampled],side='right')-1
-    sample_idx={}
-    if sample_counts and threshold_count is not None:raise ValueError("sample_counts requires exact primary sweep")
-    for k in sample_counts:
-        ends=np.searchsorted(-sorted_score,-sorted_score[np.linspace(0,n-1,k).astype(int)],side="right")-1
-        sample_idx[k]=np.searchsorted(take,ends)
+        count = ranks.include_ties(uniform_counts(n, threshold_count))
+    sample_counts = tuple(sample_counts)
+    if sample_counts and threshold_count is not None:
+        raise ValueError("sample_counts requires exact primary sweep")
+    sample_idx = {
+        k: np.searchsorted(count, ranks.include_ties(uniform_counts(n, k)))
+        for k in sample_counts
+    }
     sampled={k:dict(pr=[],roc=[]) for k in sample_counts}
-    count=take+1
+    take = count - 1
     core=np.cumsum(y[order],dtype=float)[take]
-    position=np.arange(n);rank=np.empty(n,dtype=int);rank[order]=position
+    position = np.arange(n)
+    rank = ranks.positions
     weights = BufferWeights(seq, position, y)
     pr=[];roc=[];curves=[]
     for w in range(max_buffer+1):

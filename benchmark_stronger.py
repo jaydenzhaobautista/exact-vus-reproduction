@@ -5,11 +5,12 @@ from pathlib import Path
 import numpy as np,pandas as pd,time,json,gc,hashlib,signal
 from threadpoolctl import threadpool_limits
 from exact_vus import sparse_vus
+from exact_vus.thresholds import geometric_counts
 from load_compiled_baseline import load
 ROOT=Path(__file__).resolve().parent;threadpool_limits(1);dta=load()
 class Geometric(dta.VolumeUnderPR):
  def _uniform_threshold_sampling(self,score):
-  ascending=np.sort(score);n=len(score);t=ascending[::-1][np.geomspace(1,n,250).astype(int)-1]
+  ascending=np.sort(score);n=len(score);t=ascending[::-1][geometric_counts(n, 250)-1]
   return t,(n-np.searchsorted(ascending,t,side='left')).astype(float)
 class AllDistinct(dta.VolumeUnderPR):
  def _uniform_threshold_sampling(self,score):

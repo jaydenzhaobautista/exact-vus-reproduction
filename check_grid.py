@@ -1,6 +1,7 @@
 from pathlib import Path
 import numpy as np,pandas as pd,json
 from exact_vus import sparse_vus
+from exact_vus.thresholds import geometric_counts
 ROOT=Path(__file__).resolve().parent
 out=ROOT/'results/grid_comparison.csv'
 rows=pd.read_csv(out).to_dict('records') if out.exists() else []
@@ -10,7 +11,7 @@ for p in sorted((ROOT/'results/cohort').glob('*/*.json')):
  if a['status']!='ok' or (a['file'],a['model']) in done:continue
  y=pd.read_csv(ROOT/'data/TSB-AD-U'/a['file']).dropna().Label.to_numpy(int)
  score=np.load(ROOT/'scores'/a['model']/(Path(a['file']).stem+'.npy'))
- n=len(y);r=sparse_vus(y,score,a['buffer'],sample_counts=[250,1000,4000],rank_schedules={'geometric250':np.geomspace(1,n,250).astype(int)})
+ n=len(y);r=sparse_vus(y,score,a['buffer'],sample_counts=[250,1000,4000],rank_schedules={'geometric250':geometric_counts(n, 250)})
  np.testing.assert_allclose(r['vus_pr'],a['exact_pr'],atol=3e-10,rtol=0)
  for method,z in r['sampled'].items():
   error=z['vus_pr']-r['vus_pr'];bound=z['pr_error_bound']

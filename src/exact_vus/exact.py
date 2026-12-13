@@ -6,6 +6,7 @@ positive-mass score level for the same trapezoidal rule as the reference.
 """
 import numpy as np
 from .events import BufferWeights, expanded_segments, segments
+from .thresholds import ScoreRanks, custom_counts, uniform_counts
 
 def sparse_vus(y,score,max_buffer=0,sample_counts=(),rank_schedules=None):
     """Integrate at recall-changing levels and optionally evaluate sampled ranks."""
@@ -22,11 +23,16 @@ def _sweep(y, score, max_buffer, sample_counts, rank_schedules, *, per_width):
     if y.ndim!=1 or y.shape!=score.shape or not np.isfinite(score).all() or not np.isin(y,[0,1]).all():raise ValueError('Finite aligned scores and binary labels required')
     n=len(y);P=float(y.sum())
     if not 0<P<n or not isinstance(max_buffer,(int,np.integer)) or max_buffer<0:raise ValueError('Both classes and nonnegative integer buffer required')
-    for k in sample_counts:
-        if not isinstance(k,(int,np.integer)) or k<1:raise ValueError('Positive integer threshold count required')
-    seq=segments(y);order=np.argsort(-score,kind='stable');ss=score[order]
-    rank=np.empty(n,dtype=int);rank[order]=np.arange(n)
-    ge=np.r_[np.flatnonzero(np.diff(ss)!=0),n-1]
+    ranks = ScoreRanks(score)
+    order = ranks.order
+    rank = ranks.positions
+    ge = ranks.block_ends - 1
+    samples = {
+        k: ranks.include_ties(uniform_counts(n, k)) for k in sample_counts
+    }
+    for key, counts in (rank_schedules or {}).items():
+        samples[key] = ranks.include_ties(custom_counts(n, counts))
+    seq = segments(y)
     gs=np.r_[0,ge[:-1]+1]
     groups=np.repeat(np.arange(len(ge)),ge-gs+1)
     support=expanded_segments(seq,n,max_buffer//2)
@@ -36,11 +42,6 @@ def _sweep(y, score, max_buffer, sample_counts, rank_schedules, *, per_width):
     support_rank=np.full(n,-1,dtype=int);support_rank[pos]=np.arange(len(pos))
     weights = BufferWeights(seq, pos, iscore)
     gpos=groups[rank[pos]]
-    samples={k:np.searchsorted(-ss,-ss[np.linspace(0,n-1,k).astype(int)],side='right') for k in sample_counts}
-    for key,counts in (rank_schedules or {}).items():
-        c=np.asarray(counts)
-        if c.ndim!=1 or not len(c) or not np.isfinite(c).all() or np.any(c!=np.floor(c)) or np.any(c<1) or np.any(c>n) or np.any(np.diff(c)<0) or c[-1]!=n:raise ValueError('Schedules require sorted 1-based counts ending at n')
-        samples[key]=np.searchsorted(-ss,-ss[c.astype(int)-1],side='right')
     out={k:dict(pr=[],roc=[],bound=[]) for k in samples};prs=[];rocs=[]
     for w in range(max_buffer+1):
         r=w//2
