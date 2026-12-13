@@ -14,6 +14,13 @@ python -m pip install -e '.[analysis,test]' -c requirements.txt
 
 For the metric alone, install with `python -m pip install .` and use `from exact_vus import sparse_vus`. The analysis and test extras support cached replay and reference checks. The original detector environment is recorded in `requirements-full.txt`. The timing scripts use Unix signals and were tested on an Apple M4 Pro CPU with one numerical-library thread per worker.
 
+## Eight-point example
+
+Run `python examples/perfect_detection.py` after installing the package. At buffer
+zero, the three contiguous anomalies rank first, giving an exact PR area of 1.
+The two-threshold grid skips rank three, so it includes five false alarms
+before it observes full recall and gives an area of 7/12.
+
 ## Replay the reported comparisons
 
 ```sh

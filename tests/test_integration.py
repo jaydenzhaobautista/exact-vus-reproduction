@@ -105,3 +105,12 @@ def test_frozen_benchmark_outputs(series, model):
             for count in (250, 1000):
                 expected = float(row[f"k{count}_{kind}"])
                 assert result["sampled"][count][f"vus_{kind}"] == pytest.approx(expected, abs=TOLERANCE, rel=0)
+
+
+def test_perfect_detection_example(capsys):
+    from examples.perfect_detection import main
+
+    main()
+    exact, sampled, _ = capsys.readouterr().out.splitlines()
+    assert float(exact.rsplit(" ", 1)[-1]) == pytest.approx(1)
+    assert float(sampled.split(": ")[1].split()[0]) == pytest.approx(7 / 12, abs=1e-12, rel=0)
