@@ -9,7 +9,7 @@ authors:
   - family-names: Bautista
     given-names: Jayden
     affiliation: California Institute of Technology
-repository-code: https://github.com/jsz-05/exact-vus-reproduction
+repository-code: https://github.com/jaydenzhaobautista/exact-vus-reproduction
 preferred-citation:
   type: conference-paper
   title: When Threshold Sampling Changes Model Selection in Time-Series Anomaly Detection
