@@ -2,10 +2,11 @@
 
 **Jeffrey Zhou and Jayden Bautista**, California Institute of Technology
 
+This repository contains the public reproduction code for our paper accepted
+at the [AAAI 2027 ASTAD Workshop](https://ismart.ece.mcgill.ca/astad4/).
+
 Can evaluating the same anomaly scores at fewer thresholds change which
 detector wins? In our four-detector experiment, it did on 19 of 350 time series.
-This repository contains the code and saved measurements for our camera-ready
-AAAI-27 ASTAD workshop manuscript (paper 31). It is a private review candidate.
 
 Start with the eight-point example to see how a perfect ranking can lose PR
 area. The package computes VUS-PR and VUS-ROC using the reference rules for
